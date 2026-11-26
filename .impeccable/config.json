@@ -47,6 +47,24 @@
         ],
         "createdAt": "2026-11-25T22:33:37.899Z",
         "reason": "Claude, measured in Chrome 26 nov 2026: on the rendered page no text element has line-height below 1.3x (body 1.6, headings 1.35); the 1.28x hit appears only in the file-only scan, which does not apply style.css"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "files": [
+          "public/site-cinematic/style.css"
+        ],
+        "createdAt": "2026-11-26T06:22:39.497Z",
+        "reason": "Reverb Digital brand font: reverb-site/AI_SYNC.md fixes Geist / Geist Mono for the agency (25 nov 2026); same exception as index.html"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist mono",
+        "files": [
+          "public/site-cinematic/style.css"
+        ],
+        "createdAt": "2026-11-26T06:22:39.734Z",
+        "reason": "Reverb Digital brand font: reverb-site/AI_SYNC.md fixes Geist / Geist Mono for the agency (25 nov 2026); same exception as index.html"
       }
     ]
   }
