@@ -13,7 +13,10 @@ export type PackageId =
   | "magazin-start"
   | "magazin-digital-activ"
   | "vizibil-local"
-  | "infrastructura-enterprise";
+  | "infrastructura-enterprise"
+  | "identitate-fizica-lansare"
+  | "cadouri-corporate-logo"
+  | "standuri-expo-semnalistica";
 
 export type Package = {
   id: PackageId;
@@ -30,8 +33,8 @@ export type Package = {
   href: string;
   highlight?: boolean;
   badge?: string;
-  /** „local” = abonamentul pentru firme locale: apare în formular, pe Contact și pe Servicii, nu pe Pachete. */
-  category?: "social" | "web" | "b2b" | "local";
+  /** „local” = abonamentul pentru firme locale (apare pe Contact și Servicii, nu pe Pachete); „productie” = Branding Fizic & Producție B2B. */
+  category?: "social" | "web" | "b2b" | "local" | "productie";
 };
 
 /** Toate prețurile din registru sunt fără TVA. Eticheta stă lângă preț, nota sub o listă de prețuri. */
@@ -260,6 +263,68 @@ export const packages: Package[] = [
     ],
     ideal: "Companii mari și organizații care au nevoie de sisteme digitale pe care se pot baza.",
     href: "/contact",
+  },
+  {
+    id: "identitate-fizica-lansare",
+    name: "Identitate Fizică de Lansare",
+    shortName: "Identitate Fizică de Lansare",
+    tagline: "Sediu, vitrină, echipă și materiale tipărite, pregătite odată cu lansarea.",
+    price: "de la €490",
+    delivery: "5–10 zile",
+    category: "productie",
+    description:
+      "Firmă luminoasă, litere 3D sau plăcuță de sediu, colantare vitrină sau auto, 15 tricouri ori hanorace personalizate DTG/DTF pentru echipă, cărți de vizită și etichete sau cutii personalizate.",
+    includes: [
+      "Firmă luminoasă, litere 3D sau plăcuță de sediu",
+      "Colantare vitrină sau colantare auto cu identitatea firmei",
+      "15 tricouri sau hanorace personalizate DTG/DTF pentru echipă",
+      "Cărți de vizită și etichete sau cutii personalizate de serie mică",
+      "Pregătire grafică pentru producție și verificare înainte de execuție",
+    ],
+    ideal: "Firme care lansează un site, un magazin online sau un sediu nou și vor imagine unitară online și fizic.",
+    href: "/contact?pachet=identitate-fizica-lansare",
+  },
+  {
+    id: "cadouri-corporate-logo",
+    name: "Cadouri Corporate & Obiecte cu Logo",
+    shortName: "Cadouri Corporate & Obiecte cu Logo (10+ buc.)",
+    tagline: "Personalizare industrială cu logo, cu probă fizică înainte de serie.",
+    price: "de la €290",
+    delivery: "3–7 zile",
+    category: "productie",
+    description:
+      "Personalizare UV industrială, gravură laser sau DTF pe scule, cutii, agende, termosuri, căni, tricouri și seturi cadou de firmă. Comandă minimă 10 bucăți, cu probă fizică pe prima piesă aprobată pe poză.",
+    includes: [
+      "Comandă minimă: 10 bucăți",
+      "Personalizare UV industrială pe metal, plastic, lemn, sticlă și cutii",
+      "Gravură laser și personalizare textilă DTF pe agende, termosuri, căni, scule și tricouri",
+      "Seturi cadou corporate ambalate unitar cu identitatea firmei",
+      "Probă fizică pe 1 bucată, aprobată pe poză înainte de producția de serie",
+    ],
+    ideal: "Companii, echipe de vânzări și parteneri B2B care oferă obiecte durabile personalizate cu logo.",
+    href: "/contact?pachet=cadouri-corporate-logo",
+    highlight: true,
+    badge: "Probă Fizică Inclusă",
+  },
+  {
+    id: "standuri-expo-semnalistica",
+    name: "Standuri Expo, POSM & Semnalistică",
+    shortName: "Standuri Expo, POSM & Semnalistică",
+    tagline: "Standuri de târg, materiale la raft, firme luminoase și colantare flotă.",
+    price: "de la €690",
+    delivery: "7–14 zile",
+    category: "productie",
+    description:
+      "Roll-Up, Pop-Up, mese de sampling, display-uri de raft, panouri, firme luminoase, litere volumetrice 3D și colantare flotă auto — proiectare, producție și pregătire de livrare.",
+    includes: [
+      "Roll-Up, Pop-Up, mese de sampling și structuri pentru târguri",
+      "Display-uri de raft, panouri și materiale POSM pentru puncte de vânzare",
+      "Firme luminoase și litere volumetrice 3D de interior și exterior",
+      "Colantare flotă auto și semnalistică completă pentru sedii",
+      "Proiectare, producție și pregătire de livrare într-un singur loc",
+    ],
+    ideal: "Producători, distribuitori și firme care participă la expoziții sau își echipează magazinele și flota.",
+    href: "/contact?pachet=standuri-expo-semnalistica",
   },
 ];
 

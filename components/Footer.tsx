@@ -20,6 +20,7 @@ export default function Footer({ socialLinks = [] }: { socialLinks?: SocialFoote
     ro: [
       { href: "/", label: "Acasă" },
       { href: "/servicii", label: "Servicii" },
+      { href: "/productie", label: "Producție" },
       { href: "/pachete", label: "Pachete" },
       { href: "/portofoliu", label: "Portofoliu" },
       { href: "/despre", label: "Despre" },
@@ -30,6 +31,7 @@ export default function Footer({ socialLinks = [] }: { socialLinks?: SocialFoote
     en: [
       { href: "/en", label: "Home" },
       { href: "/en/services", label: "Services" },
+      { href: "/en/production", label: "Production" },
       { href: "/en/packages", label: "Packages" },
       { href: "/en/portfolio", label: "Portfolio" },
       { href: "/en/about", label: "About" },

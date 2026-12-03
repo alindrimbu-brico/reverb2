@@ -11,7 +11,19 @@ export const metadata: Metadata = {
     "Websites and online stores with prices set from the start, daily AI-made videos for social media, and help to be found and recommended by AI assistants such as ChatGPT.",
 };
 
-const mainServices = [
+type ServiceEn = {
+  id: string;
+  tag: string;
+  price: string;
+  title: string;
+  deliverables: string[];
+  href: string;
+  featured?: boolean;
+  detailsHref?: string;
+  detailsLabel?: string;
+};
+
+const mainServices: ServiceEn[] = [
   {
     id: "01",
     tag: "WEBSITES & STORES",
@@ -61,6 +73,23 @@ const mainServices = [
     ],
     href: "/en/contact?package=geo-search",
   },
+  {
+    id: "04",
+    tag: "PHYSICAL BRANDING",
+    price: enPrice("cadouri-corporate-logo"),
+    title: "Physical Branding & Production",
+    deliverables: [
+      `Physical launch identity: ${enPrice("identitate-fizica-lansare")}, in ${enDelivery("identitate-fizica-lansare")}`,
+      `Corporate gifts & logo items (10+ pcs): ${enPrice("cadouri-corporate-logo")}, in ${enDelivery("cadouri-corporate-logo")}`,
+      `Expo stands, POSM & signage: ${enPrice("standuri-expo-semnalistica")}, in ${enDelivery("standuri-expo-semnalistica")}`,
+      "Industrial UV printing, DTG/DTF apparel branding and laser engraving",
+      "Die-free short-run boxes and labels, illuminated signs and vehicle wrapping",
+      "Physical proof on the first piece, approved by photo before batch production",
+    ],
+    href: "/en/contact?package=cadouri-corporate-logo",
+    detailsHref: "/en/production",
+    detailsLabel: "See production details →",
+  },
 ];
 
 export default function ServicesPageEN() {
@@ -86,10 +115,10 @@ export default function ServicesPageEN() {
         </div>
       </section>
 
-      {/* Main 3 Pillars Grid */}
+      {/* Main 4 Pillars Grid */}
       <section className="relative z-10 py-20 md:py-32">
         <div className="mx-auto max-w-7xl px-[min(1.5rem,6.2vw)]">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {mainServices.map((srv, idx) => (
               <Reveal key={srv.id} delay={0.1 * idx}>
                 <div
@@ -101,7 +130,7 @@ export default function ServicesPageEN() {
                 >
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[13px] text-neutral-400 mb-6 pb-4 border-b border-white/10">
-                      <span className="tracking-[0.2em]">{srv.id} / 03</span>
+                      <span className="tracking-[0.2em]">{`${srv.id} / 0${mainServices.length}`}</span>
                       <span className="whitespace-nowrap text-[13px] uppercase tracking-widest text-neutral-300 bg-white/5 px-2.5 py-1 rounded-full border border-white/10">
                         {srv.tag}
                       </span>
@@ -128,18 +157,28 @@ export default function ServicesPageEN() {
                     </div>
                   </div>
 
-                  <Link
-                    href={srv.href}
-                    data-umami-event="contact-click"
-                    data-umami-event-loc="servicii-card"
-                    className={`inline-flex items-center justify-center rounded-full py-3.5 px-4 lg:px-2 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider lg:tracking-normal xl:tracking-widest transition-all text-center ${
-                      srv.featured 
-                        ? "bg-white text-black hover:bg-neutral-200 shadow-md font-bold" 
-                        : "border border-white/20 bg-white/5 text-white hover:bg-white/10"
-                    }`}
-                  >
-                    Ask about this service →
-                  </Link>
+                  <div className="flex flex-col gap-3">
+                    <Link
+                      href={srv.href}
+                      data-umami-event="contact-click"
+                      data-umami-event-loc="servicii-card"
+                      className={`inline-flex items-center justify-center rounded-full py-3.5 px-4 lg:px-5 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider lg:tracking-normal xl:tracking-widest transition-all text-center ${
+                        srv.featured 
+                          ? "bg-white text-black hover:bg-neutral-200 shadow-md font-bold" 
+                          : "border border-white/20 bg-white/5 text-white hover:bg-white/10"
+                      }`}
+                    >
+                      Ask about this service →
+                    </Link>
+                    {srv.detailsHref && srv.detailsLabel && (
+                      <Link
+                        href={srv.detailsHref}
+                        className="inline-flex items-center justify-center rounded-full border border-white/15 py-3 px-4 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider text-neutral-300 hover:bg-white/10 hover:text-white transition-all text-center"
+                      >
+                        {srv.detailsLabel}
+                      </Link>
+                    )}
+                  </div>
                 </div>
               </Reveal>
             ))}

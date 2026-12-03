@@ -9,7 +9,7 @@ import { RO_EN_PAIRS, RO_ONLY, isMockupPath } from "@/lib/routes";
  */
 export type Scope = "full" | "chrome" | "off";
 
-export const FULL_PATHS = ["/", "/servicii", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"];
+export const FULL_PATHS = ["/", "/servicii", "/productie", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"];
 
 export const clean = (pathname: string) => pathname.replace(/\/+$/, "") || "/";
 

@@ -80,6 +80,7 @@ const faqsEN = [
 export default function PackagesPageEN() {
   const socialPackages = packages.filter((p) => p.category === "social");
   const webPackages = packages.filter((p) => p.category === "web" || p.category === "b2b");
+  const productionPackages = packages.filter((p) => p.category === "productie");
 
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
@@ -378,13 +379,109 @@ export default function PackagesPageEN() {
         </div>
       </section>
 
+      {/* Physical Branding & Production B2B */}
+      <section id="production" className="scroll-mt-16 relative z-10 py-20 md:py-28 bg-[#050607] border-t border-white/10">
+        <div className="mx-auto max-w-7xl px-[min(1.5rem,6.2vw)]">
+          <Reveal>
+            <div className="mb-12 border-b border-white/10 pb-6 max-w-5xl">
+              <div className="text-[13px] font-mono uppercase tracking-[0.14em] text-neutral-500 mb-2">
+                03 / PHYSICAL BRANDING AND PRODUCTION
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-white tracking-tight leading-tight">
+                <Linie>Physical identity, logo items and expo stands</Linie>
+              </h2>
+              <p className="mt-4 text-sm text-neutral-400 font-light leading-relaxed">
+                Industrial UV printing, DTG/DTF apparel branding, laser engraving, die-free short-run boxes, illuminated signs and expo stands.{" "}
+                <Link href="/en/production" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">
+                  See the Production page →
+                </Link>
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            {productionPackages.map((pkg, idx) => {
+              const details = packagesEn[pkg.id];
+              return (
+                <Reveal key={pkg.id} delay={0.1 * idx}>
+                  <div
+                    className={`relative flex flex-col justify-between break-words p-[min(2rem,8.2vw)] sm:p-10 rounded-2xl border transition-all duration-300 h-full ${
+                      pkg.highlight
+                        ? "bg-gradient-to-b from-neutral-900 to-[#121316] border-white/30 shadow-[0_0_40px_rgba(255,255,255,0.05)]"
+                        : "bg-[#0c0d0e]/80 border-white/10 hover:border-white/20"
+                    }`}
+                  >
+                    <div>
+                      {details.badge && (
+                        <div className="mb-4">
+                          <span className="inline-block whitespace-nowrap px-3 py-1 text-[13px] font-mono uppercase tracking-widest bg-white text-black font-bold rounded-full">
+                            {details.badge}
+                          </span>
+                        </div>
+                      )}
+
+                      <div className="text-2xl sm:text-3xl font-mono text-white mb-2 font-light">
+                        {enPrice(pkg.id)}{"\u00a0"}<span className="whitespace-nowrap text-sm text-neutral-300">{VAT_LABEL_EN}</span>
+                      </div>
+                      <div className="mb-3 text-[13px] text-neutral-400">{priceLei(pkg.price, "en")}</div>
+
+                      <div className="text-[13px] font-mono text-neutral-400 mb-4 pb-4 border-b border-white/10">
+                        {enDelivery(pkg.id)}
+                      </div>
+
+                      <h3 className="text-xl font-medium text-white mb-2">
+                        <Linie>{details.name}</Linie>
+                      </h3>
+
+                      <p className="text-[13px] leading-snug font-mono text-neutral-400 uppercase tracking-wider mb-4">
+                        {details.tagline}
+                      </p>
+
+                      <p className="text-sm text-neutral-300 font-light leading-relaxed mb-8">
+                        {details.description}
+                      </p>
+
+                      <div className="space-y-2.5 pt-6 border-t border-white/10 font-mono text-[13px] text-neutral-400 mb-8">
+                        <div className="text-[13px] uppercase tracking-[0.14em] text-neutral-400 font-bold mb-3">
+                          What you get:
+                        </div>
+                        {details.includes.map((inc, i) => (
+                          <div key={i} className="flex items-start gap-2.5">
+                            <span className="text-white text-[13px] mt-0.5">▪</span>
+                            <span className="min-w-0 text-neutral-300 font-sans text-sm leading-relaxed">{inc}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    <Link
+                      href={`/en/contact?package=${pkg.id}`}
+                      data-umami-event="contact-click"
+                      data-umami-event-loc="pachete-card"
+                      data-umami-event-pachet={pkg.id}
+                      className={`inline-flex items-center justify-center rounded-full py-3.5 px-4 lg:px-2 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider lg:tracking-normal xl:tracking-widest transition-all text-center ${
+                        pkg.highlight
+                          ? "bg-white text-black hover:bg-neutral-200 font-bold shadow-md"
+                          : "border border-white/20 bg-white/5 text-white hover:bg-white/10"
+                      }`}
+                    >
+                      Request a quote →
+                    </Link>
+                  </div>
+                </Reveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* FAQ Accordion */}
       <section className="relative z-10 py-20 md:py-28 border-t border-white/10">
         <div className="mx-auto max-w-4xl px-[min(1.5rem,6.2vw)]">
           <Reveal>
             <div className="text-center mb-16">
               <div className="text-[13px] font-mono uppercase tracking-[0.14em] text-neutral-500 mb-3">
-                03 / QUESTIONS
+                04 / QUESTIONS
               </div>
               <h2 className="text-3xl md:text-4xl font-light text-white tracking-tight">
                 <Linie>Frequently Asked Questions</Linie>

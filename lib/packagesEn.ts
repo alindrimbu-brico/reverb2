@@ -165,6 +165,52 @@ export const packagesEn: Record<PackageId, PackageEn> = {
     ],
     ideal: "Local businesses that already have a website and a Google profile: shops, workshops, clinics, hotels.",
   },
+  "identitate-fizica-lansare": {
+    name: "Physical Launch Identity",
+    shortName: "Physical Launch Identity",
+    tagline: "Office signage, storefront, team apparel and print, ready for launch.",
+    description:
+      "Illuminated sign, 3D letters or office plaque, storefront or vehicle wrapping, 15 custom DTG/DTF T-shirts or hoodies for your team, business cards and custom labels or boxes.",
+    includes: [
+      "Illuminated sign, 3D letters or office entrance plaque",
+      "Storefront or vehicle wrapping matched to your brand",
+      "15 custom DTG/DTF T-shirts or hoodies for your team",
+      "Business cards and short-run custom labels or boxes",
+      "Print-ready artwork preparation and file check before production",
+    ],
+    ideal: "Companies launching a new website, online store or office that want consistent online and physical branding.",
+  },
+  "cadouri-corporate-logo": {
+    name: "Corporate Gifts & Logo Items",
+    shortName: "Corporate Gifts & Logo Items (10+ pcs)",
+    tagline: "Industrial logo branding, with a physical proof approved before the batch.",
+    description:
+      "Industrial UV printing, laser engraving or DTF on tools, boxes, notebooks, tumblers, mugs, apparel and corporate gift sets. Minimum order 10 pieces, including a physical proof on 1 piece approved by photo.",
+    includes: [
+      "Minimum order: 10 pieces",
+      "Industrial UV printing on metal, plastic, wood, glass and boxes",
+      "Laser engraving and DTF apparel branding on notebooks, tumblers, mugs, tools and shirts",
+      "Corporate gift sets packaged to match your brand identity",
+      "Physical proof on 1 piece, approved by photo before batch production",
+    ],
+    ideal: "Companies, sales teams and B2B partners giving durable branded gifts with their logo.",
+    badge: "Physical Proof Included",
+  },
+  "standuri-expo-semnalistica": {
+    name: "Expo Stands, POSM & Signage",
+    shortName: "Expo Stands, POSM & Signage",
+    tagline: "Trade-show stands, retail displays, illuminated signs and fleet wrapping.",
+    description:
+      "Roll-Up and Pop-Up stands, sampling counters, shelf displays, panels, illuminated signs, 3D volumetric letters and fleet vehicle wrapping — design, production and delivery preparation.",
+    includes: [
+      "Roll-Up, Pop-Up stands, sampling counters and trade-show structures",
+      "Shelf displays, panels and POSM materials for retail spaces",
+      "Illuminated signs and 3D volumetric letters for indoor and outdoor use",
+      "Fleet vehicle wrapping and full office or warehouse signage",
+      "Design, production and delivery preparation handled in one place",
+    ],
+    ideal: "Manufacturers, distributors and companies exhibiting at trade shows or equipping retail locations and fleets.",
+  },
 };
 
 /** English price of a package, from the registry. */

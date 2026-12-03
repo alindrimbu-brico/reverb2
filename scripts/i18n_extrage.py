@@ -28,7 +28,7 @@ RADACINA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IESIRE = os.path.join(RADACINA, "lib", "i18n", "sursa.json")
 
 # Paginile traduse în întregime (lib/i18n/scope.ts, FULL). Bara, subsolul și banda de cookie-uri sunt aceleași peste tot.
-PAGINI = ["/", "/servicii", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"]
+PAGINI = ["/", "/servicii", "/productie", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"]
 
 # Texte care nu se pot atinge prin apăsări (stări trecătoare, elemente care apar doar în altă limbă).
 IN_PLUS = [

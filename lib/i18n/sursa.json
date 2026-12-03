@@ -923,12 +923,20 @@
 "i": 116,
 "k": "text",
 "p": "/",
+"t": "Producție",
+"c": "",
+"key": "Producție"
+},
+{
+"i": 117,
+"k": "text",
+"p": "/",
 "t": "Legal",
 "c": "",
 "key": "Legal"
 },
 {
-"i": 117,
+"i": 118,
 "k": "text",
 "p": "/",
 "t": "Confidențialitate",
@@ -936,7 +944,7 @@
 "key": "Confidențialitate"
 },
 {
-"i": 118,
+"i": 119,
 "k": "text",
 "p": "/",
 "t": "Sediu",
@@ -944,7 +952,7 @@
 "key": "Sediu"
 },
 {
-"i": 119,
+"i": 120,
 "k": "text",
 "p": "/",
 "t": "Focșani, Vrancea, România",
@@ -952,7 +960,7 @@
 "key": "Focșani, Vrancea, România"
 },
 {
-"i": 120,
+"i": 121,
 "k": "text",
 "p": "/",
 "t": "Partener",
@@ -960,7 +968,7 @@
 "key": "Partener"
 },
 {
-"i": 121,
+"i": 122,
 "k": "text",
 "p": "/",
 "t": "Zylaris Group London",
@@ -968,7 +976,7 @@
 "key": "Zylaris Group London"
 },
 {
-"i": 122,
+"i": 123,
 "k": "text",
 "p": "/",
 "t": "zylarisgroup.com ↗",
@@ -976,7 +984,7 @@
 "key": "zylarisgroup.com ↗"
 },
 {
-"i": 123,
+"i": 124,
 "k": "text",
 "p": "/",
 "t": "167–169 Great Portland Street",
@@ -984,7 +992,7 @@
 "key": "#–# Great Portland Street"
 },
 {
-"i": 124,
+"i": 125,
 "k": "text",
 "p": "/",
 "t": "London, W1W 5PF, United Kingdom",
@@ -992,7 +1000,7 @@
 "key": "London, W#W #PF, United Kingdom"
 },
 {
-"i": 125,
+"i": 126,
 "k": "text",
 "p": "/",
 "t": "© 2026 KALKI DRIM MAGAZIN S.R.L.",
@@ -1000,7 +1008,7 @@
 "key": "© # KALKI DRIM MAGAZIN S.R.L."
 },
 {
-"i": 126,
+"i": 127,
 "k": "text",
 "p": "/",
 "t": "TOATE DREPTURILE REZERVATE",
@@ -1008,7 +1016,7 @@
 "key": "TOATE DREPTURILE REZERVATE"
 },
 {
-"i": 127,
+"i": 128,
 "k": "attr",
 "p": "/",
 "t": "Reverb logo",
@@ -1016,7 +1024,7 @@
 "key": "Reverb logo"
 },
 {
-"i": 128,
+"i": 129,
 "k": "attr",
 "p": "/",
 "t": "Treci pe tema deschisă",
@@ -1024,7 +1032,7 @@
 "key": "Treci pe tema deschisă"
 },
 {
-"i": 129,
+"i": 130,
 "k": "attr",
 "p": "/",
 "t": "Alege limba",
@@ -1032,7 +1040,7 @@
 "key": "Alege limba"
 },
 {
-"i": 130,
+"i": 131,
 "k": "attr",
 "p": "/",
 "t": "Deschide meniul",
@@ -1040,7 +1048,7 @@
 "key": "Deschide meniul"
 },
 {
-"i": 131,
+"i": 132,
 "k": "attr",
 "p": "/",
 "t": "Sună la 0767 235 693",
@@ -1048,7 +1056,7 @@
 "key": "Sună la # # #"
 },
 {
-"i": 132,
+"i": 133,
 "k": "attr",
 "p": "/",
 "t": "Bricolando.ro: deschide site-ul",
@@ -1056,7 +1064,7 @@
 "key": "Bricolando.ro: deschide site-ul"
 },
 {
-"i": 133,
+"i": 134,
 "k": "attr",
 "p": "/",
 "t": "Prima pagină a site-ului Bricolando.ro",
@@ -1064,7 +1072,7 @@
 "key": "Prima pagină a site-ului Bricolando.ro"
 },
 {
-"i": 134,
+"i": 135,
 "k": "attr",
 "p": "/",
 "t": "RaftPlin.ro: deschide site-ul",
@@ -1072,7 +1080,7 @@
 "key": "RaftPlin.ro: deschide site-ul"
 },
 {
-"i": 135,
+"i": 136,
 "k": "attr",
 "p": "/",
 "t": "Prima pagină a site-ului RaftPlin.ro",
@@ -1080,7 +1088,7 @@
 "key": "Prima pagină a site-ului RaftPlin.ro"
 },
 {
-"i": 136,
+"i": 137,
 "k": "attr",
 "p": "/",
 "t": "Kalki.nexus: deschide site-ul",
@@ -1088,7 +1096,7 @@
 "key": "Kalki.nexus: deschide site-ul"
 },
 {
-"i": 137,
+"i": 138,
 "k": "attr",
 "p": "/",
 "t": "Prima pagină a site-ului Kalki.nexus",
@@ -1096,7 +1104,7 @@
 "key": "Prima pagină a site-ului Kalki.nexus"
 },
 {
-"i": 138,
+"i": 139,
 "k": "attr",
 "p": "/",
 "t": "Argot pe kalki.work",
@@ -1104,7 +1112,7 @@
 "key": "Argot pe kalki.work"
 },
 {
-"i": 139,
+"i": 140,
 "k": "attr",
 "p": "/",
 "t": "Kalki Voice pe kalki.work",
@@ -1112,7 +1120,7 @@
 "key": "Kalki Voice pe kalki.work"
 },
 {
-"i": 140,
+"i": 141,
 "k": "attr",
 "p": "/",
 "t": "Deschide direct în tab nou",
@@ -1120,7 +1128,7 @@
 "key": "Deschide direct în tab nou"
 },
 {
-"i": 141,
+"i": 142,
 "k": "linie",
 "p": "/",
 "t": "Cum lucrăm.",
@@ -1128,7 +1136,7 @@
 "key": "Cum lucrăm."
 },
 {
-"i": 142,
+"i": 143,
 "k": "linie",
 "p": "/",
 "t": "Ce ai nevoie",
@@ -1136,7 +1144,7 @@
 "key": "Ce ai nevoie"
 },
 {
-"i": 143,
+"i": 144,
 "k": "linie",
 "p": "/",
 "t": "Site-ul sau magazinul",
@@ -1144,7 +1152,7 @@
 "key": "Site-ul sau magazinul"
 },
 {
-"i": 144,
+"i": 145,
 "k": "linie",
 "p": "/",
 "t": "Clipuri, dacă le vrei",
@@ -1152,7 +1160,7 @@
 "key": "Clipuri, dacă le vrei"
 },
 {
-"i": 145,
+"i": 146,
 "k": "linie",
 "p": "/",
 "t": "30 de zile lângă tine",
@@ -1160,7 +1168,7 @@
 "key": "# de zile lângă tine"
 },
 {
-"i": 146,
+"i": 147,
 "k": "linie",
 "p": "/",
 "t": "Prețuri clare.",
@@ -1168,7 +1176,7 @@
 "key": "Prețuri clare."
 },
 {
-"i": 147,
+"i": 148,
 "k": "linie",
 "p": "/",
 "t": "Site sau magazin online",
@@ -1176,7 +1184,7 @@
 "key": "Site sau magazin online"
 },
 {
-"i": 148,
+"i": 149,
 "k": "linie",
 "p": "/",
 "t": "Social Growth",
@@ -1184,7 +1192,7 @@
 "key": "Social Growth"
 },
 {
-"i": 149,
+"i": 150,
 "k": "linie",
 "p": "/",
 "t": "Daily Impact",
@@ -1192,7 +1200,7 @@
 "key": "Daily Impact"
 },
 {
-"i": 150,
+"i": 151,
 "k": "linie",
 "p": "/",
 "t": "Software propriu.",
@@ -1200,7 +1208,7 @@
 "key": "Software propriu."
 },
 {
-"i": 151,
+"i": 152,
 "k": "linie",
 "p": "/",
 "t": "Module pentru magazine",
@@ -1208,7 +1216,7 @@
 "key": "Module pentru magazine"
 },
 {
-"i": 152,
+"i": 153,
 "k": "linie",
 "p": "/",
 "t": "În 2026, clienții nu mai caută doar pe Google.",
@@ -1216,7 +1224,7 @@
 "key": "În #, clienții nu mai caută doar pe Google."
 },
 {
-"i": 153,
+"i": 154,
 "k": "linie",
 "p": "/",
 "t": "Întreabă și asistenții AI.",
@@ -1224,7 +1232,7 @@
 "key": "Întreabă și asistenții AI."
 },
 {
-"i": 154,
+"i": 155,
 "k": "linie",
 "p": "/",
 "t": "Portofoliu.",
@@ -1232,7 +1240,7 @@
 "key": "Portofoliu."
 },
 {
-"i": 155,
+"i": 156,
 "k": "linie",
 "p": "/",
 "t": "Hai să vorbim.",
@@ -1240,7 +1248,7 @@
 "key": "Hai să vorbim."
 },
 {
-"i": 156,
+"i": 157,
 "k": "title",
 "p": "/",
 "t": "Reverb — Site-uri și magazine, de la lansare la scalare",
@@ -1248,7 +1256,7 @@
 "key": "Reverb — Site-uri și magazine, de la lansare la scalare"
 },
 {
-"i": 157,
+"i": 158,
 "k": "attr",
 "p": "/",
 "t": "Treci pe tema închisă",
@@ -1256,7 +1264,7 @@
 "key": "Treci pe tema închisă"
 },
 {
-"i": 158,
+"i": 159,
 "k": "text",
 "p": "/servicii",
 "t": "SITE-URI ȘI MAGAZINE",
@@ -1264,7 +1272,7 @@
 "key": "SITE-URI ȘI MAGAZINE"
 },
 {
-"i": 159,
+"i": 160,
 "k": "text",
 "p": "/servicii",
 "t": "de la €267",
@@ -1272,7 +1280,7 @@
 "key": "de la €#"
 },
 {
-"i": 160,
+"i": 161,
 "k": "text",
 "p": "/servicii",
 "t": "Cere acest serviciu →",
@@ -1280,7 +1288,7 @@
 "key": "Cere acest serviciu →"
 },
 {
-"i": 161,
+"i": 162,
 "k": "text",
 "p": "/servicii",
 "t": "Ce primești:",
@@ -1288,7 +1296,7 @@
 "key": "Ce primești:"
 },
 {
-"i": 162,
+"i": 163,
 "k": "text",
 "p": "/servicii",
 "t": "Site: €267, în 7–10 zile",
@@ -1296,7 +1304,7 @@
 "key": "Site: €#, în #–# zile"
 },
 {
-"i": 163,
+"i": 164,
 "k": "text",
 "p": "/servicii",
 "t": "Magazin online: €690, în 14–21 zile",
@@ -1304,7 +1312,7 @@
 "key": "Magazin online: €#, în #–# zile"
 },
 {
-"i": 164,
+"i": 165,
 "k": "text",
 "p": "/servicii",
 "t": "Pagini care se încarcă în mai puțin de 1,2 secunde",
@@ -1312,7 +1320,7 @@
 "key": "Pagini care se încarcă în mai puțin de # secunde"
 },
 {
-"i": 165,
+"i": 166,
 "k": "text",
 "p": "/servicii",
 "t": "Un panou din care adaugi singur produse și schimbi prețuri",
@@ -1320,7 +1328,7 @@
 "key": "Un panou din care adaugi singur produse și schimbi prețuri"
 },
 {
-"i": 166,
+"i": 167,
 "k": "text",
 "p": "/servicii",
 "t": "Comandă într-un singur pas, ca omul să nu renunțe pe drum",
@@ -1328,7 +1336,7 @@
 "key": "Comandă într-un singur pas, ca omul să nu renunțe pe drum"
 },
 {
-"i": 167,
+"i": 168,
 "k": "text",
 "p": "/servicii",
 "t": "Plată cu cardul, în câțiva pași",
@@ -1336,7 +1344,7 @@
 "key": "Plată cu cardul, în câțiva pași"
 },
 {
-"i": 168,
+"i": 169,
 "k": "text",
 "p": "/servicii",
 "t": "Facturi automate (FGO sau SmartBill) și AWB pentru curieri",
@@ -1344,7 +1352,7 @@
 "key": "Facturi automate (FGO sau SmartBill) și AWB pentru curieri"
 },
 {
-"i": 169,
+"i": 170,
 "k": "text",
 "p": "/servicii",
 "t": "Merge bine pe orice telefon și tabletă",
@@ -1352,7 +1360,7 @@
 "key": "Merge bine pe orice telefon și tabletă"
 },
 {
-"i": 170,
+"i": 171,
 "k": "text",
 "p": "/servicii",
 "t": "FIRME LOCALE",
@@ -1360,7 +1368,7 @@
 "key": "FIRME LOCALE"
 },
 {
-"i": 171,
+"i": 172,
 "k": "text",
 "p": "/servicii",
 "t": "€103 / lună",
@@ -1368,7 +1376,7 @@
 "key": "€# / lună"
 },
 {
-"i": 172,
+"i": 173,
 "k": "text",
 "p": "/servicii",
 "t": "În fiecare lună reparăm ce găsim pe site: linkuri care duc la pagini șterse, pagini care apar greșit în Google",
@@ -1376,7 +1384,7 @@
 "key": "În fiecare lună reparăm ce găsim pe site: linkuri care duc la pagini șterse, pagini care apar greșit în Google"
 },
 {
-"i": 173,
+"i": 174,
 "k": "text",
 "p": "/servicii",
 "t": "Ținem la zi fișa firmei pe Google: program, poze, răspunsuri la recenzii",
@@ -1384,7 +1392,7 @@
 "key": "Ținem la zi fișa firmei pe Google: program, poze, răspunsuri la recenzii"
 },
 {
-"i": 174,
+"i": 175,
 "k": "text",
 "p": "/servicii",
 "t": "Un raport scurt, în fiecare lună, cu ce s-a schimbat",
@@ -1392,7 +1400,7 @@
 "key": "Un raport scurt, în fiecare lună, cu ce s-a schimbat"
 },
 {
-"i": 175,
+"i": 176,
 "k": "text",
 "p": "/servicii",
 "t": "Ce avem nevoie de la tine: acces la fișa firmei pe Google, la site și la datele lui din Google",
@@ -1400,7 +1408,7 @@
 "key": "Ce avem nevoie de la tine: acces la fișa firmei pe Google, la site și la datele lui din Google"
 },
 {
-"i": 176,
+"i": 177,
 "k": "text",
 "p": "/servicii",
 "t": "VERIFICARE GRATUITĂ",
@@ -1408,7 +1416,7 @@
 "key": "VERIFICARE GRATUITĂ"
 },
 {
-"i": 177,
+"i": 178,
 "k": "text",
 "p": "/servicii",
 "t": "Gratuit",
@@ -1416,7 +1424,7 @@
 "key": "Gratuit"
 },
 {
-"i": 178,
+"i": 179,
 "k": "text",
 "p": "/servicii",
 "t": "Cere verificarea →",
@@ -1424,7 +1432,7 @@
 "key": "Cere verificarea →"
 },
 {
-"i": 179,
+"i": 180,
 "k": "text",
 "p": "/servicii",
 "t": "Citim până la 25 de pagini din site-ul tău",
@@ -1432,7 +1440,7 @@
 "key": "Citim până la # de pagini din site-ul tău"
 },
 {
-"i": 180,
+"i": 181,
 "k": "text",
 "p": "/servicii",
 "t": "Îți scriem pe e-mail, pe înțeles, ce e de reparat, cu exemple pe care le poți deschide",
@@ -1440,7 +1448,7 @@
 "key": "Îți scriem pe e-mail, pe înțeles, ce e de reparat, cu exemple pe care le poți deschide"
 },
 {
-"i": 181,
+"i": 182,
 "k": "text",
 "p": "/servicii",
 "t": "Ce verificăm: linkuri care duc la pagini șterse, butonul de telefon, cum apare fiecare pagină în Google",
@@ -1448,7 +1456,7 @@
 "key": "Ce verificăm: linkuri care duc la pagini șterse, butonul de telefon, cum apare fiecare pagină în Google"
 },
 {
-"i": 182,
+"i": 183,
 "k": "text",
 "p": "/servicii",
 "t": "Primești verificarea în cel mult 2 zile lucrătoare",
@@ -1456,7 +1464,7 @@
 "key": "Primești verificarea în cel mult # zile lucrătoare"
 },
 {
-"i": 183,
+"i": 184,
 "k": "text",
 "p": "/servicii",
 "t": "Nu te obligă la nimic: lista o poate repara și cine ți-a făcut site-ul",
@@ -1464,7 +1472,7 @@
 "key": "Nu te obligă la nimic: lista o poate repara și cine ți-a făcut site-ul"
 },
 {
-"i": 184,
+"i": 185,
 "k": "text",
 "p": "/servicii",
 "t": "REȚELE SOCIALE",
@@ -1472,7 +1480,7 @@
 "key": "REȚELE SOCIALE"
 },
 {
-"i": 185,
+"i": 186,
 "k": "text",
 "p": "/servicii",
 "t": "de la €330 / lună",
@@ -1480,7 +1488,7 @@
 "key": "de la €# / lună"
 },
 {
-"i": 186,
+"i": 187,
 "k": "text",
 "p": "/servicii",
 "t": "30 până la 90 de clipuri scurte pe lună",
@@ -1488,7 +1496,7 @@
 "key": "# până la # de clipuri scurte pe lună"
 },
 {
-"i": 187,
+"i": 188,
 "k": "text",
 "p": "/servicii",
 "t": "TikTok, Instagram Reels, YouTube Shorts, Facebook",
@@ -1496,7 +1504,7 @@
 "key": "TikTok, Instagram Reels, YouTube Shorts, Facebook"
 },
 {
-"i": 188,
+"i": 189,
 "k": "text",
 "p": "/servicii",
 "t": "Postări cu imagini și carusele de produs pentru fiecare rețea",
@@ -1504,7 +1512,7 @@
 "key": "Postări cu imagini și carusele de produs pentru fiecare rețea"
 },
 {
-"i": 189,
+"i": 190,
 "k": "text",
 "p": "/servicii",
 "t": "Voce făcută cu AI, care sună natural, și montaj",
@@ -1512,7 +1520,7 @@
 "key": "Voce făcută cu AI, care sună natural, și montaj"
 },
 {
-"i": 190,
+"i": 191,
 "k": "text",
 "p": "/servicii",
 "t": "Fiecare clip trimite omul spre magazin sau spre pagina de contact",
@@ -1520,7 +1528,7 @@
 "key": "Fiecare clip trimite omul spre magazin sau spre pagina de contact"
 },
 {
-"i": 191,
+"i": 192,
 "k": "text",
 "p": "/servicii",
 "t": "Tu nu filmezi nimic",
@@ -1528,7 +1536,7 @@
 "key": "Tu nu filmezi nimic"
 },
 {
-"i": 192,
+"i": 193,
 "k": "text",
 "p": "/servicii",
 "t": "CĂUTAREA CU AI",
@@ -1536,7 +1544,7 @@
 "key": "CĂUTAREA CU AI"
 },
 {
-"i": 193,
+"i": 194,
 "k": "text",
 "p": "/servicii",
 "t": "Firma, produsele și prețurile scrise astfel încât asistenții AI să le citească corect",
@@ -1544,7 +1552,7 @@
 "key": "Firma, produsele și prețurile scrise astfel încât asistenții AI să le citească corect"
 },
 {
-"i": 194,
+"i": 195,
 "k": "text",
 "p": "/servicii",
 "t": "O listă de prețuri clară și publică pentru pachetele tale",
@@ -1552,7 +1560,7 @@
 "key": "O listă de prețuri clară și publică pentru pachetele tale"
 },
 {
-"i": 195,
+"i": 196,
 "k": "text",
 "p": "/servicii",
 "t": "Pagini care răspund la întrebările puse de cumpărători în ChatGPT și Perplexity",
@@ -1560,7 +1568,7 @@
 "key": "Pagini care răspund la întrebările puse de cumpărători în ChatGPT și Perplexity"
 },
 {
-"i": 196,
+"i": 197,
 "k": "text",
 "p": "/servicii",
 "t": "Marca ta descrisă la fel peste tot pe internet",
@@ -1568,7 +1576,7 @@
 "key": "Marca ta descrisă la fel peste tot pe internet"
 },
 {
-"i": 197,
+"i": 198,
 "k": "text",
 "p": "/servicii",
 "t": "Urmărim cum te pomenesc asistenții AI",
@@ -1576,7 +1584,7 @@
 "key": "Urmărim cum te pomenesc asistenții AI"
 },
 {
-"i": 198,
+"i": 199,
 "k": "text",
 "p": "/servicii",
 "t": "FIRME MARI",
@@ -1584,7 +1592,7 @@
 "key": "FIRME MARI"
 },
 {
-"i": 199,
+"i": 200,
 "k": "text",
 "p": "/servicii",
 "t": "Servere dedicate, care cresc odată cu firma",
@@ -1592,7 +1600,7 @@
 "key": "Servere dedicate, care cresc odată cu firma"
 },
 {
-"i": 200,
+"i": 201,
 "k": "text",
 "p": "/servicii",
 "t": "Portaluri sigure pentru comenzi și contracte între firme",
@@ -1600,7 +1608,7 @@
 "key": "Portaluri sigure pentru comenzi și contracte între firme"
 },
 {
-"i": 201,
+"i": 202,
 "k": "text",
 "p": "/servicii",
 "t": "Analiza muncii din firmă și asistenți AI pentru echipa ta",
@@ -1608,7 +1616,7 @@
 "key": "Analiza muncii din firmă și asistenți AI pentru echipa ta"
 },
 {
-"i": 202,
+"i": 203,
 "k": "text",
 "p": "/servicii",
 "t": "Întreținere permanentă, cu timp de răspuns garantat prin contract",
@@ -1616,7 +1624,71 @@
 "key": "Întreținere permanentă, cu timp de răspuns garantat prin contract"
 },
 {
-"i": 203,
+"i": 204,
+"k": "text",
+"p": "/servicii",
+"t": "BRANDING FIZIC",
+"c": "",
+"key": "BRANDING FIZIC"
+},
+{
+"i": 205,
+"k": "text",
+"p": "/servicii",
+"t": "Vezi detalii producție →",
+"c": "",
+"key": "Vezi detalii producție →"
+},
+{
+"i": 206,
+"k": "text",
+"p": "/servicii",
+"t": "Identitate fizică de lansare: de la €490, în 5–10 zile",
+"c": "",
+"key": "Identitate fizică de lansare: de la €#, în #–# zile"
+},
+{
+"i": 207,
+"k": "text",
+"p": "/servicii",
+"t": "Cadouri corporate și obiecte cu logo (10+ buc.): de la €290, în 3–7 zile",
+"c": "",
+"key": "Cadouri corporate și obiecte cu logo (#+ buc.): de la €#, în #–# zile"
+},
+{
+"i": 208,
+"k": "text",
+"p": "/servicii",
+"t": "Standuri expo, POSM și semnalistică: de la €690, în 7–14 zile",
+"c": "",
+"key": "Standuri expo, POSM și semnalistică: de la €#, în #–# zile"
+},
+{
+"i": 209,
+"k": "text",
+"p": "/servicii",
+"t": "Print UV industrial, personalizare textilă DTG/DTF și gravură laser",
+"c": "",
+"key": "Print UV industrial, personalizare textilă DTG/DTF și gravură laser"
+},
+{
+"i": 210,
+"k": "text",
+"p": "/servicii",
+"t": "Cutii și etichete de serie mică fără matriță, firme luminoase și colantare",
+"c": "",
+"key": "Cutii și etichete de serie mică fără matriță, firme luminoase și colantare"
+},
+{
+"i": 211,
+"k": "text",
+"p": "/servicii",
+"t": "Probă fizică pe prima bucată, aprobată pe poză înainte de serie",
+"c": "",
+"key": "Probă fizică pe prima bucată, aprobată pe poză înainte de serie"
+},
+{
+"i": 212,
 "k": "text",
 "p": "/servicii",
 "t": "Prima evaluare e gratuită.",
@@ -1624,7 +1696,7 @@
 "key": "Prima evaluare e gratuită."
 },
 {
-"i": 204,
+"i": 213,
 "k": "text",
 "p": "/servicii",
 "t": "Contactează Reverb Digital →",
@@ -1632,7 +1704,7 @@
 "key": "Contactează Reverb Digital →"
 },
 {
-"i": 205,
+"i": 214,
 "k": "text",
 "p": "/servicii",
 "t": "Vezi Toate Pachetele",
@@ -1640,7 +1712,7 @@
 "key": "Vezi Toate Pachetele"
 },
 {
-"i": 206,
+"i": 215,
 "k": "linie",
 "p": "/servicii",
 "t": "Servicii.",
@@ -1648,7 +1720,7 @@
 "key": "Servicii."
 },
 {
-"i": 207,
+"i": 216,
 "k": "linie",
 "p": "/servicii",
 "t": "Site-ul și fișa de pe Google, ținute la zi",
@@ -1656,7 +1728,7 @@
 "key": "Site-ul și fișa de pe Google, ținute la zi"
 },
 {
-"i": 208,
+"i": 217,
 "k": "linie",
 "p": "/servicii",
 "t": "Verificarea gratuită a site-ului",
@@ -1664,7 +1736,7 @@
 "key": "Verificarea gratuită a site-ului"
 },
 {
-"i": 209,
+"i": 218,
 "k": "linie",
 "p": "/servicii",
 "t": "Clipuri zilnice pentru rețelele sociale",
@@ -1672,7 +1744,7 @@
 "key": "Clipuri zilnice pentru rețelele sociale"
 },
 {
-"i": 210,
+"i": 219,
 "k": "linie",
 "p": "/servicii",
 "t": "Găsit de asistenții AI",
@@ -1680,7 +1752,7 @@
 "key": "Găsit de asistenții AI"
 },
 {
-"i": 211,
+"i": 220,
 "k": "linie",
 "p": "/servicii",
 "t": "Proiecte mari și sisteme pentru firme",
@@ -1688,7 +1760,15 @@
 "key": "Proiecte mari și sisteme pentru firme"
 },
 {
-"i": 212,
+"i": 221,
+"k": "linie",
+"p": "/servicii",
+"t": "Branding Fizic & Producție",
+"c": "",
+"key": "Branding Fizic & Producție"
+},
+{
+"i": 222,
 "k": "title",
 "p": "/servicii",
 "t": "Servicii — Reverb Digital | Reverb",
@@ -1696,7 +1776,615 @@
 "key": "Servicii — Reverb Digital | Reverb"
 },
 {
-"i": 213,
+"i": 223,
+"k": "text",
+"p": "/productie",
+"t": "[ BRANDING FIZIC • PRODUCȚIE B2B ]",
+"c": "",
+"key": "[ BRANDING FIZIC • PRODUCȚIE B#B ]"
+},
+{
+"i": 224,
+"k": "text",
+"p": "/productie",
+"t": "Divizia de producție a Reverb Digital: identitate fizică de sediu, obiecte cu logo și standuri expo pentru firme. Pachete de la €290 + TVA (de la aproximativ 1.880 lei cu TVA).",
+"c": "",
+"key": "Divizia de producție a Reverb Digital: identitate fizică de sediu, obiecte cu logo și standuri expo pentru firme. Pachete de la €# + TVA (de la aproximativ # lei cu TVA)."
+},
+{
+"i": 225,
+"k": "text",
+"p": "/productie",
+"t": "Cere ofertă →",
+"c": "",
+"key": "Cere ofertă →"
+},
+{
+"i": 226,
+"k": "text",
+"p": "/productie",
+"t": "01 / CE PRODUCEM",
+"c": "",
+"key": "# / CE PRODUCEM"
+},
+{
+"i": 227,
+"k": "text",
+"p": "/productie",
+"t": "PRINT UV INDUSTRIAL",
+"c": "",
+"key": "PRINT UV INDUSTRIAL"
+},
+{
+"i": 228,
+"k": "text",
+"p": "/productie",
+"t": "Metal, plastic, lemn, sticlă, cutii și panouri rigide",
+"c": "",
+"key": "Metal, plastic, lemn, sticlă, cutii și panouri rigide"
+},
+{
+"i": 229,
+"k": "text",
+"p": "/productie",
+"t": "Imprimare rezistentă la uzură, cu strat de alb și lac selectiv",
+"c": "",
+"key": "Imprimare rezistentă la uzură, cu strat de alb și lac selectiv"
+},
+{
+"i": 230,
+"k": "text",
+"p": "/productie",
+"t": "Potrivit pentru scule, carcase, plăcuțe tehnice și obiecte de firmă",
+"c": "",
+"key": "Potrivit pentru scule, carcase, plăcuțe tehnice și obiecte de firmă"
+},
+{
+"i": 231,
+"k": "text",
+"p": "/productie",
+"t": "TEXTIL DTG & DTF",
+"c": "",
+"key": "TEXTIL DTG & DTF"
+},
+{
+"i": 232,
+"k": "text",
+"p": "/productie",
+"t": "Tricouri, polo, hanorace, șepci și echipamente de lucru",
+"c": "",
+"key": "Tricouri, polo, hanorace, șepci și echipamente de lucru"
+},
+{
+"i": 233,
+"k": "text",
+"p": "/productie",
+"t": "Detalii fine și culori care rezistă la spălări repetate",
+"c": "",
+"key": "Detalii fine și culori care rezistă la spălări repetate"
+},
+{
+"i": 234,
+"k": "text",
+"p": "/productie",
+"t": "De la 10 bucăți pentru echipe mici până la loturi de firmă",
+"c": "",
+"key": "De la # bucăți pentru echipe mici până la loturi de firmă"
+},
+{
+"i": 235,
+"k": "text",
+"p": "/productie",
+"t": "GRAVURĂ & TĂIERE LASER",
+"c": "",
+"key": "GRAVURĂ & TĂIERE LASER"
+},
+{
+"i": 236,
+"k": "text",
+"p": "/productie",
+"t": "Metal anodizat, lemn, piele ecologică și acrilic",
+"c": "",
+"key": "Metal anodizat, lemn, piele ecologică și acrilic"
+},
+{
+"i": 237,
+"k": "text",
+"p": "/productie",
+"t": "Termosuri, agende, scule, plăcuțe de sediu și trofee corporate",
+"c": "",
+"key": "Termosuri, agende, scule, plăcuțe de sediu și trofee corporate"
+},
+{
+"i": 238,
+"k": "text",
+"p": "/productie",
+"t": "Decupare curată pentru semnalistică de interior și inserții",
+"c": "",
+"key": "Decupare curată pentru semnalistică de interior și inserții"
+},
+{
+"i": 239,
+"k": "text",
+"p": "/productie",
+"t": "CUTII & AMBALAJE",
+"c": "",
+"key": "CUTII & AMBALAJE"
+},
+{
+"i": 240,
+"k": "text",
+"p": "/productie",
+"t": "Decupare digitală pe contur pentru cutii personalizate",
+"c": "",
+"key": "Decupare digitală pe contur pentru cutii personalizate"
+},
+{
+"i": 241,
+"k": "text",
+"p": "/productie",
+"t": "Inserții de protecție pentru seturi cadou și livrări e-commerce",
+"c": "",
+"key": "Inserții de protecție pentru seturi cadou și livrări e-commerce"
+},
+{
+"i": 242,
+"k": "text",
+"p": "/productie",
+"t": "Etichete de produs și ambalaje gata de lansare",
+"c": "",
+"key": "Etichete de produs și ambalaje gata de lansare"
+},
+{
+"i": 243,
+"k": "text",
+"p": "/productie",
+"t": "SEMNALISTICĂ & EXPO",
+"c": "",
+"key": "SEMNALISTICĂ & EXPO"
+},
+{
+"i": 244,
+"k": "text",
+"p": "/productie",
+"t": "Firme luminoase, casete și litere volumetrice 3D",
+"c": "",
+"key": "Firme luminoase, casete și litere volumetrice #D"
+},
+{
+"i": 245,
+"k": "text",
+"p": "/productie",
+"t": "Colantare vitrine comerciale și flote auto de firmă",
+"c": "",
+"key": "Colantare vitrine comerciale și flote auto de firmă"
+},
+{
+"i": 246,
+"k": "text",
+"p": "/productie",
+"t": "Roll-Up, Pop-Up, mese de sampling și display-uri de raft POSM",
+"c": "",
+"key": "Roll-Up, Pop-Up, mese de sampling și display-uri de raft POSM"
+},
+{
+"i": 247,
+"k": "text",
+"p": "/productie",
+"t": "02 / PACHETE B2B",
+"c": "",
+"key": "# / PACHETE B#B"
+},
+{
+"i": 248,
+"k": "text",
+"p": "/productie",
+"t": "Fiecare pachet se adaptează la cantitatea, suporturile și grafica firmei tale. Prețul stabilit înainte de producție rămâne neschimbat.",
+"c": "",
+"key": "Fiecare pachet se adaptează la cantitatea, suporturile și grafica firmei tale. Prețul stabilit înainte de producție rămâne neschimbat."
+},
+{
+"i": 249,
+"k": "text",
+"p": "/productie",
+"t": "Livrare 5–10 zile",
+"c": "",
+"key": "Livrare #–# zile"
+},
+{
+"i": 250,
+"k": "text",
+"p": "/productie",
+"t": "de la aproximativ 3.170 lei cu TVA",
+"c": "",
+"key": "de la aproximativ # lei cu TVA"
+},
+{
+"i": 251,
+"k": "text",
+"p": "/productie",
+"t": "Firmă luminoasă, litere 3D sau plăcuță de sediu, colantare vitrină sau auto, 15 tricouri ori hanorace personalizate DTG/DTF pentru echipă, cărți de vizită și etichete sau cutii personalizate.",
+"c": "",
+"key": "Firmă luminoasă, litere #D sau plăcuță de sediu, colantare vitrină sau auto, # tricouri ori hanorace personalizate DTG/DTF pentru echipă, cărți de vizită și etichete sau cutii personalizate."
+},
+{
+"i": 252,
+"k": "text",
+"p": "/productie",
+"t": "Firmă luminoasă, litere 3D sau plăcuță de sediu",
+"c": "",
+"key": "Firmă luminoasă, litere #D sau plăcuță de sediu"
+},
+{
+"i": 253,
+"k": "text",
+"p": "/productie",
+"t": "Colantare vitrină sau colantare auto cu identitatea firmei",
+"c": "",
+"key": "Colantare vitrină sau colantare auto cu identitatea firmei"
+},
+{
+"i": 254,
+"k": "text",
+"p": "/productie",
+"t": "15 tricouri sau hanorace personalizate DTG/DTF pentru echipă",
+"c": "",
+"key": "# tricouri sau hanorace personalizate DTG/DTF pentru echipă"
+},
+{
+"i": 255,
+"k": "text",
+"p": "/productie",
+"t": "Cărți de vizită și etichete sau cutii personalizate de serie mică",
+"c": "",
+"key": "Cărți de vizită și etichete sau cutii personalizate de serie mică"
+},
+{
+"i": 256,
+"k": "text",
+"p": "/productie",
+"t": "Pregătire grafică pentru producție și verificare înainte de execuție",
+"c": "",
+"key": "Pregătire grafică pentru producție și verificare înainte de execuție"
+},
+{
+"i": 257,
+"k": "text",
+"p": "/productie",
+"t": "Ideal pentru:",
+"c": "",
+"key": "Ideal pentru:"
+},
+{
+"i": 258,
+"k": "text",
+"p": "/productie",
+"t": "Firme care lansează un site, un magazin online sau un sediu nou și vor imagine unitară online și fizic.",
+"c": "",
+"key": "Firme care lansează un site, un magazin online sau un sediu nou și vor imagine unitară online și fizic."
+},
+{
+"i": 259,
+"k": "text",
+"p": "/productie",
+"t": "Probă Fizică Inclusă",
+"c": "",
+"key": "Probă Fizică Inclusă"
+},
+{
+"i": 260,
+"k": "text",
+"p": "/productie",
+"t": "Personalizare UV industrială, gravură laser sau DTF pe scule, cutii, agende, termosuri, căni, tricouri și seturi cadou de firmă. Comandă minimă 10 bucăți, cu probă fizică pe prima piesă aprobată pe poză.",
+"c": "",
+"key": "Personalizare UV industrială, gravură laser sau DTF pe scule, cutii, agende, termosuri, căni, tricouri și seturi cadou de firmă. Comandă minimă # bucăți, cu probă fizică pe prima piesă aprobată pe poză."
+},
+{
+"i": 261,
+"k": "text",
+"p": "/productie",
+"t": "Comandă minimă: 10 bucăți",
+"c": "",
+"key": "Comandă minimă: # bucăți"
+},
+{
+"i": 262,
+"k": "text",
+"p": "/productie",
+"t": "Personalizare UV industrială pe metal, plastic, lemn, sticlă și cutii",
+"c": "",
+"key": "Personalizare UV industrială pe metal, plastic, lemn, sticlă și cutii"
+},
+{
+"i": 263,
+"k": "text",
+"p": "/productie",
+"t": "Gravură laser și personalizare textilă DTF pe agende, termosuri, căni, scule și tricouri",
+"c": "",
+"key": "Gravură laser și personalizare textilă DTF pe agende, termosuri, căni, scule și tricouri"
+},
+{
+"i": 264,
+"k": "text",
+"p": "/productie",
+"t": "Seturi cadou corporate ambalate unitar cu identitatea firmei",
+"c": "",
+"key": "Seturi cadou corporate ambalate unitar cu identitatea firmei"
+},
+{
+"i": 265,
+"k": "text",
+"p": "/productie",
+"t": "Probă fizică pe 1 bucată, aprobată pe poză înainte de producția de serie",
+"c": "",
+"key": "Probă fizică pe # bucată, aprobată pe poză înainte de producția de serie"
+},
+{
+"i": 266,
+"k": "text",
+"p": "/productie",
+"t": "Companii, echipe de vânzări și parteneri B2B care oferă obiecte durabile personalizate cu logo.",
+"c": "",
+"key": "Companii, echipe de vânzări și parteneri B#B care oferă obiecte durabile personalizate cu logo."
+},
+{
+"i": 267,
+"k": "text",
+"p": "/productie",
+"t": "Roll-Up, Pop-Up, mese de sampling, display-uri de raft, panouri, firme luminoase, litere volumetrice 3D și colantare flotă auto — proiectare, producție și pregătire de livrare.",
+"c": "",
+"key": "Roll-Up, Pop-Up, mese de sampling, display-uri de raft, panouri, firme luminoase, litere volumetrice #D și colantare flotă auto — proiectare, producție și pregătire de livrare."
+},
+{
+"i": 268,
+"k": "text",
+"p": "/productie",
+"t": "Roll-Up, Pop-Up, mese de sampling și structuri pentru târguri",
+"c": "",
+"key": "Roll-Up, Pop-Up, mese de sampling și structuri pentru târguri"
+},
+{
+"i": 269,
+"k": "text",
+"p": "/productie",
+"t": "Display-uri de raft, panouri și materiale POSM pentru puncte de vânzare",
+"c": "",
+"key": "Display-uri de raft, panouri și materiale POSM pentru puncte de vânzare"
+},
+{
+"i": 270,
+"k": "text",
+"p": "/productie",
+"t": "Firme luminoase și litere volumetrice 3D de interior și exterior",
+"c": "",
+"key": "Firme luminoase și litere volumetrice #D de interior și exterior"
+},
+{
+"i": 271,
+"k": "text",
+"p": "/productie",
+"t": "Colantare flotă auto și semnalistică completă pentru sedii",
+"c": "",
+"key": "Colantare flotă auto și semnalistică completă pentru sedii"
+},
+{
+"i": 272,
+"k": "text",
+"p": "/productie",
+"t": "Proiectare, producție și pregătire de livrare într-un singur loc",
+"c": "",
+"key": "Proiectare, producție și pregătire de livrare într-un singur loc"
+},
+{
+"i": 273,
+"k": "text",
+"p": "/productie",
+"t": "Producători, distribuitori și firme care participă la expoziții sau își echipează magazinele și flota.",
+"c": "",
+"key": "Producători, distribuitori și firme care participă la expoziții sau își echipează magazinele și flota."
+},
+{
+"i": 274,
+"k": "text",
+"p": "/productie",
+"t": "03 / CUM LUCRĂM",
+"c": "",
+"key": "# / CUM LUCRĂM"
+},
+{
+"i": 275,
+"k": "text",
+"p": "/productie",
+"t": "Ne trimiți produsele, cantitățile și sigla în format vectorial (PDF, AI, SVG sau EPS).",
+"c": "",
+"key": "Ne trimiți produsele, cantitățile și sigla în format vectorial (PDF, AI, SVG sau EPS)."
+},
+{
+"i": 276,
+"k": "text",
+"p": "/productie",
+"t": "Primești costul total, termenul de execuție și simularea de poziționare înainte să pornim.",
+"c": "",
+"key": "Primești costul total, termenul de execuție și simularea de poziționare înainte să pornim."
+},
+{
+"i": 277,
+"k": "text",
+"p": "/productie",
+"t": "Executăm prima piesă fizică și ți-o trimitem pe poză pentru aprobare, înainte de serie.",
+"c": "",
+"key": "Executăm prima piesă fizică și ți-o trimitem pe poză pentru aprobare, înainte de serie."
+},
+{
+"i": 278,
+"k": "text",
+"p": "/productie",
+"t": "Tipărim și verificăm întregul lot, apoi îl pregătim de livrare prin curier sau ridicare directă.",
+"c": "",
+"key": "Tipărim și verificăm întregul lot, apoi îl pregătim de livrare prin curier sau ridicare directă."
+},
+{
+"i": 279,
+"k": "text",
+"p": "/productie",
+"t": "Spune-ne ce materiale ai nevoie și în ce cantitate. Îți trimitem oferta în cel mult 24 de ore lucrătoare.",
+"c": "",
+"key": "Spune-ne ce materiale ai nevoie și în ce cantitate. Îți trimitem oferta în cel mult # de ore lucrătoare."
+},
+{
+"i": 280,
+"k": "text",
+"p": "/productie",
+"t": "Vezi toate serviciile →",
+"c": "",
+"key": "Vezi toate serviciile →"
+},
+{
+"i": 281,
+"k": "linie",
+"p": "/productie",
+"t": "Branding fizic și producție.",
+"c": "",
+"key": "Branding fizic și producție."
+},
+{
+"i": 282,
+"k": "linie",
+"p": "/productie",
+"t": "De la probă la serie.",
+"c": "",
+"key": "De la probă la serie."
+},
+{
+"i": 283,
+"k": "linie",
+"p": "/productie",
+"t": "Producție industrială pentru firme.",
+"c": "",
+"key": "Producție industrială pentru firme."
+},
+{
+"i": 284,
+"k": "linie",
+"p": "/productie",
+"t": "Print direct pe suprafețe rigide",
+"c": "",
+"key": "Print direct pe suprafețe rigide"
+},
+{
+"i": 285,
+"k": "linie",
+"p": "/productie",
+"t": "Echipamente și textile cu logo",
+"c": "",
+"key": "Echipamente și textile cu logo"
+},
+{
+"i": 286,
+"k": "linie",
+"p": "/productie",
+"t": "Marcaj permanent de precizie",
+"c": "",
+"key": "Marcaj permanent de precizie"
+},
+{
+"i": 287,
+"k": "linie",
+"p": "/productie",
+"t": "Serii mici fără cost de matriță",
+"c": "",
+"key": "Serii mici fără cost de matriță"
+},
+{
+"i": 288,
+"k": "linie",
+"p": "/productie",
+"t": "Firme luminoase, colantare și standuri",
+"c": "",
+"key": "Firme luminoase, colantare și standuri"
+},
+{
+"i": 289,
+"k": "linie",
+"p": "/productie",
+"t": "Trei direcții clare, cu preț de pornire.",
+"c": "",
+"key": "Trei direcții clare, cu preț de pornire."
+},
+{
+"i": 290,
+"k": "linie",
+"p": "/productie",
+"t": "Identitate Fizică de Lansare",
+"c": "",
+"key": "Identitate Fizică de Lansare"
+},
+{
+"i": 291,
+"k": "linie",
+"p": "/productie",
+"t": "Cadouri Corporate & Obiecte cu Logo",
+"c": "",
+"key": "Cadouri Corporate & Obiecte cu Logo"
+},
+{
+"i": 292,
+"k": "linie",
+"p": "/productie",
+"t": "Standuri Expo, POSM & Semnalistică",
+"c": "",
+"key": "Standuri Expo, POSM & Semnalistică"
+},
+{
+"i": 293,
+"k": "linie",
+"p": "/productie",
+"t": "Patru pași, fără surprize.",
+"c": "",
+"key": "Patru pași, fără surprize."
+},
+{
+"i": 294,
+"k": "linie",
+"p": "/productie",
+"t": "Brief & logo vectorial",
+"c": "",
+"key": "Brief & logo vectorial"
+},
+{
+"i": 295,
+"k": "linie",
+"p": "/productie",
+"t": "Ofertă clară de la început",
+"c": "",
+"key": "Ofertă clară de la început"
+},
+{
+"i": 296,
+"k": "linie",
+"p": "/productie",
+"t": "Probă pe prima bucată",
+"c": "",
+"key": "Probă pe prima bucată"
+},
+{
+"i": 297,
+"k": "linie",
+"p": "/productie",
+"t": "Producție și livrare",
+"c": "",
+"key": "Producție și livrare"
+},
+{
+"i": 298,
+"k": "title",
+"p": "/productie",
+"t": "Branding Fizic & Producție — Reverb Digital | Reverb",
+"c": "",
+"key": "Branding Fizic & Producție — Reverb Digital | Reverb"
+},
+{
+"i": 299,
 "k": "text",
 "p": "/pachete",
 "t": "[ SITE-URI • MAGAZINE ONLINE • CLIPURI VIDEO ]",
@@ -1704,7 +2392,7 @@
 "key": "[ SITE-URI • MAGAZINE ONLINE • CLIPURI VIDEO ]"
 },
 {
-"i": 214,
+"i": 300,
 "k": "text",
 "p": "/pachete",
 "t": "Facem site-uri de prezentare și magazine online. Site de la €267 + TVA (aproximativ 1.730 lei cu TVA), magazin online de la €690 + TVA (aproximativ 4.460 lei cu TVA).",
@@ -1712,7 +2400,7 @@
 "key": "Facem site-uri de prezentare și magazine online. Site de la €# + TVA (aproximativ # lei cu TVA), magazin online de la €# + TVA (aproximativ # lei cu TVA)."
 },
 {
-"i": 215,
+"i": 301,
 "k": "text",
 "p": "/pachete",
 "t": "Vezi un exemplu de cost total ↓",
@@ -1720,7 +2408,7 @@
 "key": "Vezi un exemplu de cost total ↓"
 },
 {
-"i": 216,
+"i": 302,
 "k": "text",
 "p": "/pachete",
 "t": "Fiecare pachet are lista lui cu ce primești și un termen ferm de predare și se adaptează proiectului tău. Prețul stabilit la început nu se mai schimbă: orice lucru în plus îl aprobi tu înainte, cu prețul lui. Ce construim poate fi găsit pe Google și de oamenii care întreabă ChatGPT.",
@@ -1728,7 +2416,7 @@
 "key": "Fiecare pachet are lista lui cu ce primești și un termen ferm de predare și se adaptează proiectului tău. Prețul stabilit la început nu se mai schimbă: orice lucru în plus îl aprobi tu înainte, cu prețul lui. Ce construim poate fi găsit pe Google și de oamenii care întreabă ChatGPT."
 },
 {
-"i": 217,
+"i": 303,
 "k": "text",
 "p": "/pachete",
 "t": "Cauți clipuri pentru rețelele sociale?",
@@ -1736,7 +2424,7 @@
 "key": "Cauți clipuri pentru rețelele sociale?"
 },
 {
-"i": 218,
+"i": 304,
 "k": "text",
 "p": "/pachete",
 "t": "Vezi pachetele video ↓",
@@ -1744,7 +2432,7 @@
 "key": "Vezi pachetele video ↓"
 },
 {
-"i": 219,
+"i": 305,
 "k": "text",
 "p": "/pachete",
 "t": "Fără contract obligatoriu pe 12 luni: testezi o lună, măsori rezultatele și decizi dacă dorești continuarea.",
@@ -1752,7 +2440,7 @@
 "key": "Fără contract obligatoriu pe # luni: testezi o lună, măsori rezultatele și decizi dacă dorești continuarea."
 },
 {
-"i": 220,
+"i": 306,
 "k": "text",
 "p": "/pachete",
 "t": "01 / SITE-URI ȘI MAGAZINE",
@@ -1760,7 +2448,7 @@
 "key": "# / SITE-URI ȘI MAGAZINE"
 },
 {
-"i": 221,
+"i": 307,
 "k": "text",
 "p": "/pachete",
 "t": "Site-uri de prezentare și magazine online cu preț stabilit de la început: de la un început simplu, până la sisteme complete cu clipuri video și proiecte pentru companii mari.",
@@ -1768,7 +2456,7 @@
 "key": "Site-uri de prezentare și magazine online cu preț stabilit de la început: de la un început simplu, până la sisteme complete cu clipuri video și proiecte pentru companii mari."
 },
 {
-"i": 222,
+"i": 308,
 "k": "text",
 "p": "/pachete",
 "t": "„Cere acest pachet” deschide un formular scurt. Îți răspundem în cel mult 24 de ore lucrătoare, fără nicio obligație.",
@@ -1776,7 +2464,7 @@
 "key": "„Cere acest pachet” deschide un formular scurt. Îți răspundem în cel mult # de ore lucrătoare, fără nicio obligație."
 },
 {
-"i": 223,
+"i": 309,
 "k": "text",
 "p": "/pachete",
 "t": "Două exemple, cu tot ce se adaugă la prețul pachetului.",
@@ -1784,7 +2472,7 @@
 "key": "Două exemple, cu tot ce se adaugă la prețul pachetului."
 },
 {
-"i": 224,
+"i": 310,
 "k": "text",
 "p": "/pachete",
 "t": "Ne plătești o singură dată €267 + TVA (aproximativ 1.730 lei cu TVA): jumătate la început, jumătate la predare.",
@@ -1792,7 +2480,7 @@
 "key": "Ne plătești o singură dată €# + TVA (aproximativ # lei cu TVA): jumătate la început, jumătate la predare."
 },
 {
-"i": 225,
+"i": 311,
 "k": "text",
 "p": "/pachete",
 "t": "Domeniul (numele site-ului, de exemplu numele-firmei.ro): câteva zeci de lei pe an, plătiți de tine firmei de la care îl cumperi.",
@@ -1800,7 +2488,7 @@
 "key": "Domeniul (numele site-ului, de exemplu numele-firmei.ro): câteva zeci de lei pe an, plătiți de tine firmei de la care îl cumperi."
 },
 {
-"i": 226,
+"i": 312,
 "k": "text",
 "p": "/pachete",
 "t": "Găzduirea (locul unde stă site-ul pe internet): inclusă în primul an. Din al doilea an, €60 / an + TVA sau muți site-ul la altă firmă de găzduire.",
@@ -1808,7 +2496,7 @@
 "key": "Găzduirea (locul unde stă site-ul pe internet): inclusă în primul an. Din al doilea an, €# / an + TVA sau muți site-ul la altă firmă de găzduire."
 },
 {
-"i": 227,
+"i": 313,
 "k": "text",
 "p": "/pachete",
 "t": "Pe scurt: în primul an €267 și domeniul; apoi €60 / an și domeniul.",
@@ -1816,7 +2504,7 @@
 "key": "Pe scurt: în primul an €# și domeniul; apoi €# / an și domeniul."
 },
 {
-"i": 228,
+"i": 314,
 "k": "text",
 "p": "/pachete",
 "t": "Pentru magazin nu ne plătești nimic lunar.",
@@ -1824,7 +2512,7 @@
 "key": "Pentru magazin nu ne plătești nimic lunar."
 },
 {
-"i": 229,
+"i": 315,
 "k": "text",
 "p": "/pachete",
 "t": "Plătești și dacă nu vinzi nimic: găzduirea, domeniul și programul de facturare. Le plătești tu, direct firmelor respective.",
@@ -1832,7 +2520,7 @@
 "key": "Plătești și dacă nu vinzi nimic: găzduirea, domeniul și programul de facturare. Le plătești tu, direct firmelor respective."
 },
 {
-"i": 230,
+"i": 316,
 "k": "text",
 "p": "/pachete",
 "t": "Plătești doar când vinzi: un comision la fiecare plată cu cardul și curierul la fiecare colet.",
@@ -1840,7 +2528,7 @@
 "key": "Plătești doar când vinzi: un comision la fiecare plată cu cardul și curierul la fiecare colet."
 },
 {
-"i": 231,
+"i": 317,
 "k": "text",
 "p": "/pachete",
 "t": "Îți spunem dinainte ce să alegi și cât costă fiecare, apoi le legăm noi de magazin.",
@@ -1848,7 +2536,7 @@
 "key": "Îți spunem dinainte ce să alegi și cât costă fiecare, apoi le legăm noi de magazin."
 },
 {
-"i": 232,
+"i": 318,
 "k": "text",
 "p": "/pachete",
 "t": "Exemple de prețuri pentru un magazin mic",
@@ -1856,7 +2544,7 @@
 "key": "Exemple de prețuri pentru un magazin mic"
 },
 {
-"i": 233,
+"i": 319,
 "k": "text",
 "p": "/pachete",
 "t": "Pe scurt, dacă nu vinzi nimic: între 75 și 90 de lei pe lună în primii patru ani (găzduirea și programul de facturare, cu TVA), apoi între 150 și 180 de lei pe lună, plus domeniul. Sumele sunt aproximative.",
@@ -1864,7 +2552,7 @@
 "key": "Pe scurt, dacă nu vinzi nimic: între # și # de lei pe lună în primii patru ani (găzduirea și programul de facturare, cu TVA), apoi între # și # de lei pe lună, plus domeniul. Sumele sunt aproximative."
 },
 {
-"i": 234,
+"i": 320,
 "k": "text",
 "p": "/pachete",
 "t": "Sunt prețurile de listă ale acestor firme, nu ale noastre, citite pe 13.11.2026. Se pot schimba, iar contractul tău poate avea alt preț. Îți spunem dinainte cu ce firme putem lega magazinul.",
@@ -1872,7 +2560,7 @@
 "key": "Sunt prețurile de listă ale acestor firme, nu ale noastre, citite pe #. Se pot schimba, iar contractul tău poate avea alt preț. Îți spunem dinainte cu ce firme putem lega magazinul."
 },
 {
-"i": 235,
+"i": 321,
 "k": "text",
 "p": "/pachete",
 "t": "Găzduirea: la Hostinger, cel mai ieftin plan pentru magazine se plătește pe 48 de luni dinainte: 143,52 € o dată (aproximativ 770 de lei), adică 2,99 € pe lună, preț de promoție. După aceea costă 16,99 € pe lună (aproximativ 90 de lei).",
@@ -1880,7 +2568,7 @@
 "key": "Găzduirea: la Hostinger, cel mai ieftin plan pentru magazine se plătește pe # de luni dinainte: # € o dată (aproximativ # de lei), adică # € pe lună, preț de promoție. După aceea costă # € pe lună (aproximativ # de lei)."
 },
 {
-"i": 236,
+"i": 322,
 "k": "text",
 "p": "/pachete",
 "t": "Programul de facturare: la FGO, abonamentul care se leagă de magazin (GO Premium) costă 57 de lei pe lună plus TVA, adică aproximativ 69 de lei, sau 570 de lei pe an plus TVA.",
@@ -1888,7 +2576,7 @@
 "key": "Programul de facturare: la FGO, abonamentul care se leagă de magazin (GO Premium) costă # de lei pe lună plus TVA, adică aproximativ # de lei, sau # de lei pe an plus TVA."
 },
 {
-"i": 237,
+"i": 323,
 "k": "text",
 "p": "/pachete",
 "t": "Plata cu cardul: la NETOPIA, 1,19% din sumă plus 0,30 lei la fiecare plată. La o comandă de 200 de lei, asta înseamnă 2,68 lei.",
@@ -1896,7 +2584,7 @@
 "key": "Plata cu cardul: la NETOPIA, #% din sumă plus # lei la fiecare plată. La o comandă de # de lei, asta înseamnă # lei."
 },
 {
-"i": 238,
+"i": 324,
 "k": "text",
 "p": "/pachete",
 "t": "Curierul: în lista de prețuri Cargus pentru firme cu contract, un colet de până la 1 kg trimis în altă localitate costă 27,83 lei, iar fiecare kilogram în plus 2,30 lei. Dacă clientul plătește la livrare, se adaugă 8,47 lei. Costul curierului îl poți trece la client, ca taxă de livrare.",
@@ -1904,7 +2592,7 @@
 "key": "Curierul: în lista de prețuri Cargus pentru firme cu contract, un colet de până la # kg trimis în altă localitate costă # lei, iar fiecare kilogram în plus # lei. Dacă clientul plătește la livrare, se adaugă # lei. Costul curierului îl poți trece la client, ca taxă de livrare."
 },
 {
-"i": 239,
+"i": 325,
 "k": "text",
 "p": "/pachete",
 "t": "Doar FGO scrie clar că prețul este fără TVA; la celelalte trei nu e clar dacă se mai adaugă TVA.",
@@ -1912,7 +2600,7 @@
 "key": "Doar FGO scrie clar că prețul este fără TVA; la celelalte trei nu e clar dacă se mai adaugă TVA."
 },
 {
-"i": 240,
+"i": 326,
 "k": "text",
 "p": "/pachete",
 "t": "7–10 zile",
@@ -1920,7 +2608,7 @@
 "key": "#–# zile"
 },
 {
-"i": 241,
+"i": 327,
 "k": "text",
 "p": "/pachete",
 "t": "aproximativ 1.730 lei cu TVA",
@@ -1928,7 +2616,7 @@
 "key": "aproximativ # lei cu TVA"
 },
 {
-"i": 242,
+"i": 328,
 "k": "text",
 "p": "/pachete",
 "t": "Site de prezentare cu până la 5 pagini, construit pornind de la un stil din galeria noastră de concepte și adaptat la firma ta: culori, texte, poze.",
@@ -1936,7 +2624,7 @@
 "key": "Site de prezentare cu până la # pagini, construit pornind de la un stil din galeria noastră de concepte și adaptat la firma ta: culori, texte, poze."
 },
 {
-"i": 243,
+"i": 329,
 "k": "text",
 "p": "/pachete",
 "t": "Design pornit dintr-un stil din galeria noastră, adaptat mărcii tale",
@@ -1944,7 +2632,7 @@
 "key": "Design pornit dintr-un stil din galeria noastră, adaptat mărcii tale"
 },
 {
-"i": 244,
+"i": 330,
 "k": "text",
 "p": "/pachete",
 "t": "Formular de contact, WhatsApp și hartă Google",
@@ -1952,7 +2640,7 @@
 "key": "Formular de contact, WhatsApp și hartă Google"
 },
 {
-"i": 245,
+"i": 331,
 "k": "text",
 "p": "/pachete",
 "t": "Optimizat pentru telefon și pentru viteză",
@@ -1960,7 +2648,7 @@
 "key": "Optimizat pentru telefon și pentru viteză"
 },
 {
-"i": 246,
+"i": 332,
 "k": "text",
 "p": "/pachete",
 "t": "Textele și pozele vin de la tine; două runde de modificări incluse",
@@ -1968,7 +2656,7 @@
 "key": "Textele și pozele vin de la tine; două runde de modificări incluse"
 },
 {
-"i": 247,
+"i": 333,
 "k": "text",
 "p": "/pachete",
 "t": "30 de zile de sprijin după lansare: WhatsApp, telefon și întâlniri online sau la biroul nostru din Focșani",
@@ -1976,15 +2664,7 @@
 "key": "# de zile de sprijin după lansare: WhatsApp, telefon și întâlniri online sau la biroul nostru din Focșani"
 },
 {
-"i": 248,
-"k": "text",
-"p": "/pachete",
-"t": "Ideal pentru:",
-"c": "",
-"key": "Ideal pentru:"
-},
-{
-"i": 249,
+"i": 334,
 "k": "text",
 "p": "/pachete",
 "t": "Firme mici, cabinete și meșteri care au nevoie repede de o prezență online corectă, cu buget mic.",
@@ -1992,7 +2672,7 @@
 "key": "Firme mici, cabinete și meșteri care au nevoie repede de o prezență online corectă, cu buget mic."
 },
 {
-"i": 250,
+"i": 335,
 "k": "text",
 "p": "/pachete",
 "t": "Site de prezentare cu 3–5 pagini, foarte rapid, cu design făcut doar pentru tine, formular de contact, hartă Google și WhatsApp, plus 15 clipuri video pentru lansare.",
@@ -2000,7 +2680,7 @@
 "key": "Site de prezentare cu #–# pagini, foarte rapid, cu design făcut doar pentru tine, formular de contact, hartă Google și WhatsApp, plus # clipuri video pentru lansare."
 },
 {
-"i": 251,
+"i": 336,
 "k": "text",
 "p": "/pachete",
 "t": "Site foarte rapid: se încarcă în sub 1,2 secunde",
@@ -2008,7 +2688,7 @@
 "key": "Site foarte rapid: se încarcă în sub # secunde"
 },
 {
-"i": 252,
+"i": 337,
 "k": "text",
 "p": "/pachete",
 "t": "Design exclusiv, fără șabloane",
@@ -2016,7 +2696,7 @@
 "key": "Design exclusiv, fără șabloane"
 },
 {
-"i": 253,
+"i": 338,
 "k": "text",
 "p": "/pachete",
 "t": "Arată bine și pe telefon",
@@ -2024,7 +2704,7 @@
 "key": "Arată bine și pe telefon"
 },
 {
-"i": 254,
+"i": 339,
 "k": "text",
 "p": "/pachete",
 "t": "Pregătit ca să fie găsit de Google și de asistenții AI (ChatGPT, Gemini)",
@@ -2032,7 +2712,7 @@
 "key": "Pregătit ca să fie găsit de Google și de asistenții AI (ChatGPT, Gemini)"
 },
 {
-"i": 255,
+"i": 340,
 "k": "text",
 "p": "/pachete",
 "t": "15 clipuri video scurte pentru lansare",
@@ -2040,7 +2720,7 @@
 "key": "# clipuri video scurte pentru lansare"
 },
 {
-"i": 256,
+"i": 341,
 "k": "text",
 "p": "/pachete",
 "t": "Firme de servicii, cabinete, consultanți și ateliere care intră serios în online.",
@@ -2048,7 +2728,7 @@
 "key": "Firme de servicii, cabinete, consultanți și ateliere care intră serios în online."
 },
 {
-"i": 257,
+"i": 342,
 "k": "text",
 "p": "/pachete",
 "t": "Magazin online pe WooCommerce, o platformă de magazine foarte răspândită, pornit dintr-o temă pregătită de noi. Clientul plătește cu cardul, eticheta de curier (AWB) iese direct din comandă, iar factura se emite singură. Îți încărcăm primele 50 de produse.",
@@ -2056,7 +2736,7 @@
 "key": "Magazin online pe WooCommerce, o platformă de magazine foarte răspândită, pornit dintr-o temă pregătită de noi. Clientul plătește cu cardul, eticheta de curier (AWB) iese direct din comandă, iar factura se emite singură. Îți încărcăm primele # de produse."
 },
 {
-"i": 258,
+"i": 343,
 "k": "text",
 "p": "/pachete",
 "t": "Plată cu cardul, ramburs și transfer bancar",
@@ -2064,7 +2744,7 @@
 "key": "Plată cu cardul, ramburs și transfer bancar"
 },
 {
-"i": 259,
+"i": 344,
 "k": "text",
 "p": "/pachete",
 "t": "Un curier integrat: eticheta de curier (AWB) se face din comandă",
@@ -2072,7 +2752,7 @@
 "key": "Un curier integrat: eticheta de curier (AWB) se face din comandă"
 },
 {
-"i": 260,
+"i": 345,
 "k": "text",
 "p": "/pachete",
 "t": "Facturare automată, prin FGO sau SmartBill (programe de facturare)",
@@ -2080,7 +2760,7 @@
 "key": "Facturare automată, prin FGO sau SmartBill (programe de facturare)"
 },
 {
-"i": 261,
+"i": 346,
 "k": "text",
 "p": "/pachete",
 "t": "Temă pregătită de noi, adaptată mărcii tale; două runde de modificări",
@@ -2088,7 +2768,7 @@
 "key": "Temă pregătită de noi, adaptată mărcii tale; două runde de modificări"
 },
 {
-"i": 262,
+"i": 347,
 "k": "text",
 "p": "/pachete",
 "t": "Producători locali și magazine mici care vor să înceapă să vândă online fără o investiție mare.",
@@ -2096,7 +2776,7 @@
 "key": "Producători locali și magazine mici care vor să înceapă să vândă online fără o investiție mare."
 },
 {
-"i": 263,
+"i": 348,
 "k": "text",
 "p": "/pachete",
 "t": "Sistem Complet",
@@ -2104,7 +2784,7 @@
 "key": "Sistem Complet"
 },
 {
-"i": 264,
+"i": 349,
 "k": "text",
 "p": "/pachete",
 "t": "Magazin online complet, cu plată cu cardul, facturare automată și AWB la curieri, un panou din care îți administrezi singur produsele și comenzile, plus 30 de clipuri video pentru lansare.",
@@ -2112,7 +2792,7 @@
 "key": "Magazin online complet, cu plată cu cardul, facturare automată și AWB la curieri, un panou din care îți administrezi singur produsele și comenzile, plus # de clipuri video pentru lansare."
 },
 {
-"i": 265,
+"i": 350,
 "k": "text",
 "p": "/pachete",
 "t": "Magazin online complet, cu plată cu cardul și curieri",
@@ -2120,7 +2800,7 @@
 "key": "Magazin online complet, cu plată cu cardul și curieri"
 },
 {
-"i": 266,
+"i": 351,
 "k": "text",
 "p": "/pachete",
 "t": "Panou de administrare pentru produse și comenzi: WooCommerce sau unul construit la comandă",
@@ -2128,7 +2808,7 @@
 "key": "Panou de administrare pentru produse și comenzi: WooCommerce sau unul construit la comandă"
 },
 {
-"i": 267,
+"i": 352,
 "k": "text",
 "p": "/pachete",
 "t": "Facturare automată FGO sau SmartBill și AWB generat pe loc",
@@ -2136,7 +2816,7 @@
 "key": "Facturare automată FGO sau SmartBill și AWB generat pe loc"
 },
 {
-"i": 268,
+"i": 353,
 "k": "text",
 "p": "/pachete",
 "t": "Catalog de produse organizat ca să fie ușor de cumpărat",
@@ -2144,7 +2824,7 @@
 "key": "Catalog de produse organizat ca să fie ușor de cumpărat"
 },
 {
-"i": 269,
+"i": 354,
 "k": "text",
 "p": "/pachete",
 "t": "30 de clipuri video de prezentare a produselor, pentru lansare",
@@ -2152,7 +2832,7 @@
 "key": "# de clipuri video de prezentare a produselor, pentru lansare"
 },
 {
-"i": 270,
+"i": 355,
 "k": "text",
 "p": "/pachete",
 "t": "Magazine, distribuitori, producători locali și mărci în creștere care vor să vândă mult online.",
@@ -2160,7 +2840,7 @@
 "key": "Magazine, distribuitori, producători locali și mărci în creștere care vor să vândă mult online."
 },
 {
-"i": 271,
+"i": 356,
 "k": "text",
 "p": "/pachete",
 "t": "Proiect dedicat",
@@ -2168,15 +2848,7 @@
 "key": "Proiect dedicat"
 },
 {
-"i": 272,
-"k": "text",
-"p": "/pachete",
-"t": "de la aproximativ 21.440 lei cu TVA",
-"c": "",
-"key": "de la aproximativ # lei cu TVA"
-},
-{
-"i": 273,
+"i": 357,
 "k": "text",
 "p": "/pachete",
 "t": "Portaluri pentru clienți și parteneri, automatizarea muncii repetitive din firmă, asistenți AI care lucrează singuri și găzduire securizată.",
@@ -2184,7 +2856,7 @@
 "key": "Portaluri pentru clienți și parteneri, automatizarea muncii repetitive din firmă, asistenți AI care lucrează singuri și găzduire securizată."
 },
 {
-"i": 274,
+"i": 358,
 "k": "text",
 "p": "/pachete",
 "t": "Infrastructură proprie, care crește odată cu firma",
@@ -2192,7 +2864,7 @@
 "key": "Infrastructură proprie, care crește odată cu firma"
 },
 {
-"i": 275,
+"i": 359,
 "k": "text",
 "p": "/pachete",
 "t": "Portaluri securizate pentru clienți și parteneri",
@@ -2200,7 +2872,7 @@
 "key": "Portaluri securizate pentru clienți și parteneri"
 },
 {
-"i": 276,
+"i": 360,
 "k": "text",
 "p": "/pachete",
 "t": "Analiza proceselor din firmă și asistenți AI care preiau munca repetitivă",
@@ -2208,7 +2880,7 @@
 "key": "Analiza proceselor din firmă și asistenți AI care preiau munca repetitivă"
 },
 {
-"i": 277,
+"i": 361,
 "k": "text",
 "p": "/pachete",
 "t": "Securitate și reguli de lucru la standard internațional",
@@ -2216,7 +2888,7 @@
 "key": "Securitate și reguli de lucru la standard internațional"
 },
 {
-"i": 278,
+"i": 362,
 "k": "text",
 "p": "/pachete",
 "t": "Supraveghere permanentă și timp de răspuns garantat prin contract",
@@ -2224,7 +2896,7 @@
 "key": "Supraveghere permanentă și timp de răspuns garantat prin contract"
 },
 {
-"i": 279,
+"i": 363,
 "k": "text",
 "p": "/pachete",
 "t": "Companii mari și organizații care au nevoie de sisteme digitale pe care se pot baza.",
@@ -2232,7 +2904,7 @@
 "key": "Companii mari și organizații care au nevoie de sisteme digitale pe care se pot baza."
 },
 {
-"i": 280,
+"i": 364,
 "k": "text",
 "p": "/pachete",
 "t": "02 / CLIPURI PENTRU REȚELELE SOCIALE",
@@ -2240,7 +2912,7 @@
 "key": "# / CLIPURI PENTRU REȚELELE SOCIALE"
 },
 {
-"i": 281,
+"i": 365,
 "k": "text",
 "p": "/pachete",
 "t": "Facem cu AI clipuri scurte și imagini pentru TikTok, Reels, Shorts și Facebook: produsele tale arătate pe rând, cu text pe ecran. Tu nu filmezi nimic.",
@@ -2248,7 +2920,7 @@
 "key": "Facem cu AI clipuri scurte și imagini pentru TikTok, Reels, Shorts și Facebook: produsele tale arătate pe rând, cu text pe ecran. Tu nu filmezi nimic."
 },
 {
-"i": 282,
+"i": 366,
 "k": "text",
 "p": "/pachete",
 "t": "Livrabil săptămânal",
@@ -2256,7 +2928,7 @@
 "key": "Livrabil săptămânal"
 },
 {
-"i": 283,
+"i": 367,
 "k": "text",
 "p": "/pachete",
 "t": "aproximativ 2.130 lei cu TVA / lună",
@@ -2264,7 +2936,7 @@
 "key": "aproximativ # lei cu TVA / lună"
 },
 {
-"i": 284,
+"i": 368,
 "k": "text",
 "p": "/pachete",
 "t": "12 clipuri video scurte și 12 caruseluri de produs pe lună, făcute cu AI și gândite pentru TikTok, Reels și YouTube Shorts.",
@@ -2272,7 +2944,7 @@
 "key": "# clipuri video scurte și # caruseluri de produs pe lună, făcute cu AI și gândite pentru TikTok, Reels și YouTube Shorts."
 },
 {
-"i": 285,
+"i": 369,
 "k": "text",
 "p": "/pachete",
 "t": "Raport lunar: câți oameni ți-au văzut clipurile",
@@ -2280,7 +2952,7 @@
 "key": "Raport lunar: câți oameni ți-au văzut clipurile"
 },
 {
-"i": 286,
+"i": 370,
 "k": "text",
 "p": "/pachete",
 "t": "Firme locale, servicii, clinici și ateliere care vor prezență video constantă fără costuri de filmare clasică.",
@@ -2288,7 +2960,7 @@
 "key": "Firme locale, servicii, clinici și ateliere care vor prezență video constantă fără costuri de filmare clasică."
 },
 {
-"i": 287,
+"i": 371,
 "k": "text",
 "p": "/pachete",
 "t": "Alege Pachetul →",
@@ -2296,7 +2968,7 @@
 "key": "Alege Pachetul →"
 },
 {
-"i": 288,
+"i": 372,
 "k": "text",
 "p": "/pachete",
 "t": "Cel Mai Solicitat",
@@ -2304,7 +2976,7 @@
 "key": "Cel Mai Solicitat"
 },
 {
-"i": 289,
+"i": 373,
 "k": "text",
 "p": "/pachete",
 "t": "Livrare zilnică",
@@ -2312,7 +2984,7 @@
 "key": "Livrare zilnică"
 },
 {
-"i": 290,
+"i": 374,
 "k": "text",
 "p": "/pachete",
 "t": "30 de clipuri video pe lună, câte unul în fiecare zi, plus 30 de postări grafice. Arătăm utilajele, produsele și serviciile tale în acțiune, cu voce generată cu AI și montaj alert.",
@@ -2320,7 +2992,7 @@
 "key": "# de clipuri video pe lună, câte unul în fiecare zi, plus # de postări grafice. Arătăm utilajele, produsele și serviciile tale în acțiune, cu voce generată cu AI și montaj alert."
 },
 {
-"i": 291,
+"i": 375,
 "k": "text",
 "p": "/pachete",
 "t": "Scenarii scrise ca să vândă",
@@ -2328,7 +3000,7 @@
 "key": "Scenarii scrise ca să vândă"
 },
 {
-"i": 292,
+"i": 376,
 "k": "text",
 "p": "/pachete",
 "t": "O discuție pe săptămână: ce a mers și ce schimbăm",
@@ -2336,7 +3008,7 @@
 "key": "O discuție pe săptămână: ce a mers și ce schimbăm"
 },
 {
-"i": 293,
+"i": 377,
 "k": "text",
 "p": "/pachete",
 "t": "Magazine online, distribuitori și companii care vor creștere accelerată prin volum susținut.",
@@ -2344,7 +3016,7 @@
 "key": "Magazine online, distribuitori și companii care vor creștere accelerată prin volum susținut."
 },
 {
-"i": 294,
+"i": 378,
 "k": "text",
 "p": "/pachete",
 "t": "3 livrări zilnice",
@@ -2352,7 +3024,7 @@
 "key": "# livrări zilnice"
 },
 {
-"i": 295,
+"i": 379,
 "k": "text",
 "p": "/pachete",
 "t": "90 de clipuri video pe lună, câte 3 pe zi, pentru mărci și magazine mari care vor să fie văzute zilnic de toți cei interesați de domeniul lor.",
@@ -2360,7 +3032,7 @@
 "key": "# de clipuri video pe lună, câte # pe zi, pentru mărci și magazine mari care vor să fie văzute zilnic de toți cei interesați de domeniul lor."
 },
 {
-"i": 296,
+"i": 380,
 "k": "text",
 "p": "/pachete",
 "t": "90 de clipuri video scurte pe lună, 3 în fiecare zi",
@@ -2368,7 +3040,7 @@
 "key": "# de clipuri video scurte pe lună, # în fiecare zi"
 },
 {
-"i": 297,
+"i": 381,
 "k": "text",
 "p": "/pachete",
 "t": "Publicare pe mai multe conturi",
@@ -2376,7 +3048,7 @@
 "key": "Publicare pe mai multe conturi"
 },
 {
-"i": 298,
+"i": 382,
 "k": "text",
 "p": "/pachete",
 "t": "Testăm mai multe variante de mesaj și păstrăm ce vinde",
@@ -2384,7 +3056,7 @@
 "key": "Testăm mai multe variante de mesaj și păstrăm ce vinde"
 },
 {
-"i": 299,
+"i": 383,
 "k": "text",
 "p": "/pachete",
 "t": "Voce în mai multe limbi, la cerere",
@@ -2392,7 +3064,7 @@
 "key": "Voce în mai multe limbi, la cerere"
 },
 {
-"i": 300,
+"i": 384,
 "k": "text",
 "p": "/pachete",
 "t": "Suport cu prioritate, la orice oră",
@@ -2400,7 +3072,7 @@
 "key": "Suport cu prioritate, la orice oră"
 },
 {
-"i": 301,
+"i": 385,
 "k": "text",
 "p": "/pachete",
 "t": "Retaileri mari, mărci naționale și firme cu cataloage mari de produse.",
@@ -2408,7 +3080,31 @@
 "key": "Retaileri mari, mărci naționale și firme cu cataloage mari de produse."
 },
 {
-"i": 302,
+"i": 386,
+"k": "text",
+"p": "/pachete",
+"t": "03 / BRANDING FIZIC ȘI PRODUCȚIE",
+"c": "",
+"key": "# / BRANDING FIZIC ȘI PRODUCȚIE"
+},
+{
+"i": 387,
+"k": "text",
+"p": "/pachete",
+"t": "Print UV industrial, personalizare textilă DTG/DTF, gravură laser, cutii de serie mică, firme luminoase și standuri expo.",
+"c": "Print UV industrial, personalizare textilă DTG/DTF, gravură laser, cutii de serie mică, firme luminoase și standuri expo. Vezi pagina dedicată Producție →",
+"key": "Print UV industrial, personalizare textilă DTG/DTF, gravură laser, cutii de serie mică, firme luminoase și standuri expo."
+},
+{
+"i": 388,
+"k": "text",
+"p": "/pachete",
+"t": "Vezi pagina dedicată Producție →",
+"c": "",
+"key": "Vezi pagina dedicată Producție →"
+},
+{
+"i": 389,
 "k": "text",
 "p": "/pachete",
 "t": "Întrebări",
@@ -2416,7 +3112,7 @@
 "key": "Întrebări"
 },
 {
-"i": 303,
+"i": 390,
 "k": "text",
 "p": "/pachete",
 "t": "Cât durează un proiect?",
@@ -2424,7 +3120,7 @@
 "key": "Cât durează un proiect?"
 },
 {
-"i": 304,
+"i": 391,
 "k": "text",
 "p": "/pachete",
 "t": "Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
@@ -2432,7 +3128,7 @@
 "key": "Pentru promovare video AI, primele livrabile încep în # de ore de la semnare. Un website de prezentare durează #–# zile, iar un magazin online complet între # și # de zile."
 },
 {
-"i": 305,
+"i": 392,
 "k": "text",
 "p": "/pachete",
 "t": "Cum funcționează plata?",
@@ -2440,7 +3136,7 @@
 "key": "Cum funcționează plata?"
 },
 {
-"i": 306,
+"i": 393,
 "k": "text",
 "p": "/pachete",
 "t": "Pentru pachetele de promovare video, plata se face lunar în avans. Pentru proiectele de construcție web/magazin: 50% avans la începere și 50% la predare și verificare completă.",
@@ -2448,7 +3144,7 @@
 "key": "Pentru pachetele de promovare video, plata se face lunar în avans. Pentru proiectele de construcție web/magazin: #% avans la începere și #% la predare și verificare completă."
 },
 {
-"i": 307,
+"i": 394,
 "k": "text",
 "p": "/pachete",
 "t": "Ce ajutor primesc după lansare?",
@@ -2456,7 +3152,7 @@
 "key": "Ce ajutor primesc după lansare?"
 },
 {
-"i": 308,
+"i": 395,
 "k": "text",
 "p": "/pachete",
 "t": "La orice site sau magazin făcut de noi ai 30 de zile de sprijin după lansare: ne scrii pe WhatsApp, ne suni sau ne vedem, online ori la biroul nostru din Focșani. Îți arătăm cum adaugi produse și texte, ce să urmărești în primele săptămâni și ce ai de făcut ca să ajungi la primele comenzi.",
@@ -2464,7 +3160,7 @@
 "key": "La orice site sau magazin făcut de noi ai # de zile de sprijin după lansare: ne scrii pe WhatsApp, ne suni sau ne vedem, online ori la biroul nostru din Focșani. Îți arătăm cum adaugi produse și texte, ce să urmărești în primele săptămâni și ce ai de făcut ca să ajungi la primele comenzi."
 },
 {
-"i": 309,
+"i": 396,
 "k": "text",
 "p": "/pachete",
 "t": "Ce mai plătesc pe lângă prețul pachetului?",
@@ -2472,7 +3168,7 @@
 "key": "Ce mai plătesc pe lângă prețul pachetului?"
 },
 {
-"i": 310,
+"i": 397,
 "k": "text",
 "p": "/pachete",
 "t": "TVA-ul, care se adaugă la prețurile afișate. La un site: domeniul (numele site-ului, câteva zeci de lei pe an), pe care îl cumperi pe firma ta; la Site Start găzduirea e inclusă în primul an, apoi o plătești anual (suma e scrisă în pachet) sau muți site-ul unde vrei. La un magazin: găzduirea, domeniul și comisioanele procesatorului de plăți și ale curierului, pe contractele tale. Îți spunem dinainte ce să alegi și cât costă fiecare, apoi le legăm noi de magazin.",
@@ -2480,7 +3176,7 @@
 "key": "TVA-ul, care se adaugă la prețurile afișate. La un site: domeniul (numele site-ului, câteva zeci de lei pe an), pe care îl cumperi pe firma ta; la Site Start găzduirea e inclusă în primul an, apoi o plătești anual (suma e scrisă în pachet) sau muți site-ul unde vrei. La un magazin: găzduirea, domeniul și comisioanele procesatorului de plăți și ale curierului, pe contractele tale. Îți spunem dinainte ce să alegi și cât costă fiecare, apoi le legăm noi de magazin."
 },
 {
-"i": 311,
+"i": 398,
 "k": "text",
 "p": "/pachete",
 "t": "Se poate schimba prețul după ce începem?",
@@ -2488,7 +3184,7 @@
 "key": "Se poate schimba prețul după ce începem?"
 },
 {
-"i": 312,
+"i": 399,
 "k": "text",
 "p": "/pachete",
 "t": "Nu. Înainte de început stabilim împreună ce intră în pachet: putem adăuga sau scoate lucruri, după nevoile tale. Prețul stabilit atunci rămâne același până la predare. Dacă pe parcurs vrei ceva în plus, îți spunem întâi cât costă și lucrăm doar după ce ești de acord.",
@@ -2496,7 +3192,7 @@
 "key": "Nu. Înainte de început stabilim împreună ce intră în pachet: putem adăuga sau scoate lucruri, după nevoile tale. Prețul stabilit atunci rămâne același până la predare. Dacă pe parcurs vrei ceva în plus, îți spunem întâi cât costă și lucrăm doar după ce ești de acord."
 },
 {
-"i": 313,
+"i": 400,
 "k": "text",
 "p": "/pachete",
 "t": "Ce înseamnă „pregătit pentru asistenții AI”?",
@@ -2504,7 +3200,7 @@
 "key": "Ce înseamnă „pregătit pentru asistenții AI”?"
 },
 {
-"i": 314,
+"i": 401,
 "k": "text",
 "p": "/pachete",
 "t": "Tot mai mulți oameni întreabă ChatGPT, Gemini sau Perplexity în loc să caute pe Google. Scriem datele firmei, produsele și prețurile într-o formă pe care acești asistenți o pot citi corect, ca să îți înțeleagă oferta și să o poată recomanda.",
@@ -2512,7 +3208,7 @@
 "key": "Tot mai mulți oameni întreabă ChatGPT, Gemini sau Perplexity în loc să caute pe Google. Scriem datele firmei, produsele și prețurile într-o formă pe care acești asistenți o pot citi corect, ca să îți înțeleagă oferta și să o poată recomanda."
 },
 {
-"i": 315,
+"i": 402,
 "k": "text",
 "p": "/pachete",
 "t": "Pot să îmi administrez singur magazinul?",
@@ -2520,7 +3216,7 @@
 "key": "Pot să îmi administrez singur magazinul?"
 },
 {
-"i": 316,
+"i": 403,
 "k": "text",
 "p": "/pachete",
 "t": "Da. Primești un panou de administrare din care adaugi produse, schimbi prețuri și vezi comenzile. De obicei e WooCommerce; pentru magazinele care au nevoie de viteză mare construim un panou la comandă, cu editare direct pe pagină.",
@@ -2528,7 +3224,7 @@
 "key": "Da. Primești un panou de administrare din care adaugi produse, schimbi prețuri și vezi comenzile. De obicei e WooCommerce; pentru magazinele care au nevoie de viteză mare construim un panou la comandă, cu editare direct pe pagină."
 },
 {
-"i": 317,
+"i": 404,
 "k": "text",
 "p": "/pachete",
 "t": "Bugetul de promovare plătită Ads este inclus?",
@@ -2536,7 +3232,7 @@
 "key": "Bugetul de promovare plătită Ads este inclus?"
 },
 {
-"i": 318,
+"i": 405,
 "k": "text",
 "p": "/pachete",
 "t": "Prețurile pachetelor noastre acoperă integral producția video AI, copywritingul, montajul și publicarea pe rețele. Bugetul de reclame plătite pentru reclame Meta, TikTok sau Google Ads se plătește separat, direct către platforme, în contul tău de publicitate.",
@@ -2544,7 +3240,7 @@
 "key": "Prețurile pachetelor noastre acoperă integral producția video AI, copywritingul, montajul și publicarea pe rețele. Bugetul de reclame plătite pentru reclame Meta, TikTok sau Google Ads se plătește separat, direct către platforme, în contul tău de publicitate."
 },
 {
-"i": 319,
+"i": 406,
 "k": "linie",
 "p": "/pachete",
 "t": "Fără costuri ascunse.",
@@ -2552,7 +3248,7 @@
 "key": "Fără costuri ascunse."
 },
 {
-"i": 320,
+"i": 407,
 "k": "linie",
 "p": "/pachete",
 "t": "Site-uri, magazine online și proiecte mari",
@@ -2560,7 +3256,7 @@
 "key": "Site-uri, magazine online și proiecte mari"
 },
 {
-"i": 321,
+"i": 408,
 "k": "linie",
 "p": "/pachete",
 "t": "Cât plătești în total",
@@ -2568,7 +3264,7 @@
 "key": "Cât plătești în total"
 },
 {
-"i": 322,
+"i": 409,
 "k": "linie",
 "p": "/pachete",
 "t": "Start Digital Web și Video",
@@ -2576,7 +3272,7 @@
 "key": "Start Digital Web și Video"
 },
 {
-"i": 323,
+"i": 410,
 "k": "linie",
 "p": "/pachete",
 "t": "Magazin Digital Activ",
@@ -2584,7 +3280,7 @@
 "key": "Magazin Digital Activ"
 },
 {
-"i": 324,
+"i": 411,
 "k": "linie",
 "p": "/pachete",
 "t": "Proiecte Mari și B2B",
@@ -2592,7 +3288,7 @@
 "key": "Proiecte Mari și B#B"
 },
 {
-"i": 325,
+"i": 412,
 "k": "linie",
 "p": "/pachete",
 "t": "Pachete social media • Video scurt și imagini",
@@ -2600,7 +3296,7 @@
 "key": "Pachete social media • Video scurt și imagini"
 },
 {
-"i": 326,
+"i": 413,
 "k": "linie",
 "p": "/pachete",
 "t": "Social Growth AI Video",
@@ -2608,7 +3304,7 @@
 "key": "Social Growth AI Video"
 },
 {
-"i": 327,
+"i": 414,
 "k": "linie",
 "p": "/pachete",
 "t": "Daily Impact 1 Video Zilnic",
@@ -2616,7 +3312,7 @@
 "key": "Daily Impact # Video Zilnic"
 },
 {
-"i": 328,
+"i": 415,
 "k": "linie",
 "p": "/pachete",
 "t": "Dominance 3X 3 Video Zilnic",
@@ -2624,7 +3320,15 @@
 "key": "Dominance #X # Video Zilnic"
 },
 {
-"i": 329,
+"i": 416,
+"k": "linie",
+"p": "/pachete",
+"t": "Identitate fizică, obiecte cu logo și standuri expo",
+"c": "",
+"key": "Identitate fizică, obiecte cu logo și standuri expo"
+},
+{
+"i": 417,
 "k": "linie",
 "p": "/pachete",
 "t": "Întrebări frecvente despre colaborare.",
@@ -2632,7 +3336,7 @@
 "key": "Întrebări frecvente despre colaborare."
 },
 {
-"i": 330,
+"i": 418,
 "k": "title",
 "p": "/pachete",
 "t": "Pachete & Prețuri — Reverb Digital | Reverb",
@@ -2640,7 +3344,7 @@
 "key": "Pachete & Prețuri — Reverb Digital | Reverb"
 },
 {
-"i": 331,
+"i": 419,
 "k": "text",
 "p": "/portofoliu",
 "t": "Site de prezentare, până la 5 pagini: de la",
@@ -2648,7 +3352,7 @@
 "key": "Site de prezentare, până la # pagini: de la"
 },
 {
-"i": 332,
+"i": 420,
 "k": "text",
 "p": "/portofoliu",
 "t": "€267 + TVA",
@@ -2656,7 +3360,7 @@
 "key": "€# + TVA"
 },
 {
-"i": 333,
+"i": 421,
 "k": "text",
 "p": "/portofoliu",
 "t": "Magazin online cu plăți și curieri: de la",
@@ -2664,7 +3368,7 @@
 "key": "Magazin online cu plăți și curieri: de la"
 },
 {
-"i": 334,
+"i": 422,
 "k": "text",
 "p": "/portofoliu",
 "t": "Discută proiectul tău",
@@ -2672,7 +3376,7 @@
 "key": "Discută proiectul tău"
 },
 {
-"i": 335,
+"i": 423,
 "k": "text",
 "p": "/portofoliu",
 "t": "Pachete și prețuri",
@@ -2680,7 +3384,7 @@
 "key": "Pachete și prețuri"
 },
 {
-"i": 336,
+"i": 424,
 "k": "text",
 "p": "/portofoliu",
 "t": "Magazin online de scule și utilaje, cu prețuri urmărite automat față de concurență, facturare automată și comenzi duse singure până la curier.",
@@ -2688,7 +3392,7 @@
 "key": "Magazin online de scule și utilaje, cu prețuri urmărite automat față de concurență, facturare automată și comenzi duse singure până la curier."
 },
 {
-"i": 337,
+"i": 425,
 "k": "text",
 "p": "/portofoliu",
 "t": "Magazin online pentru casă, grădină și copii, cu ghid de cadouri și card cadou.",
@@ -2696,7 +3400,7 @@
 "key": "Magazin online pentru casă, grădină și copii, cu ghid de cadouri și card cadou."
 },
 {
-"i": 338,
+"i": 426,
 "k": "text",
 "p": "/portofoliu",
 "t": "Magazin online de miere din Vrancea, produse apicole și alimente BIO, cu plată cu cardul sau ramburs și livrare prin curier.",
@@ -2704,7 +3408,7 @@
 "key": "Magazin online de miere din Vrancea, produse apicole și alimente BIO, cu plată cu cardul sau ramburs și livrare prin curier."
 },
 {
-"i": 339,
+"i": 427,
 "k": "text",
 "p": "/portofoliu",
 "t": "Software",
@@ -2712,7 +3416,7 @@
 "key": "Software"
 },
 {
-"i": 340,
+"i": 428,
 "k": "text",
 "p": "/portofoliu",
 "t": "Software: Argot, căutare pentru magazine online, și Kalki Voice, dictare vocală.",
@@ -2720,7 +3424,7 @@
 "key": "Software: Argot, căutare pentru magazine online, și Kalki Voice, dictare vocală."
 },
 {
-"i": 341,
+"i": 429,
 "k": "text",
 "p": "/portofoliu",
 "t": "Un loc de cultură și spiritualitate, în negru și auriu, gândit fără reclame și fără grabă.",
@@ -2728,7 +3432,7 @@
 "key": "Un loc de cultură și spiritualitate, în negru și auriu, gândit fără reclame și fără grabă."
 },
 {
-"i": 342,
+"i": 430,
 "k": "text",
 "p": "/portofoliu",
 "t": "Aplicație",
@@ -2736,7 +3440,7 @@
 "key": "Aplicație"
 },
 {
-"i": 343,
+"i": 431,
 "k": "text",
 "p": "/portofoliu",
 "t": "Ghid",
@@ -2744,7 +3448,7 @@
 "key": "Ghid"
 },
 {
-"i": 344,
+"i": 432,
 "k": "text",
 "p": "/portofoliu",
 "t": "„Lângă foc”: un ghid cu texte originale pentru clipele grele, cu întrebări și câte o practică scurtă.",
@@ -2752,7 +3456,7 @@
 "key": "„Lângă foc”: un ghid cu texte originale pentru clipele grele, cu întrebări și câte o practică scurtă."
 },
 {
-"i": 345,
+"i": 433,
 "k": "text",
 "p": "/portofoliu",
 "t": "Ghid interactiv",
@@ -2760,7 +3464,7 @@
 "key": "Ghid interactiv"
 },
 {
-"i": 346,
+"i": 434,
 "k": "text",
 "p": "/portofoliu",
 "t": "Ghid interactiv despre energia vitală și planul nevăzut.",
@@ -2768,7 +3472,7 @@
 "key": "Ghid interactiv despre energia vitală și planul nevăzut."
 },
 {
-"i": 347,
+"i": 435,
 "k": "text",
 "p": "/portofoliu",
 "t": "Site de carte",
@@ -2776,7 +3480,7 @@
 "key": "Site de carte"
 },
 {
-"i": 348,
+"i": 436,
 "k": "text",
 "p": "/portofoliu",
 "t": "Site-ul cărții „Lumina Nemuritoare”: 55 de parabole din tradițiile lumii.",
@@ -2784,7 +3488,7 @@
 "key": "Site-ul cărții „Lumina Nemuritoare”: # de parabole din tradițiile lumii."
 },
 {
-"i": 349,
+"i": 437,
 "k": "text",
 "p": "/portofoliu",
 "t": "„Oracolul celor Cinci Cercuri”: 52 de cărți de înțelepciune, de tras una câte una.",
@@ -2792,7 +3496,7 @@
 "key": "„Oracolul celor Cinci Cercuri”: # de cărți de înțelepciune, de tras una câte una."
 },
 {
-"i": 350,
+"i": 438,
 "k": "text",
 "p": "/portofoliu",
 "t": "Site-ul cărții „Armonia”: 21 de scrisori scurte, fiecare cu o practică și un aforism.",
@@ -2800,7 +3504,7 @@
 "key": "Site-ul cărții „Armonia”: # de scrisori scurte, fiecare cu o practică și un aforism."
 },
 {
-"i": 351,
+"i": 439,
 "k": "text",
 "p": "/portofoliu",
 "t": "Calculator",
@@ -2808,7 +3512,7 @@
 "key": "Calculator"
 },
 {
-"i": 352,
+"i": 440,
 "k": "text",
 "p": "/portofoliu",
 "t": "O rutină zilnică împărțită în cinci ferestre, fundamentată pe neuroștiință.",
@@ -2816,7 +3520,7 @@
 "key": "O rutină zilnică împărțită în cinci ferestre, fundamentată pe neuroștiință."
 },
 {
-"i": 353,
+"i": 441,
 "k": "text",
 "p": "/portofoliu",
 "t": "Ghid despre rolurile din familia în care cineva bea, scris cu un ton cald.",
@@ -2824,7 +3528,7 @@
 "key": "Ghid despre rolurile din familia în care cineva bea, scris cu un ton cald."
 },
 {
-"i": 354,
+"i": 442,
 "k": "text",
 "p": "/portofoliu",
 "t": "Jocuri",
@@ -2832,7 +3536,7 @@
 "key": "Jocuri"
 },
 {
-"i": 355,
+"i": 443,
 "k": "text",
 "p": "/portofoliu",
 "t": "Proiecte în desfășurare",
@@ -2840,7 +3544,7 @@
 "key": "Proiecte în desfășurare"
 },
 {
-"i": 356,
+"i": 444,
 "k": "text",
 "p": "/portofoliu",
 "t": "Site",
@@ -2848,47 +3552,31 @@
 "key": "Site"
 },
 {
-"i": 357,
-"k": "text",
-"p": "/portofoliu",
-"t": "Aplicație web",
-"c": "03Oglinda.euAplicație web↗„Refugiu interior”: aplicație web de reflecție și conștientizare.",
-"key": "Aplicație web"
-},
-{
-"i": 358,
-"k": "text",
-"p": "/portofoliu",
-"t": "„Refugiu interior”: aplicație web de reflecție și conștientizare.",
-"c": "03Oglinda.euAplicație web↗„Refugiu interior”: aplicație web de reflecție și conștientizare.",
-"key": "„Refugiu interior”: aplicație web de reflecție și conștientizare."
-},
-{
-"i": 359,
+"i": 445,
 "k": "text",
 "p": "/portofoliu",
 "t": "Portal",
-"c": "04Flooare.roPortal↗Portalul Arhetipurilor și Armonia Sferelor: arhetipuri, sunet și geometrie sacră.",
+"c": "03Flooare.roPortal↗Portalul Arhetipurilor și Armonia Sferelor: arhetipuri, sunet și geometrie sacră.",
 "key": "Portal"
 },
 {
-"i": 360,
+"i": 446,
 "k": "text",
 "p": "/portofoliu",
 "t": "Portalul Arhetipurilor și Armonia Sferelor: arhetipuri, sunet și geometrie sacră.",
-"c": "04Flooare.roPortal↗Portalul Arhetipurilor și Armonia Sferelor: arhetipuri, sunet și geometrie sacră.",
+"c": "03Flooare.roPortal↗Portalul Arhetipurilor și Armonia Sferelor: arhetipuri, sunet și geometrie sacră.",
 "key": "Portalul Arhetipurilor și Armonia Sferelor: arhetipuri, sunet și geometrie sacră."
 },
 {
-"i": 361,
+"i": 447,
 "k": "text",
 "p": "/portofoliu",
 "t": "Lectură numerologică după manualul cu același nume: pitagoric, caldeean, cabalistic și vedic.",
-"c": "06Arhitectura Vie a NumerelorAplicație↗Lectură numerologică după manualul cu același nume: pitagoric, caldeean, cabalistic și vedic.",
+"c": "05Arhitectura Vie a NumerelorAplicație↗Lectură numerologică după manualul cu același nume: pitagoric, caldeean, cabalistic și vedic.",
 "key": "Lectură numerologică după manualul cu același nume: pitagoric, caldeean, cabalistic și vedic."
 },
 {
-"i": 362,
+"i": 448,
 "k": "text",
 "p": "/portofoliu",
 "t": "Galeria de concepte",
@@ -2896,7 +3584,7 @@
 "key": "Galeria de concepte"
 },
 {
-"i": 363,
+"i": 449,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Bricolando.ro — se deschide într-o filă nouă",
@@ -2904,7 +3592,7 @@
 "key": "Bricolando.ro — se deschide într-o filă nouă"
 },
 {
-"i": 364,
+"i": 450,
 "k": "attr",
 "p": "/portofoliu",
 "t": "RaftPlin.ro — se deschide într-o filă nouă",
@@ -2912,7 +3600,7 @@
 "key": "RaftPlin.ro — se deschide într-o filă nouă"
 },
 {
-"i": 365,
+"i": 451,
 "k": "attr",
 "p": "/portofoliu",
 "t": "DulceVrancea.ro — se deschide într-o filă nouă",
@@ -2920,7 +3608,7 @@
 "key": "DulceVrancea.ro — se deschide într-o filă nouă"
 },
 {
-"i": 366,
+"i": 452,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Kalki.work — se deschide într-o filă nouă",
@@ -2928,7 +3616,7 @@
 "key": "Kalki.work — se deschide într-o filă nouă"
 },
 {
-"i": 367,
+"i": 453,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Kalki.nexus — se deschide într-o filă nouă",
@@ -2936,7 +3624,7 @@
 "key": "Kalki.nexus — se deschide într-o filă nouă"
 },
 {
-"i": 368,
+"i": 454,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Numerarium.app — se deschide într-o filă nouă",
@@ -2944,7 +3632,7 @@
 "key": "Numerarium.app — se deschide într-o filă nouă"
 },
 {
-"i": 369,
+"i": 455,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Bythefire.app — se deschide într-o filă nouă",
@@ -2952,7 +3640,7 @@
 "key": "Bythefire.app — se deschide într-o filă nouă"
 },
 {
-"i": 370,
+"i": 456,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Elumia.app — se deschide într-o filă nouă",
@@ -2960,7 +3648,7 @@
 "key": "Elumia.app — se deschide într-o filă nouă"
 },
 {
-"i": 371,
+"i": 457,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Immortallight.app — se deschide într-o filă nouă",
@@ -2968,7 +3656,7 @@
 "key": "Immortallight.app — se deschide într-o filă nouă"
 },
 {
-"i": 372,
+"i": 458,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Pentora.app — se deschide într-o filă nouă",
@@ -2976,7 +3664,7 @@
 "key": "Pentora.app — se deschide într-o filă nouă"
 },
 {
-"i": 373,
+"i": 459,
 "k": "attr",
 "p": "/portofoliu",
 "t": "YourFinestForm.com — se deschide într-o filă nouă",
@@ -2984,7 +3672,7 @@
 "key": "YourFinestForm.com — se deschide într-o filă nouă"
 },
 {
-"i": 374,
+"i": 460,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Salariuldupataxe.ro — se deschide într-o filă nouă",
@@ -2992,7 +3680,7 @@
 "key": "Salariuldupataxe.ro — se deschide într-o filă nouă"
 },
 {
-"i": 375,
+"i": 461,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Arhitecturazilei.ro — se deschide într-o filă nouă",
@@ -3000,7 +3688,7 @@
 "key": "Arhitecturazilei.ro — se deschide într-o filă nouă"
 },
 {
-"i": 376,
+"i": 462,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Candcinevabea.life — se deschide într-o filă nouă",
@@ -3008,7 +3696,7 @@
 "key": "Candcinevabea.life — se deschide într-o filă nouă"
 },
 {
-"i": 377,
+"i": 463,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Millo.asia — se deschide într-o filă nouă",
@@ -3016,7 +3704,7 @@
 "key": "Millo.asia — se deschide într-o filă nouă"
 },
 {
-"i": 378,
+"i": 464,
 "k": "attr",
 "p": "/portofoliu",
 "t": "DON Barbershop — se deschide într-o filă nouă",
@@ -3024,7 +3712,7 @@
 "key": "DON Barbershop — se deschide într-o filă nouă"
 },
 {
-"i": 379,
+"i": 465,
 "k": "attr",
 "p": "/portofoliu",
 "t": "The Digital Greenhouse — se deschide într-o filă nouă",
@@ -3032,15 +3720,7 @@
 "key": "The Digital Greenhouse — se deschide într-o filă nouă"
 },
 {
-"i": 380,
-"k": "attr",
-"p": "/portofoliu",
-"t": "Oglinda.eu — se deschide într-o filă nouă",
-"c": "",
-"key": "Oglinda.eu — se deschide într-o filă nouă"
-},
-{
-"i": 381,
+"i": 466,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Flooare.ro — se deschide într-o filă nouă",
@@ -3048,7 +3728,7 @@
 "key": "Flooare.ro — se deschide într-o filă nouă"
 },
 {
-"i": 382,
+"i": 467,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Artisan Café — se deschide într-o filă nouă",
@@ -3056,7 +3736,7 @@
 "key": "Artisan Café — se deschide într-o filă nouă"
 },
 {
-"i": 383,
+"i": 468,
 "k": "attr",
 "p": "/portofoliu",
 "t": "Arhitectura Vie a Numerelor — se deschide într-o filă nouă",
@@ -3064,7 +3744,7 @@
 "key": "Arhitectura Vie a Numerelor — se deschide într-o filă nouă"
 },
 {
-"i": 384,
+"i": 469,
 "k": "title",
 "p": "/portofoliu",
 "t": "Portofoliu | Reverb",
@@ -3072,7 +3752,7 @@
 "key": "Portofoliu | Reverb"
 },
 {
-"i": 385,
+"i": 470,
 "k": "text",
 "p": "/despre",
 "t": "Despre noi",
@@ -3080,7 +3760,7 @@
 "key": "Despre noi"
 },
 {
-"i": 386,
+"i": 471,
 "k": "text",
 "p": "/despre",
 "t": "Servicii și prețuri →",
@@ -3088,7 +3768,7 @@
 "key": "Servicii și prețuri →"
 },
 {
-"i": 387,
+"i": 472,
 "k": "text",
 "p": "/despre",
 "t": "Contact →",
@@ -3096,7 +3776,7 @@
 "key": "Contact →"
 },
 {
-"i": 388,
+"i": 473,
 "k": "title",
 "p": "/despre",
 "t": "Despre Noi — Reverb Digital | Reverb",
@@ -3104,7 +3784,7 @@
 "key": "Despre Noi — Reverb Digital | Reverb"
 },
 {
-"i": 389,
+"i": 474,
 "k": "text",
 "p": "/contact",
 "t": "Contact Direct",
@@ -3112,7 +3792,7 @@
 "key": "Contact Direct"
 },
 {
-"i": 390,
+"i": 475,
 "k": "text",
 "p": "/contact",
 "t": "CONTACT:",
@@ -3120,7 +3800,7 @@
 "key": "CONTACT:"
 },
 {
-"i": 391,
+"i": 476,
 "k": "text",
 "p": "/contact",
 "t": "TELEFON:",
@@ -3128,7 +3808,7 @@
 "key": "TELEFON:"
 },
 {
-"i": 392,
+"i": 477,
 "k": "text",
 "p": "/contact",
 "t": "WHATSAPP:",
@@ -3136,7 +3816,7 @@
 "key": "WHATSAPP:"
 },
 {
-"i": 393,
+"i": 478,
 "k": "text",
 "p": "/contact",
 "t": "Mesaj rapid WhatsApp ↗",
@@ -3144,7 +3824,7 @@
 "key": "Mesaj rapid WhatsApp ↗"
 },
 {
-"i": 394,
+"i": 479,
 "k": "text",
 "p": "/contact",
 "t": "EMAIL:",
@@ -3152,7 +3832,7 @@
 "key": "EMAIL:"
 },
 {
-"i": 395,
+"i": 480,
 "k": "text",
 "p": "/contact",
 "t": "Prețuri",
@@ -3160,7 +3840,7 @@
 "key": "Prețuri"
 },
 {
-"i": 396,
+"i": 481,
 "k": "text",
 "p": "/contact",
 "t": "Social Growth (12 video/lună)",
@@ -3168,7 +3848,7 @@
 "key": "Social Growth (# video/lună)"
 },
 {
-"i": 397,
+"i": 482,
 "k": "text",
 "p": "/contact",
 "t": "Daily Impact (30 video/lună)",
@@ -3176,7 +3856,7 @@
 "key": "Daily Impact (# video/lună)"
 },
 {
-"i": 398,
+"i": 483,
 "k": "text",
 "p": "/contact",
 "t": "Dominance 3X (90 video/lună)",
@@ -3184,7 +3864,7 @@
 "key": "Dominance #X (# video/lună)"
 },
 {
-"i": 399,
+"i": 484,
 "k": "text",
 "p": "/contact",
 "t": "Start Digital (site + 15 video)",
@@ -3192,7 +3872,7 @@
 "key": "Start Digital (site + # video)"
 },
 {
-"i": 400,
+"i": 485,
 "k": "text",
 "p": "/contact",
 "t": "Magazin Digital Activ (+ 30 video)",
@@ -3200,7 +3880,7 @@
 "key": "Magazin Digital Activ (+ # video)"
 },
 {
-"i": 401,
+"i": 486,
 "k": "text",
 "p": "/contact",
 "t": "Vizibil Local (site + Google, lunar)",
@@ -3208,7 +3888,15 @@
 "key": "Vizibil Local (site + Google, lunar)"
 },
 {
-"i": 402,
+"i": 487,
+"k": "text",
+"p": "/contact",
+"t": "Cadouri Corporate & Obiecte cu Logo (10+ buc.)",
+"c": "",
+"key": "Cadouri Corporate & Obiecte cu Logo (#+ buc.)"
+},
+{
+"i": 488,
 "k": "text",
 "p": "/contact",
 "t": "Nume complet",
@@ -3216,7 +3904,7 @@
 "key": "Nume complet"
 },
 {
-"i": 403,
+"i": 489,
 "k": "text",
 "p": "/contact",
 "t": "Email de contact",
@@ -3224,7 +3912,7 @@
 "key": "Email de contact"
 },
 {
-"i": 404,
+"i": 490,
 "k": "text",
 "p": "/contact",
 "t": "Nume companie / site-ul actual (opțional)",
@@ -3232,7 +3920,7 @@
 "key": "Nume companie / site-ul actual (opțional)"
 },
 {
-"i": 405,
+"i": 491,
 "k": "text",
 "p": "/contact",
 "t": "Pachet sau serviciu vizat",
@@ -3240,7 +3928,7 @@
 "key": "Pachet sau serviciu vizat"
 },
 {
-"i": 406,
+"i": 492,
 "k": "text",
 "p": "/contact",
 "t": "Selectează pachetul sau serviciul dorit",
@@ -3248,7 +3936,7 @@
 "key": "Selectează pachetul sau serviciul dorit"
 },
 {
-"i": 407,
+"i": 493,
 "k": "text",
 "p": "/contact",
 "t": "Social Growth (12 video/lună) — €330 / lună",
@@ -3256,7 +3944,7 @@
 "key": "Social Growth (# video/lună) — €# / lună"
 },
 {
-"i": 408,
+"i": 494,
 "k": "text",
 "p": "/contact",
 "t": "Daily Impact (30 video/lună) — €588 / lună",
@@ -3264,7 +3952,7 @@
 "key": "Daily Impact (# video/lună) — €# / lună"
 },
 {
-"i": 409,
+"i": 495,
 "k": "text",
 "p": "/contact",
 "t": "Dominance 3X (90 video/lună) — €1.275 / lună",
@@ -3272,7 +3960,7 @@
 "key": "Dominance #X (# video/lună) — €# / lună"
 },
 {
-"i": 410,
+"i": 496,
 "k": "text",
 "p": "/contact",
 "t": "Site Start — €267",
@@ -3280,7 +3968,7 @@
 "key": "Site Start — €#"
 },
 {
-"i": 411,
+"i": 497,
 "k": "text",
 "p": "/contact",
 "t": "Start Digital (site + 15 video) — €1.275",
@@ -3288,7 +3976,7 @@
 "key": "Start Digital (site + # video) — €#"
 },
 {
-"i": 412,
+"i": 498,
 "k": "text",
 "p": "/contact",
 "t": "Magazin Start — €690",
@@ -3296,7 +3984,7 @@
 "key": "Magazin Start — €#"
 },
 {
-"i": 413,
+"i": 499,
 "k": "text",
 "p": "/contact",
 "t": "Magazin Digital Activ (+ 30 video) — €2.499",
@@ -3304,7 +3992,7 @@
 "key": "Magazin Digital Activ (+ # video) — €#"
 },
 {
-"i": 414,
+"i": 500,
 "k": "text",
 "p": "/contact",
 "t": "Vizibil Local (site + Google, lunar) — €103 / lună",
@@ -3312,7 +4000,7 @@
 "key": "Vizibil Local (site + Google, lunar) — €# / lună"
 },
 {
-"i": 415,
+"i": 501,
 "k": "text",
 "p": "/contact",
 "t": "Proiecte Mari și B2B — de la €3.315",
@@ -3320,7 +4008,31 @@
 "key": "Proiecte Mari și B#B — de la €#"
 },
 {
-"i": 416,
+"i": 502,
+"k": "text",
+"p": "/contact",
+"t": "Identitate Fizică de Lansare — de la €490",
+"c": "",
+"key": "Identitate Fizică de Lansare — de la €#"
+},
+{
+"i": 503,
+"k": "text",
+"p": "/contact",
+"t": "Cadouri Corporate & Obiecte cu Logo (10+ buc.) — de la €290",
+"c": "",
+"key": "Cadouri Corporate & Obiecte cu Logo (#+ buc.) — de la €#"
+},
+{
+"i": 504,
+"k": "text",
+"p": "/contact",
+"t": "Standuri Expo, POSM & Semnalistică — de la €690",
+"c": "",
+"key": "Standuri Expo, POSM & Semnalistică — de la €#"
+},
+{
+"i": 505,
 "k": "text",
 "p": "/contact",
 "t": "Verificare gratuită a site-ului — Gratuit",
@@ -3328,7 +4040,7 @@
 "key": "Verificare gratuită a site-ului — Gratuit"
 },
 {
-"i": 417,
+"i": 506,
 "k": "text",
 "p": "/contact",
 "t": "Să fiu găsit de asistenții AI (ChatGPT, Gemini)",
@@ -3336,7 +4048,7 @@
 "key": "Să fiu găsit de asistenții AI (ChatGPT, Gemini)"
 },
 {
-"i": 418,
+"i": 507,
 "k": "text",
 "p": "/contact",
 "t": "Consultanță / Proiect Personalizat",
@@ -3344,7 +4056,7 @@
 "key": "Consultanță / Proiect Personalizat"
 },
 {
-"i": 419,
+"i": 508,
 "k": "text",
 "p": "/contact",
 "t": "Descrierea proiectului și obiective",
@@ -3352,7 +4064,7 @@
 "key": "Descrierea proiectului și obiective"
 },
 {
-"i": 420,
+"i": 509,
 "k": "text",
 "p": "/contact",
 "t": "Trimite solicitarea →",
@@ -3360,7 +4072,7 @@
 "key": "Trimite solicitarea →"
 },
 {
-"i": 421,
+"i": 510,
 "k": "text",
 "p": "/contact",
 "t": "Nu facem spam și nu partajăm datele de contact cu nimeni.",
@@ -3368,7 +4080,7 @@
 "key": "Nu facem spam și nu partajăm datele de contact cu nimeni."
 },
 {
-"i": 422,
+"i": 511,
 "k": "text",
 "p": "/contact",
 "t": "Cum folosim datele",
@@ -3376,7 +4088,7 @@
 "key": "Cum folosim datele"
 },
 {
-"i": 423,
+"i": 512,
 "k": "attr",
 "p": "/contact",
 "t": "Ex: Radu Ionescu",
@@ -3384,7 +4096,7 @@
 "key": "Ex: Radu Ionescu"
 },
 {
-"i": 424,
+"i": 513,
 "k": "attr",
 "p": "/contact",
 "t": "Ex: Compania Mea SRL / companie.ro",
@@ -3392,7 +4104,7 @@
 "key": "Ex: Compania Mea SRL / companie.ro"
 },
 {
-"i": 425,
+"i": 514,
 "k": "attr",
 "p": "/contact",
 "t": "Descrie pe scurt activitatea actuală, produsele, provocările sau ce dorești să construim împreună.",
@@ -3400,7 +4112,7 @@
 "key": "Descrie pe scurt activitatea actuală, produsele, provocările sau ce dorești să construim împreună."
 },
 {
-"i": 426,
+"i": 515,
 "k": "title",
 "p": "/contact",
 "t": "Contact — Reverb Digital | Reverb",
@@ -3408,7 +4120,7 @@
 "key": "Contact — Reverb Digital | Reverb"
 },
 {
-"i": 427,
+"i": 516,
 "k": "text",
 "p": "/contact",
 "t": "Te rugăm să completezi numele.",
@@ -3416,7 +4128,7 @@
 "key": "Te rugăm să completezi numele."
 },
 {
-"i": 428,
+"i": 517,
 "k": "text",
 "p": "/contact",
 "t": "Te rugăm să completezi emailul.",
@@ -3424,7 +4136,7 @@
 "key": "Te rugăm să completezi emailul."
 },
 {
-"i": 429,
+"i": 518,
 "k": "text",
 "p": "/contact",
 "t": "Alege un serviciu sau pachet.",
@@ -3432,7 +4144,7 @@
 "key": "Alege un serviciu sau pachet."
 },
 {
-"i": 430,
+"i": 519,
 "k": "text",
 "p": "/contact",
 "t": "Scrie-ne câteva cuvinte.",
@@ -3440,7 +4152,7 @@
 "key": "Scrie-ne câteva cuvinte."
 },
 {
-"i": 431,
+"i": 520,
 "k": "text",
 "p": "/contact",
 "t": "Adresa de email nu pare validă.",
@@ -3448,7 +4160,7 @@
 "key": "Adresa de email nu pare validă."
 },
 {
-"i": 432,
+"i": 521,
 "k": "text",
 "p": "/contact",
 "t": "Mesajul trebuie să aibă minim 10 caractere.",
@@ -3456,7 +4168,7 @@
 "key": "Mesajul trebuie să aibă minim # caractere."
 },
 {
-"i": 433,
+"i": 522,
 "k": "text",
 "p": "/contact",
 "t": "5 caractere",
@@ -3464,7 +4176,7 @@
 "key": "# caractere"
 },
 {
-"i": 434,
+"i": 523,
 "k": "text",
 "p": "/contact",
 "t": "Mesajul nu a putut fi trimis. Încearcă din nou sau scrie-ne direct la",
@@ -3472,7 +4184,7 @@
 "key": "Mesajul nu a putut fi trimis. Încearcă din nou sau scrie-ne direct la"
 },
 {
-"i": 435,
+"i": 524,
 "k": "text",
 "p": "/contact",
 "t": "Mesaj recepționat cu succes.",
@@ -3480,7 +4192,7 @@
 "key": "Mesaj recepționat cu succes."
 },
 {
-"i": 436,
+"i": 525,
 "k": "text",
 "p": "/contact",
 "t": "Trimite alt mesaj →",
@@ -3488,7 +4200,7 @@
 "key": "Trimite alt mesaj →"
 },
 {
-"i": 437,
+"i": 526,
 "k": "text",
 "p": "/magazine-online",
 "t": "Magazin Digital",
@@ -3496,7 +4208,7 @@
 "key": "Magazin Digital"
 },
 {
-"i": 438,
+"i": 527,
 "k": "text",
 "p": "/magazine-online",
 "t": "Alegem platforma potrivită pentru modelul tău de business și construim un sistem complet: produse, plăți, livrare, conversie.",
@@ -3504,7 +4216,7 @@
 "key": "Alegem platforma potrivită pentru modelul tău de business și construim un sistem complet: produse, plăți, livrare, conversie."
 },
 {
-"i": 439,
+"i": 528,
 "k": "text",
 "p": "/magazine-online",
 "t": "Programează o discuție",
@@ -3512,7 +4224,7 @@
 "key": "Programează o discuție"
 },
 {
-"i": 440,
+"i": 529,
 "k": "text",
 "p": "/magazine-online",
 "t": "Vezi prețul",
@@ -3520,7 +4232,7 @@
 "key": "Vezi prețul"
 },
 {
-"i": 441,
+"i": 530,
 "k": "text",
 "p": "/magazine-online",
 "t": "Termeni: 50% avans / 50% la livrare · Livrare 14–21 zile · Preț transparent",
@@ -3528,7 +4240,7 @@
 "key": "Termeni: #% avans / #% la livrare · Livrare #–# zile · Preț transparent"
 },
 {
-"i": 442,
+"i": 531,
 "k": "text",
 "p": "/magazine-online",
 "t": "Ce primești în versiunea standard",
@@ -3536,7 +4248,7 @@
 "key": "Ce primești în versiunea standard"
 },
 {
-"i": 443,
+"i": 532,
 "k": "text",
 "p": "/magazine-online",
 "t": "Setup platformă eCommerce potrivită proiectului",
@@ -3544,7 +4256,7 @@
 "key": "Setup platformă eCommerce potrivită proiectului"
 },
 {
-"i": 444,
+"i": 533,
 "k": "text",
 "p": "/magazine-online",
 "t": "Structură categorii + primele produse încărcate",
@@ -3552,7 +4264,7 @@
 "key": "Structură categorii + primele produse încărcate"
 },
 {
-"i": 445,
+"i": 534,
 "k": "text",
 "p": "/magazine-online",
 "t": "Checkout optimizat pentru conversie",
@@ -3560,7 +4272,7 @@
 "key": "Checkout optimizat pentru conversie"
 },
 {
-"i": 446,
+"i": 535,
 "k": "text",
 "p": "/magazine-online",
 "t": "Plăți & livrare configurate",
@@ -3568,7 +4280,7 @@
 "key": "Plăți & livrare configurate"
 },
 {
-"i": 447,
+"i": 536,
 "k": "text",
 "p": "/magazine-online",
 "t": "Tracking esențial (vânzări, add-to-cart, checkout)",
@@ -3576,7 +4288,7 @@
 "key": "Tracking esențial (vânzări, add-to-cart, checkout)"
 },
 {
-"i": 448,
+"i": 537,
 "k": "text",
 "p": "/magazine-online",
 "t": "Proces clar, fără improvizații",
@@ -3584,7 +4296,7 @@
 "key": "Proces clar, fără improvizații"
 },
 {
-"i": 449,
+"i": 538,
 "k": "text",
 "p": "/magazine-online",
 "t": "Implementare completă, nu doar design",
@@ -3592,7 +4304,7 @@
 "key": "Implementare completă, nu doar design"
 },
 {
-"i": 450,
+"i": 539,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pentru cine",
@@ -3600,7 +4312,7 @@
 "key": "Pentru cine"
 },
 {
-"i": 451,
+"i": 540,
 "k": "text",
 "p": "/magazine-online",
 "t": "Retail & producători",
@@ -3608,7 +4320,7 @@
 "key": "Retail & producători"
 },
 {
-"i": 452,
+"i": 541,
 "k": "text",
 "p": "/magazine-online",
 "t": "Catalog structurat, checkout rapid, procese simple.",
@@ -3616,7 +4328,7 @@
 "key": "Catalog structurat, checkout rapid, procese simple."
 },
 {
-"i": 453,
+"i": 542,
 "k": "text",
 "p": "/magazine-online",
 "t": "Branduri în creștere",
@@ -3624,7 +4336,7 @@
 "key": "Branduri în creștere"
 },
 {
-"i": 454,
+"i": 543,
 "k": "text",
 "p": "/magazine-online",
 "t": "Ai vânzări offline sau pe social, vrei o bază solidă online.",
@@ -3632,7 +4344,7 @@
 "key": "Ai vânzări offline sau pe social, vrei o bază solidă online."
 },
 {
-"i": 455,
+"i": 544,
 "k": "text",
 "p": "/magazine-online",
 "t": "Business-uri B2B",
@@ -3640,7 +4352,7 @@
 "key": "Business-uri B#B"
 },
 {
-"i": 456,
+"i": 545,
 "k": "text",
 "p": "/magazine-online",
 "t": "Cereri / comenzi structurate, configurări și fluxuri clare.",
@@ -3648,7 +4360,7 @@
 "key": "Cereri / comenzi structurate, configurări și fluxuri clare."
 },
 {
-"i": 457,
+"i": 546,
 "k": "text",
 "p": "/magazine-online",
 "t": "Multiplatformă",
@@ -3656,7 +4368,7 @@
 "key": "Multiplatformă"
 },
 {
-"i": 458,
+"i": 547,
 "k": "text",
 "p": "/magazine-online",
 "t": "Nu forțăm o tehnologie. Alegem în funcție de catalog, buget, administrare și scalare.",
@@ -3664,7 +4376,7 @@
 "key": "Nu forțăm o tehnologie. Alegem în funcție de catalog, buget, administrare și scalare."
 },
 {
-"i": 459,
+"i": 548,
 "k": "text",
 "p": "/magazine-online",
 "t": "WooCommerce",
@@ -3672,7 +4384,7 @@
 "key": "WooCommerce"
 },
 {
-"i": 460,
+"i": 549,
 "k": "text",
 "p": "/magazine-online",
 "t": "Shopify",
@@ -3680,7 +4392,7 @@
 "key": "Shopify"
 },
 {
-"i": 461,
+"i": 550,
 "k": "text",
 "p": "/magazine-online",
 "t": "Magento",
@@ -3688,7 +4400,7 @@
 "key": "Magento"
 },
 {
-"i": 462,
+"i": 551,
 "k": "text",
 "p": "/magazine-online",
 "t": "PrestaShop",
@@ -3696,7 +4408,7 @@
 "key": "PrestaShop"
 },
 {
-"i": 463,
+"i": 552,
 "k": "text",
 "p": "/magazine-online",
 "t": "OpenCart",
@@ -3704,7 +4416,7 @@
 "key": "OpenCart"
 },
 {
-"i": 464,
+"i": 553,
 "k": "text",
 "p": "/magazine-online",
 "t": "CS-Cart",
@@ -3712,7 +4424,7 @@
 "key": "CS-Cart"
 },
 {
-"i": 465,
+"i": 554,
 "k": "text",
 "p": "/magazine-online",
 "t": "Custom",
@@ -3720,7 +4432,7 @@
 "key": "Custom"
 },
 {
-"i": 466,
+"i": 555,
 "k": "text",
 "p": "/magazine-online",
 "t": "Ce construim",
@@ -3728,7 +4440,7 @@
 "key": "Ce construim"
 },
 {
-"i": 467,
+"i": 556,
 "k": "text",
 "p": "/magazine-online",
 "t": "Structură & experiență",
@@ -3736,7 +4448,7 @@
 "key": "Structură & experiență"
 },
 {
-"i": 468,
+"i": 557,
 "k": "text",
 "p": "/magazine-online",
 "t": "Arhitectură categorii / filtre",
@@ -3744,7 +4456,7 @@
 "key": "Arhitectură categorii / filtre"
 },
 {
-"i": 469,
+"i": 558,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pagini produs clare (beneficii + încredere)",
@@ -3752,7 +4464,7 @@
 "key": "Pagini produs clare (beneficii + încredere)"
 },
 {
-"i": 470,
+"i": 559,
 "k": "text",
 "p": "/magazine-online",
 "t": "Search & navigație simplă",
@@ -3760,7 +4472,7 @@
 "key": "Search & navigație simplă"
 },
 {
-"i": 471,
+"i": 560,
 "k": "text",
 "p": "/magazine-online",
 "t": "Optimizare mobil-first",
@@ -3768,7 +4480,7 @@
 "key": "Optimizare mobil-first"
 },
 {
-"i": 472,
+"i": 561,
 "k": "text",
 "p": "/magazine-online",
 "t": "Checkout & conversie",
@@ -3776,7 +4488,7 @@
 "key": "Checkout & conversie"
 },
 {
-"i": 473,
+"i": 562,
 "k": "text",
 "p": "/magazine-online",
 "t": "Checkout simplificat (fără fricțiune)",
@@ -3784,7 +4496,7 @@
 "key": "Checkout simplificat (fără fricțiune)"
 },
 {
-"i": 474,
+"i": 563,
 "k": "text",
 "p": "/magazine-online",
 "t": "Mesaje clare (livrare, retur, garanție)",
@@ -3792,7 +4504,7 @@
 "key": "Mesaje clare (livrare, retur, garanție)"
 },
 {
-"i": 475,
+"i": 564,
 "k": "text",
 "p": "/magazine-online",
 "t": "Badge-uri de încredere",
@@ -3800,7 +4512,7 @@
 "key": "Badge-uri de încredere"
 },
 {
-"i": 476,
+"i": 565,
 "k": "text",
 "p": "/magazine-online",
 "t": "Optimizare pentru viteză",
@@ -3808,7 +4520,7 @@
 "key": "Optimizare pentru viteză"
 },
 {
-"i": 477,
+"i": 566,
 "k": "text",
 "p": "/magazine-online",
 "t": "Plăți, livrare, operațional",
@@ -3816,7 +4528,7 @@
 "key": "Plăți, livrare, operațional"
 },
 {
-"i": 478,
+"i": 567,
 "k": "text",
 "p": "/magazine-online",
 "t": "Integrare plăți (în funcție de platformă)",
@@ -3824,7 +4536,7 @@
 "key": "Integrare plăți (în funcție de platformă)"
 },
 {
-"i": 479,
+"i": 568,
 "k": "text",
 "p": "/magazine-online",
 "t": "Setare livrare / curieri",
@@ -3832,7 +4544,7 @@
 "key": "Setare livrare / curieri"
 },
 {
-"i": 480,
+"i": 569,
 "k": "text",
 "p": "/magazine-online",
 "t": "Emailuri tranzacționale (confirmări)",
@@ -3840,7 +4552,7 @@
 "key": "Emailuri tranzacționale (confirmări)"
 },
 {
-"i": 481,
+"i": 570,
 "k": "text",
 "p": "/magazine-online",
 "t": "Ghid administrare / predare",
@@ -3848,7 +4560,7 @@
 "key": "Ghid administrare / predare"
 },
 {
-"i": 482,
+"i": 571,
 "k": "text",
 "p": "/magazine-online",
 "t": "Tracking & măsurare",
@@ -3856,7 +4568,7 @@
 "key": "Tracking & măsurare"
 },
 {
-"i": 483,
+"i": 572,
 "k": "text",
 "p": "/magazine-online",
 "t": "Evenimente esențiale (view, add-to-cart, checkout, purchase)",
@@ -3864,7 +4576,7 @@
 "key": "Evenimente esențiale (view, add-to-cart, checkout, purchase)"
 },
 {
-"i": 484,
+"i": 573,
 "k": "text",
 "p": "/magazine-online",
 "t": "Raportare simplă (ce vinde, ce nu)",
@@ -3872,7 +4584,7 @@
 "key": "Raportare simplă (ce vinde, ce nu)"
 },
 {
-"i": 485,
+"i": 574,
 "k": "text",
 "p": "/magazine-online",
 "t": "Setup de bază pentru campanii",
@@ -3880,7 +4592,7 @@
 "key": "Setup de bază pentru campanii"
 },
 {
-"i": 486,
+"i": 575,
 "k": "text",
 "p": "/magazine-online",
 "t": "Fundament pentru Promovare Continuă",
@@ -3888,7 +4600,7 @@
 "key": "Fundament pentru Promovare Continuă"
 },
 {
-"i": 487,
+"i": 576,
 "k": "text",
 "p": "/magazine-online",
 "t": "Preț transparent",
@@ -3896,7 +4608,7 @@
 "key": "Preț transparent"
 },
 {
-"i": 488,
+"i": 577,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pachet de pornire, preț stabilit de la început",
@@ -3904,7 +4616,7 @@
 "key": "Pachet de pornire, preț stabilit de la început"
 },
 {
-"i": 489,
+"i": 578,
 "k": "text",
 "p": "/magazine-online",
 "t": "Livrare:",
@@ -3912,7 +4624,7 @@
 "key": "Livrare:"
 },
 {
-"i": 490,
+"i": 579,
 "k": "text",
 "p": "/magazine-online",
 "t": "Solicită ofertă",
@@ -3920,7 +4632,7 @@
 "key": "Solicită ofertă"
 },
 {
-"i": 491,
+"i": 580,
 "k": "text",
 "p": "/magazine-online",
 "t": "Termeni: 50% avans / 50% la livrare.",
@@ -3928,7 +4640,7 @@
 "key": "Termeni: #% avans / #% la livrare."
 },
 {
-"i": 492,
+"i": 581,
 "k": "text",
 "p": "/magazine-online",
 "t": "Notă: integrare ERP/CRM, import produse, multi-warehouse, funcții custom → ofertă separată.",
@@ -3936,7 +4648,7 @@
 "key": "Notă: integrare ERP/CRM, import produse, multi-warehouse, funcții custom → ofertă separată."
 },
 {
-"i": 493,
+"i": 582,
 "k": "text",
 "p": "/magazine-online",
 "t": "Opțiune recomandată",
@@ -3944,7 +4656,7 @@
 "key": "Opțiune recomandată"
 },
 {
-"i": 494,
+"i": 583,
 "k": "text",
 "p": "/magazine-online",
 "t": "Lansare + Primele 30 zile + Promovare Continuă",
@@ -3952,7 +4664,7 @@
 "key": "Lansare + Primele # zile + Promovare Continuă"
 },
 {
-"i": 495,
+"i": 584,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pentru ca magazinul să înceapă să vândă, nu doar să existe.",
@@ -3960,7 +4672,7 @@
 "key": "Pentru ca magazinul să înceapă să vândă, nu doar să existe."
 },
 {
-"i": 496,
+"i": 585,
 "k": "text",
 "p": "/magazine-online",
 "t": "Optimizare conversie",
@@ -3968,7 +4680,7 @@
 "key": "Optimizare conversie"
 },
 {
-"i": 497,
+"i": 586,
 "k": "text",
 "p": "/magazine-online",
 "t": "Setup campanii + iterare",
@@ -3976,7 +4688,7 @@
 "key": "Setup campanii + iterare"
 },
 {
-"i": 498,
+"i": 587,
 "k": "text",
 "p": "/magazine-online",
 "t": "Raport lunar clar",
@@ -3984,7 +4696,7 @@
 "key": "Raport lunar clar"
 },
 {
-"i": 499,
+"i": 588,
 "k": "text",
 "p": "/magazine-online",
 "t": "Ajustări structură & mesaje",
@@ -3992,7 +4704,7 @@
 "key": "Ajustări structură & mesaje"
 },
 {
-"i": 500,
+"i": 589,
 "k": "text",
 "p": "/magazine-online",
 "t": "Programează discuție",
@@ -4000,7 +4712,7 @@
 "key": "Programează discuție"
 },
 {
-"i": 501,
+"i": 590,
 "k": "text",
 "p": "/magazine-online",
 "t": "Proces",
@@ -4008,7 +4720,7 @@
 "key": "Proces"
 },
 {
-"i": 502,
+"i": 591,
 "k": "text",
 "p": "/magazine-online",
 "t": "Structurat, predictibil, orientat pe livrare.",
@@ -4016,7 +4728,7 @@
 "key": "Structurat, predictibil, orientat pe livrare."
 },
 {
-"i": 503,
+"i": 592,
 "k": "text",
 "p": "/magazine-online",
 "t": "Săpt. 1",
@@ -4024,7 +4736,7 @@
 "key": "Săpt. #"
 },
 {
-"i": 504,
+"i": 593,
 "k": "text",
 "p": "/magazine-online",
 "t": "Catalog, livrare, plăți, obiectiv. Înțelegem ce vinzi, cui vinzi și cum livrezi.",
@@ -4032,7 +4744,7 @@
 "key": "Catalog, livrare, plăți, obiectiv. Înțelegem ce vinzi, cui vinzi și cum livrezi."
 },
 {
-"i": 505,
+"i": 594,
 "k": "text",
 "p": "/magazine-online",
 "t": "Săpt. 1–2",
@@ -4040,7 +4752,7 @@
 "key": "Săpt. #–#"
 },
 {
-"i": 506,
+"i": 595,
 "k": "text",
 "p": "/magazine-online",
 "t": "Platformă + structură categorii + fluxuri. Totul validat cu tine înainte de implementare.",
@@ -4048,7 +4760,7 @@
 "key": "Platformă + structură categorii + fluxuri. Totul validat cu tine înainte de implementare."
 },
 {
-"i": 507,
+"i": 596,
 "k": "text",
 "p": "/magazine-online",
 "t": "Design, configurări, testare checkout. Plăți, livrare, tracking — totul funcțional.",
@@ -4056,7 +4768,7 @@
 "key": "Design, configurări, testare checkout. Plăți, livrare, tracking — totul funcțional."
 },
 {
-"i": 508,
+"i": 597,
 "k": "text",
 "p": "/magazine-online",
 "t": "Săpt. 4 +",
@@ -4064,7 +4776,7 @@
 "key": "Săpt. # +"
 },
 {
-"i": 509,
+"i": 598,
 "k": "text",
 "p": "/magazine-online",
 "t": "Predare + setări tracking + plan de creștere. Recomandat: Promovare Continuă după lansare.",
@@ -4072,7 +4784,7 @@
 "key": "Predare + setări tracking + plan de creștere. Recomandat: Promovare Continuă după lansare."
 },
 {
-"i": 510,
+"i": 599,
 "k": "text",
 "p": "/magazine-online",
 "t": "FAQ",
@@ -4080,7 +4792,7 @@
 "key": "FAQ"
 },
 {
-"i": 511,
+"i": 600,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pe ce platformă îmi faceți magazinul?",
@@ -4088,7 +4800,7 @@
 "key": "Pe ce platformă îmi faceți magazinul?"
 },
 {
-"i": 512,
+"i": 601,
 "k": "text",
 "p": "/magazine-online",
 "t": "Alegem platforma potrivită în funcție de catalog, buget, administrare și scalare. Lucrăm multiplatformă.",
@@ -4096,7 +4808,7 @@
 "key": "Alegem platforma potrivită în funcție de catalog, buget, administrare și scalare. Lucrăm multiplatformă."
 },
 {
-"i": 513,
+"i": 602,
 "k": "text",
 "p": "/magazine-online",
 "t": "Prețul include plăți și livrare?",
@@ -4104,7 +4816,7 @@
 "key": "Prețul include plăți și livrare?"
 },
 {
-"i": 514,
+"i": 603,
 "k": "text",
 "p": "/magazine-online",
 "t": "Include configurarea metodelor de plată și livrare. Costurile percepute de procesatori sau curieri nu sunt incluse.",
@@ -4112,7 +4824,7 @@
 "key": "Include configurarea metodelor de plată și livrare. Costurile percepute de procesatori sau curieri nu sunt incluse."
 },
 {
-"i": 515,
+"i": 604,
 "k": "text",
 "p": "/magazine-online",
 "t": "Câte produse include pachetul?",
@@ -4120,7 +4832,7 @@
 "key": "Câte produse include pachetul?"
 },
 {
-"i": 516,
+"i": 605,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pachetul Magazin Start include încărcarea primelor 50 de produse și structurarea catalogului. Importul masiv sau migrarea completă se oferă separat.",
@@ -4128,7 +4840,7 @@
 "key": "Pachetul Magazin Start include încărcarea primelor # de produse și structurarea catalogului. Importul masiv sau migrarea completă se oferă separat."
 },
 {
-"i": 517,
+"i": 606,
 "k": "text",
 "p": "/magazine-online",
 "t": "Pot începe fără campanii de promovare?",
@@ -4136,7 +4848,7 @@
 "key": "Pot începe fără campanii de promovare?"
 },
 {
-"i": 518,
+"i": 607,
 "k": "text",
 "p": "/magazine-online",
 "t": "Da, dar pentru vânzări constante recomandăm Promovare Continuă după lansare: optimizare conversie, campanii și raportare.",
@@ -4144,7 +4856,7 @@
 "key": "Da, dar pentru vânzări constante recomandăm Promovare Continuă după lansare: optimizare conversie, campanii și raportare."
 },
 {
-"i": 519,
+"i": 608,
 "k": "text",
 "p": "/magazine-online",
 "t": "Cum se face plata?",
@@ -4152,7 +4864,7 @@
 "key": "Cum se face plata?"
 },
 {
-"i": 520,
+"i": 609,
 "k": "text",
 "p": "/magazine-online",
 "t": "Standard: 50% avans și 50% la livrare. Pentru proiecte complexe se poate stabili etapizare.",
@@ -4160,7 +4872,7 @@
 "key": "Standard: #% avans și #% la livrare. Pentru proiecte complexe se poate stabili etapizare."
 },
 {
-"i": 521,
+"i": 610,
 "k": "text",
 "p": "/magazine-online",
 "t": "Spune-ne ce vinzi și cum livrezi. Îți recomandăm platforma potrivită și pașii de lansare.",
@@ -4168,7 +4880,7 @@
 "key": "Spune-ne ce vinzi și cum livrezi. Îți recomandăm platforma potrivită și pașii de lansare."
 },
 {
-"i": 522,
+"i": 611,
 "k": "text",
 "p": "/magazine-online",
 "t": "Vezi toate serviciile",
@@ -4176,7 +4888,7 @@
 "key": "Vezi toate serviciile"
 },
 {
-"i": 523,
+"i": 612,
 "k": "text",
 "p": "/magazine-online",
 "t": "Discuție inițială 20–30 minute · Fără obligații",
@@ -4184,7 +4896,7 @@
 "key": "Discuție inițială #–# minute · Fără obligații"
 },
 {
-"i": 524,
+"i": 613,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Un magazin online construit pentru vânzare.",
@@ -4192,7 +4904,7 @@
 "key": "Un magazin online construit pentru vânzare."
 },
 {
-"i": 525,
+"i": 614,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Pentru firme care vor să vândă online serios.",
@@ -4200,7 +4912,7 @@
 "key": "Pentru firme care vor să vândă online serios."
 },
 {
-"i": 526,
+"i": 615,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Platforma potrivită, nu platforma la modă.",
@@ -4208,7 +4920,7 @@
 "key": "Platforma potrivită, nu platforma la modă."
 },
 {
-"i": 527,
+"i": 616,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Un magazin online complet, cu structură de conversie.",
@@ -4216,7 +4928,7 @@
 "key": "Un magazin online complet, cu structură de conversie."
 },
 {
-"i": 528,
+"i": 617,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Punctul de plecare este clar.",
@@ -4224,7 +4936,7 @@
 "key": "Punctul de plecare este clar."
 },
 {
-"i": 529,
+"i": 618,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Proces clar în 4 pași.",
@@ -4232,7 +4944,7 @@
 "key": "Proces clar în # pași."
 },
 {
-"i": 530,
+"i": 619,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Clarificare",
@@ -4240,7 +4952,7 @@
 "key": "Clarificare"
 },
 {
-"i": 531,
+"i": 620,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Arhitectură",
@@ -4248,7 +4960,7 @@
 "key": "Arhitectură"
 },
 {
-"i": 532,
+"i": 621,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Implementare",
@@ -4256,7 +4968,7 @@
 "key": "Implementare"
 },
 {
-"i": 533,
+"i": 622,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Întrebări frecvente",
@@ -4264,7 +4976,7 @@
 "key": "Întrebări frecvente"
 },
 {
-"i": 534,
+"i": 623,
 "k": "linie",
 "p": "/magazine-online",
 "t": "Vrei un magazin online care poate fi scalat și optimizat?",
@@ -4272,7 +4984,7 @@
 "key": "Vrei un magazin online care poate fi scalat și optimizat?"
 },
 {
-"i": 535,
+"i": 624,
 "k": "title",
 "p": "/magazine-online",
 "t": "Magazin Digital | Reverb",
@@ -4280,7 +4992,7 @@
 "key": "Magazin Digital | Reverb"
 },
 {
-"i": 536,
+"i": 625,
 "k": "text",
 "p": "/showcase",
 "t": "Concepte · Studii de stil",
@@ -4288,7 +5000,7 @@
 "key": "Concepte · Studii de stil"
 },
 {
-"i": 537,
+"i": 626,
 "k": "text",
 "p": "/showcase",
 "t": "45 machete și studii de stil, fiecare gândită pentru altă nișă — de la rigoarea medicală la industrialul B2B. Sunt mostre de direcție vizuală. Sistemele aflate în producție sunt în Portofoliu.",
@@ -4296,15 +5008,47 @@
 "key": "# machete și studii de stil, fiecare gândită pentru altă nișă — de la rigoarea medicală la industrialul B#B. Sunt mostre de direcție vizuală. Sistemele aflate în producție sunt în Portofoliu."
 },
 {
-"i": 538,
+"i": 627,
+"k": "text",
+"p": "/showcase",
+"t": "Film derulat la scroll",
+"c": "Film derulat la scroll01Sfera ReverbO sferă neagră care se schimbă la fiecare capitol: site-uri, magazine, clipuri, Google. Imagini și clipuri legate cadru cu cadru, derulate odată cu pagina; pe telefon, clip în buclă.Deschide macheta→",
+"key": "Film derulat la scroll"
+},
+{
+"i": 628,
+"k": "text",
+"p": "/showcase",
+"t": "Sfera Reverb",
+"c": "",
+"key": "Sfera Reverb"
+},
+{
+"i": 629,
+"k": "text",
+"p": "/showcase",
+"t": "O sferă neagră care se schimbă la fiecare capitol: site-uri, magazine, clipuri, Google. Imagini și clipuri legate cadru cu cadru, derulate odată cu pagina; pe telefon, clip în buclă.",
+"c": "",
+"key": "O sferă neagră care se schimbă la fiecare capitol: site-uri, magazine, clipuri, Google. Imagini și clipuri legate cadru cu cadru, derulate odată cu pagina; pe telefon, clip în buclă."
+},
+{
+"i": 630,
+"k": "text",
+"p": "/showcase",
+"t": "Deschide macheta",
+"c": "Film derulat la scroll01Sfera ReverbO sferă neagră care se schimbă la fiecare capitol: site-uri, magazine, clipuri, Google. Imagini și clipuri legate cadru cu cadru, derulate odată cu pagina; pe telefon, clip în buclă.Deschide macheta→",
+"key": "Deschide macheta"
+},
+{
+"i": 631,
 "k": "text",
 "p": "/showcase",
 "t": "Brutalism Desyres",
-"c": "Brutalism Desyres01Surya GroupDesign webflow robust, bazat pe typography imens și delimitări tăioase B2B.Deschide macheta→",
+"c": "Brutalism Desyres02Surya GroupDesign webflow robust, bazat pe typography imens și delimitări tăioase B2B.Deschide macheta→",
 "key": "Brutalism Desyres"
 },
 {
-"i": 539,
+"i": 632,
 "k": "text",
 "p": "/showcase",
 "t": "Surya Group",
@@ -4312,7 +5056,7 @@
 "key": "Surya Group"
 },
 {
-"i": 540,
+"i": 633,
 "k": "text",
 "p": "/showcase",
 "t": "Design webflow robust, bazat pe typography imens și delimitări tăioase B2B.",
@@ -4320,23 +5064,15 @@
 "key": "Design webflow robust, bazat pe typography imens și delimitări tăioase B#B."
 },
 {
-"i": 541,
-"k": "text",
-"p": "/showcase",
-"t": "Deschide macheta",
-"c": "Brutalism Desyres01Surya GroupDesign webflow robust, bazat pe typography imens și delimitări tăioase B2B.Deschide macheta→",
-"key": "Deschide macheta"
-},
-{
-"i": 542,
+"i": 634,
 "k": "text",
 "p": "/showcase",
 "t": "Pastel Sage & Rose",
-"c": "Pastel Sage & Rose02Florarte TextileAtelier floral B2C axat pe estetica textila matura și claritatea prezenței.Deschide macheta→",
+"c": "Pastel Sage & Rose03Florarte TextileAtelier floral B2C axat pe estetica textila matura și claritatea prezenței.Deschide macheta→",
 "key": "Pastel Sage & Rose"
 },
 {
-"i": 543,
+"i": 635,
 "k": "text",
 "p": "/showcase",
 "t": "Florarte Textile",
@@ -4344,7 +5080,7 @@
 "key": "Florarte Textile"
 },
 {
-"i": 544,
+"i": 636,
 "k": "text",
 "p": "/showcase",
 "t": "Atelier floral B2C axat pe estetica textila matura și claritatea prezenței.",
@@ -4352,15 +5088,15 @@
 "key": "Atelier floral B#C axat pe estetica textila matura și claritatea prezenței."
 },
 {
-"i": 545,
+"i": 637,
 "k": "text",
 "p": "/showcase",
 "t": "Industrial B2B",
-"c": "Industrial B2B03Xiaolong PackagingDesign corporativ matur B2B pentru un producător asiatic global, cu modul dinamic de markup +25%.Deschide macheta→",
+"c": "Industrial B2B04Xiaolong PackagingDesign corporativ matur B2B pentru un producător asiatic global, cu modul dinamic de markup +25%.Deschide macheta→",
 "key": "Industrial B#B"
 },
 {
-"i": 546,
+"i": 638,
 "k": "text",
 "p": "/showcase",
 "t": "Xiaolong Packaging",
@@ -4368,7 +5104,7 @@
 "key": "Xiaolong Packaging"
 },
 {
-"i": 547,
+"i": 639,
 "k": "text",
 "p": "/showcase",
 "t": "Design corporativ matur B2B pentru un producător asiatic global, cu modul dinamic de markup +25%.",
@@ -4376,15 +5112,15 @@
 "key": "Design corporativ matur B#B pentru un producător asiatic global, cu modul dinamic de markup +#%."
 },
 {
-"i": 548,
+"i": 640,
 "k": "text",
 "p": "/showcase",
 "t": "Bio-Interface",
-"c": "Bio-Interface04Medical ClinicRigoare absolută. Sterilitate albă dublată de ticker live pentru starea sălilor.Deschide macheta→",
+"c": "Bio-Interface05Medical ClinicRigoare absolută. Sterilitate albă dublată de ticker live pentru starea sălilor.Deschide macheta→",
 "key": "Bio-Interface"
 },
 {
-"i": 549,
+"i": 641,
 "k": "text",
 "p": "/showcase",
 "t": "Medical Clinic",
@@ -4392,7 +5128,7 @@
 "key": "Medical Clinic"
 },
 {
-"i": 550,
+"i": 642,
 "k": "text",
 "p": "/showcase",
 "t": "Rigoare absolută. Sterilitate albă dublată de ticker live pentru starea sălilor.",
@@ -4400,15 +5136,15 @@
 "key": "Rigoare absolută. Sterilitate albă dublată de ticker live pentru starea sălilor."
 },
 {
-"i": 551,
+"i": 643,
 "k": "text",
 "p": "/showcase",
 "t": "Legal Logic Brutal",
-"c": "Legal Logic Brutal05Legal FirmTitluri masive tăiate orizontal de linii infinite. Autoritatea legii redată digital.Deschide macheta→",
+"c": "Legal Logic Brutal06Legal FirmTitluri masive tăiate orizontal de linii infinite. Autoritatea legii redată digital.Deschide macheta→",
 "key": "Legal Logic Brutal"
 },
 {
-"i": 552,
+"i": 644,
 "k": "text",
 "p": "/showcase",
 "t": "Legal Firm",
@@ -4416,7 +5152,7 @@
 "key": "Legal Firm"
 },
 {
-"i": 553,
+"i": 645,
 "k": "text",
 "p": "/showcase",
 "t": "Titluri masive tăiate orizontal de linii infinite. Autoritatea legii redată digital.",
@@ -4424,15 +5160,15 @@
 "key": "Titluri masive tăiate orizontal de linii infinite. Autoritatea legii redată digital."
 },
 {
-"i": 554,
+"i": 646,
 "k": "text",
 "p": "/showcase",
 "t": "Monolithic Grid",
-"c": "Monolithic Grid06Architecture StudioGri de piatră brută expusă și arhitectură web ghidată de proporția 1.618.Deschide macheta→",
+"c": "Monolithic Grid07Architecture StudioGri de piatră brută expusă și arhitectură web ghidată de proporția 1.618.Deschide macheta→",
 "key": "Monolithic Grid"
 },
 {
-"i": 555,
+"i": 647,
 "k": "text",
 "p": "/showcase",
 "t": "Architecture Studio",
@@ -4440,7 +5176,7 @@
 "key": "Architecture Studio"
 },
 {
-"i": 556,
+"i": 648,
 "k": "text",
 "p": "/showcase",
 "t": "Gri de piatră brută expusă și arhitectură web ghidată de proporția 1.618.",
@@ -4448,15 +5184,15 @@
 "key": "Gri de piatră brută expusă și arhitectură web ghidată de proporția #."
 },
 {
-"i": 557,
+"i": 649,
 "k": "text",
 "p": "/showcase",
 "t": "Terminal Logic",
-"c": "Terminal Logic07Cyber Security B2BInterfață de linie de comandă cu scanlines agresive și verde neon tech.Deschide macheta→",
+"c": "Terminal Logic08Cyber Security B2BInterfață de linie de comandă cu scanlines agresive și verde neon tech.Deschide macheta→",
 "key": "Terminal Logic"
 },
 {
-"i": 558,
+"i": 650,
 "k": "text",
 "p": "/showcase",
 "t": "Cyber Security B2B",
@@ -4464,7 +5200,7 @@
 "key": "Cyber Security B#B"
 },
 {
-"i": 559,
+"i": 651,
 "k": "text",
 "p": "/showcase",
 "t": "Interfață de linie de comandă cu scanlines agresive și verde neon tech.",
@@ -4472,15 +5208,15 @@
 "key": "Interfață de linie de comandă cu scanlines agresive și verde neon tech."
 },
 {
-"i": 560,
+"i": 652,
 "k": "text",
 "p": "/showcase",
 "t": "Obsidian & Gold",
-"c": "Obsidian & Gold08Real Estate LuxuryEleganță supremă, detalii aurii pe fundal adânc și accent imens pe fotografie.Deschide macheta→",
+"c": "Obsidian & Gold09Real Estate LuxuryEleganță supremă, detalii aurii pe fundal adânc și accent imens pe fotografie.Deschide macheta→",
 "key": "Obsidian & Gold"
 },
 {
-"i": 561,
+"i": 653,
 "k": "text",
 "p": "/showcase",
 "t": "Real Estate Luxury",
@@ -4488,7 +5224,7 @@
 "key": "Real Estate Luxury"
 },
 {
-"i": 562,
+"i": 654,
 "k": "text",
 "p": "/showcase",
 "t": "Eleganță supremă, detalii aurii pe fundal adânc și accent imens pe fotografie.",
@@ -4496,15 +5232,15 @@
 "key": "Eleganță supremă, detalii aurii pe fundal adânc și accent imens pe fotografie."
 },
 {
-"i": 563,
+"i": 655,
 "k": "text",
 "p": "/showcase",
 "t": "High Contrast Vogue",
-"c": "High Contrast Vogue09Fashion EditorialEstetica alb-negru. Tipografie serifată, asimetrie elegantă și minimalism extrem.Deschide macheta→",
+"c": "High Contrast Vogue10Fashion EditorialEstetica alb-negru. Tipografie serifată, asimetrie elegantă și minimalism extrem.Deschide macheta→",
 "key": "High Contrast Vogue"
 },
 {
-"i": 564,
+"i": 656,
 "k": "text",
 "p": "/showcase",
 "t": "Fashion Editorial",
@@ -4512,7 +5248,7 @@
 "key": "Fashion Editorial"
 },
 {
-"i": 565,
+"i": 657,
 "k": "text",
 "p": "/showcase",
 "t": "Estetica alb-negru. Tipografie serifată, asimetrie elegantă și minimalism extrem.",
@@ -4520,15 +5256,15 @@
 "key": "Estetica alb-negru. Tipografie serifată, asimetrie elegantă și minimalism extrem."
 },
 {
-"i": 566,
+"i": 658,
 "k": "text",
 "p": "/showcase",
 "t": "Glassmorphism & Data",
-"c": "Glassmorphism & Data10FinTech StartupDate financiare care se schimbă aleator via text rumble, iluminări bio-violet.Deschide macheta→",
+"c": "Glassmorphism & Data11FinTech StartupDate financiare care se schimbă aleator via text rumble, iluminări bio-violet.Deschide macheta→",
 "key": "Glassmorphism & Data"
 },
 {
-"i": 567,
+"i": 659,
 "k": "text",
 "p": "/showcase",
 "t": "FinTech Startup",
@@ -4536,7 +5272,7 @@
 "key": "FinTech Startup"
 },
 {
-"i": 568,
+"i": 660,
 "k": "text",
 "p": "/showcase",
 "t": "Date financiare care se schimbă aleator via text rumble, iluminări bio-violet.",
@@ -4544,15 +5280,15 @@
 "key": "Date financiare care se schimbă aleator via text rumble, iluminări bio-violet."
 },
 {
-"i": 569,
+"i": 661,
 "k": "text",
 "p": "/showcase",
 "t": "Carbon & Racing Yellow",
-"c": "Carbon & Racing Yellow11Auto DealershipElemente grafice precum turometre vectoriale și forme unghiulare decise.Deschide macheta→",
+"c": "Carbon & Racing Yellow12Auto DealershipElemente grafice precum turometre vectoriale și forme unghiulare decise.Deschide macheta→",
 "key": "Carbon & Racing Yellow"
 },
 {
-"i": 570,
+"i": 662,
 "k": "text",
 "p": "/showcase",
 "t": "Auto Dealership",
@@ -4560,7 +5296,7 @@
 "key": "Auto Dealership"
 },
 {
-"i": 571,
+"i": 663,
 "k": "text",
 "p": "/showcase",
 "t": "Elemente grafice precum turometre vectoriale și forme unghiulare decise.",
@@ -4568,15 +5304,15 @@
 "key": "Elemente grafice precum turometre vectoriale și forme unghiulare decise."
 },
 {
-"i": 572,
+"i": 664,
 "k": "text",
 "p": "/showcase",
 "t": "Burgundy Mute Canvas",
-"c": "Burgundy Mute Canvas12Fine DiningMeniu funcțional abstractizat, atmosfere rafinate cu texturi puriste.Deschide macheta→",
+"c": "Burgundy Mute Canvas13Fine DiningMeniu funcțional abstractizat, atmosfere rafinate cu texturi puriste.Deschide macheta→",
 "key": "Burgundy Mute Canvas"
 },
 {
-"i": 573,
+"i": 665,
 "k": "text",
 "p": "/showcase",
 "t": "Fine Dining",
@@ -4584,7 +5320,7 @@
 "key": "Fine Dining"
 },
 {
-"i": 574,
+"i": 666,
 "k": "text",
 "p": "/showcase",
 "t": "Meniu funcțional abstractizat, atmosfere rafinate cu texturi puriste.",
@@ -4592,15 +5328,15 @@
 "key": "Meniu funcțional abstractizat, atmosfere rafinate cu texturi puriste."
 },
 {
-"i": 575,
+"i": 667,
 "k": "text",
 "p": "/showcase",
 "t": "Safety Orange & Sweat",
-"c": "Safety Orange & Sweat13Gym & CrossFitItalic brutal. Cuvinte masive asimetrice și un vibe pur industrial de sală.Deschide macheta→",
+"c": "Safety Orange & Sweat14Gym & CrossFitItalic brutal. Cuvinte masive asimetrice și un vibe pur industrial de sală.Deschide macheta→",
 "key": "Safety Orange & Sweat"
 },
 {
-"i": 576,
+"i": 668,
 "k": "text",
 "p": "/showcase",
 "t": "Gym & CrossFit",
@@ -4608,7 +5344,7 @@
 "key": "Gym & CrossFit"
 },
 {
-"i": 577,
+"i": 669,
 "k": "text",
 "p": "/showcase",
 "t": "Italic brutal. Cuvinte masive asimetrice și un vibe pur industrial de sală.",
@@ -4616,15 +5352,15 @@
 "key": "Italic brutal. Cuvinte masive asimetrice și un vibe pur industrial de sală."
 },
 {
-"i": 578,
+"i": 670,
 "k": "text",
 "p": "/showcase",
 "t": "Film Strip Limits",
-"c": "Film Strip Limits14Photo/Video StudioMargini marcate ca frame-urile peliculei de 35mm, focalizat total pe cursor.Deschide macheta→",
+"c": "Film Strip Limits15Photo/Video StudioMargini marcate ca frame-urile peliculei de 35mm, focalizat total pe cursor.Deschide macheta→",
 "key": "Film Strip Limits"
 },
 {
-"i": 579,
+"i": 671,
 "k": "text",
 "p": "/showcase",
 "t": "Photo/Video Studio",
@@ -4632,7 +5368,7 @@
 "key": "Photo/Video Studio"
 },
 {
-"i": 580,
+"i": 672,
 "k": "text",
 "p": "/showcase",
 "t": "Margini marcate ca frame-urile peliculei de 35mm, focalizat total pe cursor.",
@@ -4640,15 +5376,15 @@
 "key": "Margini marcate ca frame-urile peliculei de #mm, focalizat total pe cursor."
 },
 {
-"i": 581,
+"i": 673,
 "k": "text",
 "p": "/showcase",
 "t": "Kinetic Blob Marquee",
-"c": "Kinetic Blob Marquee15Festival PromotersLiquid shapes combinat cu benzi uriașe infinite de artiști.Deschide macheta→",
+"c": "Kinetic Blob Marquee16Festival PromotersLiquid shapes combinat cu benzi uriașe infinite de artiști.Deschide macheta→",
 "key": "Kinetic Blob Marquee"
 },
 {
-"i": 582,
+"i": 674,
 "k": "text",
 "p": "/showcase",
 "t": "Festival Promoters",
@@ -4656,7 +5392,7 @@
 "key": "Festival Promoters"
 },
 {
-"i": 583,
+"i": 675,
 "k": "text",
 "p": "/showcase",
 "t": "Liquid shapes combinat cu benzi uriașe infinite de artiști.",
@@ -4664,15 +5400,15 @@
 "key": "Liquid shapes combinat cu benzi uriașe infinite de artiști."
 },
 {
-"i": 584,
+"i": 676,
 "k": "text",
 "p": "/showcase",
 "t": "Terminal Gate Cobalt",
-"c": "Terminal Gate Cobalt16Logistics & CargoTabele dense simulând plecări din aeroport. Grid rigid pentru logistica de top.Deschide macheta→",
+"c": "Terminal Gate Cobalt17Logistics & CargoTabele dense simulând plecări din aeroport. Grid rigid pentru logistica de top.Deschide macheta→",
 "key": "Terminal Gate Cobalt"
 },
 {
-"i": 585,
+"i": 677,
 "k": "text",
 "p": "/showcase",
 "t": "Logistics & Cargo",
@@ -4680,7 +5416,7 @@
 "key": "Logistics & Cargo"
 },
 {
-"i": 586,
+"i": 678,
 "k": "text",
 "p": "/showcase",
 "t": "Tabele dense simulând plecări din aeroport. Grid rigid pentru logistica de top.",
@@ -4688,15 +5424,15 @@
 "key": "Tabele dense simulând plecări din aeroport. Grid rigid pentru logistica de top."
 },
 {
-"i": 587,
+"i": 679,
 "k": "text",
 "p": "/showcase",
 "t": "Holographic Orbital",
-"c": "Holographic Orbital17AI Tech CorePlatforme software vectoriale. 3D CSS de finețe reprezentând noduri activate.Deschide macheta→",
+"c": "Holographic Orbital18AI Tech CorePlatforme software vectoriale. 3D CSS de finețe reprezentând noduri activate.Deschide macheta→",
 "key": "Holographic Orbital"
 },
 {
-"i": 588,
+"i": 680,
 "k": "text",
 "p": "/showcase",
 "t": "AI Tech Core",
@@ -4704,7 +5440,7 @@
 "key": "AI Tech Core"
 },
 {
-"i": 589,
+"i": 681,
 "k": "text",
 "p": "/showcase",
 "t": "Platforme software vectoriale. 3D CSS de finețe reprezentând noduri activate.",
@@ -4712,15 +5448,15 @@
 "key": "Platforme software vectoriale. #D CSS de finețe reprezentând noduri activate."
 },
 {
-"i": 590,
+"i": 682,
 "k": "text",
 "p": "/showcase",
 "t": "Nocturnal Sacred",
-"c": "Nocturnal Sacred18Creativ NoapteaPlatformă curată Midnight-Blue dedicată analizei „bufnițelor de noapte”. Arhitectura somnului, cronotipuri și tradiții antice.Deschide macheta→",
+"c": "Nocturnal Sacred19Creativ NoapteaPlatformă curată Midnight-Blue dedicată analizei „bufnițelor de noapte”. Arhitectura somnului, cronotipuri și tradiții antice.Deschide macheta→",
 "key": "Nocturnal Sacred"
 },
 {
-"i": 591,
+"i": 683,
 "k": "text",
 "p": "/showcase",
 "t": "Creativ Noaptea",
@@ -4728,7 +5464,7 @@
 "key": "Creativ Noaptea"
 },
 {
-"i": 592,
+"i": 684,
 "k": "text",
 "p": "/showcase",
 "t": "Platformă curată Midnight-Blue dedicată analizei „bufnițelor de noapte”. Arhitectura somnului, cronotipuri și tradiții antice.",
@@ -4736,15 +5472,15 @@
 "key": "Platformă curată Midnight-Blue dedicată analizei „bufnițelor de noapte”. Arhitectura somnului, cronotipuri și tradiții antice."
 },
 {
-"i": 593,
+"i": 685,
 "k": "text",
 "p": "/showcase",
 "t": "Cognitive Reprogramming",
-"c": "Cognitive Reprogramming19Inteligență Spirituală (APP)Aplicație web complexă (React State). Motor interactiv pentru dizolvarea auto-sabotajului pe baza psihologiei Brianna Wiest.Deschide macheta→",
+"c": "Cognitive Reprogramming20Inteligență Spirituală (APP)Aplicație web complexă (React State). Motor interactiv pentru dizolvarea auto-sabotajului pe baza psihologiei Brianna Wiest.Deschide macheta→",
 "key": "Cognitive Reprogramming"
 },
 {
-"i": 594,
+"i": 686,
 "k": "text",
 "p": "/showcase",
 "t": "Inteligență Spirituală (APP)",
@@ -4752,7 +5488,7 @@
 "key": "Inteligență Spirituală (APP)"
 },
 {
-"i": 595,
+"i": 687,
 "k": "text",
 "p": "/showcase",
 "t": "Aplicație web complexă (React State). Motor interactiv pentru dizolvarea auto-sabotajului pe baza psihologiei Brianna Wiest.",
@@ -4760,15 +5496,15 @@
 "key": "Aplicație web complexă (React State). Motor interactiv pentru dizolvarea auto-sabotajului pe baza psihologiei Brianna Wiest."
 },
 {
-"i": 596,
+"i": 688,
 "k": "text",
 "p": "/showcase",
 "t": "Ethereal Sacred",
-"c": "Ethereal Sacred20Metanoia StudioArhitectura Clarității. Eliminarea zgomotului vizual și metoda flip cards aplicată pentru conținut filozofic profund.Deschide macheta→",
+"c": "Ethereal Sacred21Metanoia StudioArhitectura Clarității. Eliminarea zgomotului vizual și metoda flip cards aplicată pentru conținut filozofic profund.Deschide macheta→",
 "key": "Ethereal Sacred"
 },
 {
-"i": 597,
+"i": 689,
 "k": "text",
 "p": "/showcase",
 "t": "Metanoia Studio",
@@ -4776,7 +5512,7 @@
 "key": "Metanoia Studio"
 },
 {
-"i": 598,
+"i": 690,
 "k": "text",
 "p": "/showcase",
 "t": "Arhitectura Clarității. Eliminarea zgomotului vizual și metoda flip cards aplicată pentru conținut filozofic profund.",
@@ -4784,15 +5520,15 @@
 "key": "Arhitectura Clarității. Eliminarea zgomotului vizual și metoda flip cards aplicată pentru conținut filozofic profund."
 },
 {
-"i": 599,
+"i": 691,
 "k": "text",
 "p": "/showcase",
 "t": "Canvas Scrollytelling",
-"c": "Canvas Scrollytelling21Reverb Master SystemO interfață complet asimetrică și scroll-driven, integrând magazinele Bricolando și Kalki într-un ecosistem uman+AI.Deschide macheta→",
+"c": "Canvas Scrollytelling22Reverb Master SystemO interfață complet asimetrică și scroll-driven, integrând magazinele Bricolando și Kalki într-un ecosistem uman+AI.Deschide macheta→",
 "key": "Canvas Scrollytelling"
 },
 {
-"i": 600,
+"i": 692,
 "k": "text",
 "p": "/showcase",
 "t": "Reverb Master System",
@@ -4800,7 +5536,7 @@
 "key": "Reverb Master System"
 },
 {
-"i": 601,
+"i": 693,
 "k": "text",
 "p": "/showcase",
 "t": "O interfață complet asimetrică și scroll-driven, integrând magazinele Bricolando și Kalki într-un ecosistem uman+AI.",
@@ -4808,15 +5544,15 @@
 "key": "O interfață complet asimetrică și scroll-driven, integrând magazinele Bricolando și Kalki într-un ecosistem uman+AI."
 },
 {
-"i": 602,
+"i": 694,
 "k": "text",
 "p": "/showcase",
 "t": "Industrial Construction",
-"c": "Industrial Construction22Bricolando DIYInfrastructură digitală B2B robustă, dedicată mediului industrial și fluxului en-gros de mii de produse utilitare.Deschide macheta→",
+"c": "Industrial Construction23Bricolando DIYInfrastructură digitală B2B robustă, dedicată mediului industrial și fluxului en-gros de mii de produse utilitare.Deschide macheta→",
 "key": "Industrial Construction"
 },
 {
-"i": 603,
+"i": 695,
 "k": "text",
 "p": "/showcase",
 "t": "Bricolando DIY",
@@ -4824,7 +5560,7 @@
 "key": "Bricolando DIY"
 },
 {
-"i": 604,
+"i": 696,
 "k": "text",
 "p": "/showcase",
 "t": "Infrastructură digitală B2B robustă, dedicată mediului industrial și fluxului en-gros de mii de produse utilitare.",
@@ -4832,15 +5568,15 @@
 "key": "Infrastructură digitală B#B robustă, dedicată mediului industrial și fluxului en-gros de mii de produse utilitare."
 },
 {
-"i": 605,
+"i": 697,
 "k": "text",
 "p": "/showcase",
 "t": "High-End Vogue",
-"c": "High-End Vogue23Kalki FashionPlatformă luxury dominată de imagini. Spațiu negativ generos și paralaxă asimetrică specifică designului editorial.Deschide macheta→",
+"c": "High-End Vogue24Kalki FashionPlatformă luxury dominată de imagini. Spațiu negativ generos și paralaxă asimetrică specifică designului editorial.Deschide macheta→",
 "key": "High-End Vogue"
 },
 {
-"i": 606,
+"i": 698,
 "k": "text",
 "p": "/showcase",
 "t": "Kalki Fashion",
@@ -4848,7 +5584,7 @@
 "key": "Kalki Fashion"
 },
 {
-"i": 607,
+"i": 699,
 "k": "text",
 "p": "/showcase",
 "t": "Platformă luxury dominată de imagini. Spațiu negativ generos și paralaxă asimetrică specifică designului editorial.",
@@ -4856,15 +5592,15 @@
 "key": "Platformă luxury dominată de imagini. Spațiu negativ generos și paralaxă asimetrică specifică designului editorial."
 },
 {
-"i": 608,
+"i": 700,
 "k": "text",
 "p": "/showcase",
 "t": "Primal Masculine",
-"c": "Primal Masculine24Virtus ProtocolForță absolută. Design brutalist dominat de contrast extrem, typography all-caps masiv și focus pe spiritul masculin: disciplină, corp, frăție.Deschide macheta→",
+"c": "Primal Masculine25Virtus ProtocolForță absolută. Design brutalist dominat de contrast extrem, typography all-caps masiv și focus pe spiritul masculin: disciplină, corp, frăție.Deschide macheta→",
 "key": "Primal Masculine"
 },
 {
-"i": 609,
+"i": 701,
 "k": "text",
 "p": "/showcase",
 "t": "Virtus Protocol",
@@ -4872,7 +5608,7 @@
 "key": "Virtus Protocol"
 },
 {
-"i": 610,
+"i": 702,
 "k": "text",
 "p": "/showcase",
 "t": "Forță absolută. Design brutalist dominat de contrast extrem, typography all-caps masiv și focus pe spiritul masculin: disciplină, corp, frăție.",
@@ -4880,15 +5616,15 @@
 "key": "Forță absolută. Design brutalist dominat de contrast extrem, typography all-caps masiv și focus pe spiritul masculin: disciplină, corp, frăție."
 },
 {
-"i": 611,
+"i": 703,
 "k": "text",
 "p": "/showcase",
 "t": "Sacred Infographic",
-"c": "Sacred Infographic25Arhitectura ClaritățiiUn tratat vizual. De la infrastructură tehnică (GitHub/Vercel) și structuri educaționale flashcard, până la estetica spațiului sacru.Deschide macheta→",
+"c": "Sacred Infographic26Arhitectura ClaritățiiUn tratat vizual. De la infrastructură tehnică (GitHub/Vercel) și structuri educaționale flashcard, până la estetica spațiului sacru.Deschide macheta→",
 "key": "Sacred Infographic"
 },
 {
-"i": 612,
+"i": 704,
 "k": "text",
 "p": "/showcase",
 "t": "Arhitectura Clarității",
@@ -4896,7 +5632,7 @@
 "key": "Arhitectura Clarității"
 },
 {
-"i": 613,
+"i": 705,
 "k": "text",
 "p": "/showcase",
 "t": "Un tratat vizual. De la infrastructură tehnică (GitHub/Vercel) și structuri educaționale flashcard, până la estetica spațiului sacru.",
@@ -4904,15 +5640,15 @@
 "key": "Un tratat vizual. De la infrastructură tehnică (GitHub/Vercel) și structuri educaționale flashcard, până la estetica spațiului sacru."
 },
 {
-"i": 614,
+"i": 706,
 "k": "text",
 "p": "/showcase",
 "t": "Ethereal Solaris",
-"c": "Ethereal Solaris26Soare & Izvoare„Până sus în soare, la marile izboare”. Interfață luminoasă, radiind căldură, creată pentru afaceri axate pe claritate, ascensiune și organicitate premium.Deschide macheta→",
+"c": "Ethereal Solaris27Soare & Izvoare„Până sus în soare, la marile izboare”. Interfață luminoasă, radiind căldură, creată pentru afaceri axate pe claritate, ascensiune și organicitate premium.Deschide macheta→",
 "key": "Ethereal Solaris"
 },
 {
-"i": 615,
+"i": 707,
 "k": "text",
 "p": "/showcase",
 "t": "Soare & Izvoare",
@@ -4920,7 +5656,7 @@
 "key": "Soare & Izvoare"
 },
 {
-"i": 616,
+"i": 708,
 "k": "text",
 "p": "/showcase",
 "t": "„Până sus în soare, la marile izboare”. Interfață luminoasă, radiind căldură, creată pentru afaceri axate pe claritate, ascensiune și organicitate premium.",
@@ -4928,15 +5664,15 @@
 "key": "„Până sus în soare, la marile izboare”. Interfață luminoasă, radiind căldură, creată pentru afaceri axate pe claritate, ascensiune și organicitate premium."
 },
 {
-"i": 617,
+"i": 709,
 "k": "text",
 "p": "/showcase",
 "t": "Medical Copper",
-"c": "Medical Copper27Cuprum ClinicDesign clinic revoluționar construit în jurul oțelului și tăiat cu patina cuprului, reflectând moștenirea proprietăților sale antimicrobiene naturale.Deschide macheta→",
+"c": "Medical Copper28Cuprum ClinicDesign clinic revoluționar construit în jurul oțelului și tăiat cu patina cuprului, reflectând moștenirea proprietăților sale antimicrobiene naturale.Deschide macheta→",
 "key": "Medical Copper"
 },
 {
-"i": 618,
+"i": 710,
 "k": "text",
 "p": "/showcase",
 "t": "Cuprum Clinic",
@@ -4944,7 +5680,7 @@
 "key": "Cuprum Clinic"
 },
 {
-"i": 619,
+"i": 711,
 "k": "text",
 "p": "/showcase",
 "t": "Design clinic revoluționar construit în jurul oțelului și tăiat cu patina cuprului, reflectând moștenirea proprietăților sale antimicrobiene naturale.",
@@ -4952,15 +5688,15 @@
 "key": "Design clinic revoluționar construit în jurul oțelului și tăiat cu patina cuprului, reflectând moștenirea proprietăților sale antimicrobiene naturale."
 },
 {
-"i": 620,
+"i": 712,
 "k": "text",
 "p": "/showcase",
 "t": "Ancestral Minimalism",
-"c": "Ancestral Minimalism28Origini & MăsurăUn manifesto vizual dedicat artelor populare, tradiției și bunului simț pământesc. Echilibru nealterat pe un fundal pur de cânepă și lemn.Deschide macheta→",
+"c": "Ancestral Minimalism29Origini & MăsurăUn manifesto vizual dedicat artelor populare, tradiției și bunului simț pământesc. Echilibru nealterat pe un fundal pur de cânepă și lemn.Deschide macheta→",
 "key": "Ancestral Minimalism"
 },
 {
-"i": 621,
+"i": 713,
 "k": "text",
 "p": "/showcase",
 "t": "Origini & Măsură",
@@ -4968,7 +5704,7 @@
 "key": "Origini & Măsură"
 },
 {
-"i": 622,
+"i": 714,
 "k": "text",
 "p": "/showcase",
 "t": "Un manifesto vizual dedicat artelor populare, tradiției și bunului simț pământesc. Echilibru nealterat pe un fundal pur de cânepă și lemn.",
@@ -4976,15 +5712,15 @@
 "key": "Un manifesto vizual dedicat artelor populare, tradiției și bunului simț pământesc. Echilibru nealterat pe un fundal pur de cânepă și lemn."
 },
 {
-"i": 623,
+"i": 715,
 "k": "text",
 "p": "/showcase",
 "t": "Rhythmic Flow",
-"c": "Rhythmic Flow29Inhale ExhaleO experiență digitală meditativă care respiră. Echilibrul perfect între absorbția de date și expresia creativă prin design pulsatil.Deschide macheta→",
+"c": "Rhythmic Flow30Inhale ExhaleO experiență digitală meditativă care respiră. Echilibrul perfect între absorbția de date și expresia creativă prin design pulsatil.Deschide macheta→",
 "key": "Rhythmic Flow"
 },
 {
-"i": 624,
+"i": 716,
 "k": "text",
 "p": "/showcase",
 "t": "Inhale Exhale",
@@ -4992,7 +5728,7 @@
 "key": "Inhale Exhale"
 },
 {
-"i": 625,
+"i": 717,
 "k": "text",
 "p": "/showcase",
 "t": "O experiență digitală meditativă care respiră. Echilibrul perfect între absorbția de date și expresia creativă prin design pulsatil.",
@@ -5000,15 +5736,15 @@
 "key": "O experiență digitală meditativă care respiră. Echilibrul perfect între absorbția de date și expresia creativă prin design pulsatil."
 },
 {
-"i": 626,
+"i": 718,
 "k": "text",
 "p": "/showcase",
 "t": "Dolce Vita Efficiency",
-"c": "Dolce Vita Efficiency30Veloce MobilityMinimalism rotunjit, curbe aerodinamice și nuanțe de pastel mint. Un concept Vespa-vibe dedicat startup-urilor de mobilitate urbană.Deschide macheta→",
+"c": "Dolce Vita Efficiency31Veloce MobilityMinimalism rotunjit, curbe aerodinamice și nuanțe de pastel mint. Un concept Vespa-vibe dedicat startup-urilor de mobilitate urbană.Deschide macheta→",
 "key": "Dolce Vita Efficiency"
 },
 {
-"i": 627,
+"i": 719,
 "k": "text",
 "p": "/showcase",
 "t": "Veloce Mobility",
@@ -5016,7 +5752,7 @@
 "key": "Veloce Mobility"
 },
 {
-"i": 628,
+"i": 720,
 "k": "text",
 "p": "/showcase",
 "t": "Minimalism rotunjit, curbe aerodinamice și nuanțe de pastel mint. Un concept Vespa-vibe dedicat startup-urilor de mobilitate urbană.",
@@ -5024,15 +5760,15 @@
 "key": "Minimalism rotunjit, curbe aerodinamice și nuanțe de pastel mint. Un concept Vespa-vibe dedicat startup-urilor de mobilitate urbană."
 },
 {
-"i": 629,
+"i": 721,
 "k": "text",
 "p": "/showcase",
 "t": "Ethereal Brutalism",
-"c": "Ethereal Brutalism31The AnchorEseu filosofic vizual despre masculinitatea matură și susținerea partenerului în haos. Estetică întunecată și typography tensionat.Deschide macheta→",
+"c": "Ethereal Brutalism32The AnchorEseu filosofic vizual despre masculinitatea matură și susținerea partenerului în haos. Estetică întunecată și typography tensionat.Deschide macheta→",
 "key": "Ethereal Brutalism"
 },
 {
-"i": 630,
+"i": 722,
 "k": "text",
 "p": "/showcase",
 "t": "The Anchor",
@@ -5040,7 +5776,7 @@
 "key": "The Anchor"
 },
 {
-"i": 631,
+"i": 723,
 "k": "text",
 "p": "/showcase",
 "t": "Eseu filosofic vizual despre masculinitatea matură și susținerea partenerului în haos. Estetică întunecată și typography tensionat.",
@@ -5048,15 +5784,15 @@
 "key": "Eseu filosofic vizual despre masculinitatea matură și susținerea partenerului în haos. Estetică întunecată și typography tensionat."
 },
 {
-"i": 632,
+"i": 724,
 "k": "text",
 "p": "/showcase",
 "t": "Operating System Logic",
-"c": "Operating System Logic32AI-First FrameworkBlog-prezentare premium pentru framework-ul de transformare AI-First. Tipografie tehnică, gradient indigo-cyan și narative pe 5 capitole despre AI ca sistem de operare al companiei.Deschide macheta↗",
+"c": "Operating System Logic33AI-First FrameworkBlog-prezentare premium pentru framework-ul de transformare AI-First. Tipografie tehnică, gradient indigo-cyan și narative pe 5 capitole despre AI ca sistem de operare al companiei.Deschide macheta↗",
 "key": "Operating System Logic"
 },
 {
-"i": 633,
+"i": 725,
 "k": "text",
 "p": "/showcase",
 "t": "AI-First Framework",
@@ -5064,7 +5800,7 @@
 "key": "AI-First Framework"
 },
 {
-"i": 634,
+"i": 726,
 "k": "text",
 "p": "/showcase",
 "t": "Blog-prezentare premium pentru framework-ul de transformare AI-First. Tipografie tehnică, gradient indigo-cyan și narative pe 5 capitole despre AI ca sistem de operare al companiei.",
@@ -5072,15 +5808,15 @@
 "key": "Blog-prezentare premium pentru framework-ul de transformare AI-First. Tipografie tehnică, gradient indigo-cyan și narative pe # capitole despre AI ca sistem de operare al companiei."
 },
 {
-"i": 635,
+"i": 727,
 "k": "text",
 "p": "/showcase",
 "t": "Alpha State Science",
-"c": "Alpha State Science33Metoda SilvaO incursiune științifică, filosofică și psihologică în starea Alpha: mecanica mentală, protocolul creației și reprogramarea subconștientului.Deschide macheta↗",
+"c": "Alpha State Science34Metoda SilvaO incursiune științifică, filosofică și psihologică în starea Alpha: mecanica mentală, protocolul creației și reprogramarea subconștientului.Deschide macheta↗",
 "key": "Alpha State Science"
 },
 {
-"i": 636,
+"i": 728,
 "k": "text",
 "p": "/showcase",
 "t": "Metoda Silva",
@@ -5088,7 +5824,7 @@
 "key": "Metoda Silva"
 },
 {
-"i": 637,
+"i": 729,
 "k": "text",
 "p": "/showcase",
 "t": "O incursiune științifică, filosofică și psihologică în starea Alpha: mecanica mentală, protocolul creației și reprogramarea subconștientului.",
@@ -5096,15 +5832,15 @@
 "key": "O incursiune științifică, filosofică și psihologică în starea Alpha: mecanica mentală, protocolul creației și reprogramarea subconștientului."
 },
 {
-"i": 638,
+"i": 730,
 "k": "text",
 "p": "/showcase",
 "t": "Conscious Intimacy",
-"c": "Conscious Intimacy34Spațiul DeschisBlog despre dinamica dintre masculin și feminin: deschidere emoțională, siguranță în cuplu și vulnerabilitate constructivă.Deschide macheta↗",
+"c": "Conscious Intimacy35Spațiul DeschisBlog despre dinamica dintre masculin și feminin: deschidere emoțională, siguranță în cuplu și vulnerabilitate constructivă.Deschide macheta↗",
 "key": "Conscious Intimacy"
 },
 {
-"i": 639,
+"i": 731,
 "k": "text",
 "p": "/showcase",
 "t": "Spațiul Deschis",
@@ -5112,7 +5848,7 @@
 "key": "Spațiul Deschis"
 },
 {
-"i": 640,
+"i": 732,
 "k": "text",
 "p": "/showcase",
 "t": "Blog despre dinamica dintre masculin și feminin: deschidere emoțională, siguranță în cuplu și vulnerabilitate constructivă.",
@@ -5120,15 +5856,15 @@
 "key": "Blog despre dinamica dintre masculin și feminin: deschidere emoțională, siguranță în cuplu și vulnerabilitate constructivă."
 },
 {
-"i": 641,
+"i": 733,
 "k": "text",
 "p": "/showcase",
 "t": "Guide to the Unseen Plane",
-"c": "Guide to the Unseen Plane35ElumiaGhid interactiv bilingv pentru planul nevăzut: cei 7 Gardieni interiori, harta minții și conversația cu Operatorul.Deschide macheta↗",
+"c": "Guide to the Unseen Plane36ElumiaGhid interactiv bilingv pentru planul nevăzut: cei 7 Gardieni interiori, harta minții și conversația cu Operatorul.Deschide macheta↗",
 "key": "Guide to the Unseen Plane"
 },
 {
-"i": 642,
+"i": 734,
 "k": "text",
 "p": "/showcase",
 "t": "Elumia",
@@ -5136,7 +5872,7 @@
 "key": "Elumia"
 },
 {
-"i": 643,
+"i": 735,
 "k": "text",
 "p": "/showcase",
 "t": "Ghid interactiv bilingv pentru planul nevăzut: cei 7 Gardieni interiori, harta minții și conversația cu Operatorul.",
@@ -5144,15 +5880,15 @@
 "key": "Ghid interactiv bilingv pentru planul nevăzut: cei # Gardieni interiori, harta minții și conversația cu Operatorul."
 },
 {
-"i": 644,
+"i": 736,
 "k": "text",
 "p": "/showcase",
 "t": "Letters & Practices",
-"c": "Letters & Practices36ARMONIADouăzeci și una de scrisori scurte, fiecare cu o practică și un aforism. Soluții filozofice pentru viața de zi cu zi.Deschide macheta↗",
+"c": "Letters & Practices37ARMONIADouăzeci și una de scrisori scurte, fiecare cu o practică și un aforism. Soluții filozofice pentru viața de zi cu zi.Deschide macheta↗",
 "key": "Letters & Practices"
 },
 {
-"i": 645,
+"i": 737,
 "k": "text",
 "p": "/showcase",
 "t": "ARMONIA",
@@ -5160,7 +5896,7 @@
 "key": "ARMONIA"
 },
 {
-"i": 646,
+"i": 738,
 "k": "text",
 "p": "/showcase",
 "t": "Douăzeci și una de scrisori scurte, fiecare cu o practică și un aforism. Soluții filozofice pentru viața de zi cu zi.",
@@ -5168,15 +5904,15 @@
 "key": "Douăzeci și una de scrisori scurte, fiecare cu o practică și un aforism. Soluții filozofice pentru viața de zi cu zi."
 },
 {
-"i": 647,
+"i": 739,
 "k": "text",
 "p": "/showcase",
 "t": "Sacred Teaching",
-"c": "Sacred Teaching37The Immortal LightEsența învățăturii divine prin toate religiile lumii: opt capitole, șapte piloni și The Teacher's Edition.Deschide macheta↗",
+"c": "Sacred Teaching38The Immortal LightEsența învățăturii divine prin toate religiile lumii: opt capitole, șapte piloni și The Teacher's Edition.Deschide macheta↗",
 "key": "Sacred Teaching"
 },
 {
-"i": 648,
+"i": 740,
 "k": "text",
 "p": "/showcase",
 "t": "The Immortal Light",
@@ -5184,7 +5920,7 @@
 "key": "The Immortal Light"
 },
 {
-"i": 649,
+"i": 741,
 "k": "text",
 "p": "/showcase",
 "t": "Esența învățăturii divine prin toate religiile lumii: opt capitole, șapte piloni și The Teacher's Edition.",
@@ -5192,15 +5928,15 @@
 "key": "Esența învățăturii divine prin toate religiile lumii: opt capitole, șapte piloni și The Teacher's Edition."
 },
 {
-"i": 650,
+"i": 742,
 "k": "text",
 "p": "/showcase",
 "t": "52-Card Wisdom Oracle",
-"c": "52-Card Wisdom Oracle38Oracolul celor Cinci CercuriUn oracol de 52 de cărți de înțelepciune: trage, respiră, ascultă.Deschide macheta↗",
+"c": "52-Card Wisdom Oracle39Oracolul celor Cinci CercuriUn oracol de 52 de cărți de înțelepciune: trage, respiră, ascultă.Deschide macheta↗",
 "key": "#-Card Wisdom Oracle"
 },
 {
-"i": 651,
+"i": 743,
 "k": "text",
 "p": "/showcase",
 "t": "Oracolul celor Cinci Cercuri",
@@ -5208,7 +5944,7 @@
 "key": "Oracolul celor Cinci Cercuri"
 },
 {
-"i": 652,
+"i": 744,
 "k": "text",
 "p": "/showcase",
 "t": "Un oracol de 52 de cărți de înțelepciune: trage, respiră, ascultă.",
@@ -5216,15 +5952,15 @@
 "key": "Un oracol de # de cărți de înțelepciune: trage, respiră, ascultă."
 },
 {
-"i": 653,
+"i": 745,
 "k": "text",
 "p": "/showcase",
 "t": "Recovery Map",
-"c": "Recovery Map39Când cineva beaCele șase roluri din familia unei persoane care bea, modelul Minnesota, cei doisprezece pași și resurse de sprijin din România.Deschide macheta↗",
+"c": "Recovery Map40Când cineva beaCele șase roluri din familia unei persoane care bea, modelul Minnesota, cei doisprezece pași și resurse de sprijin din România.Deschide macheta↗",
 "key": "Recovery Map"
 },
 {
-"i": 654,
+"i": 746,
 "k": "text",
 "p": "/showcase",
 "t": "Când cineva bea",
@@ -5232,7 +5968,7 @@
 "key": "Când cineva bea"
 },
 {
-"i": 655,
+"i": 747,
 "k": "text",
 "p": "/showcase",
 "t": "Cele șase roluri din familia unei persoane care bea, modelul Minnesota, cei doisprezece pași și resurse de sprijin din România.",
@@ -5240,15 +5976,15 @@
 "key": "Cele șase roluri din familia unei persoane care bea, modelul Minnesota, cei doisprezece pași și resurse de sprijin din România."
 },
 {
-"i": 656,
+"i": 748,
 "k": "text",
 "p": "/showcase",
 "t": "Cyber-Ocean Collision",
-"c": "Cyber-Ocean Collision40Abyss.io (Game Engine)Joc HTML5 Canvas 60FPS integrat în React. Detecție de coliziuni (eat & grow), AI Boids inamici și demo de monetizare (Stripe/Crypto).Deschide macheta→",
+"c": "Cyber-Ocean Collision41Abyss.io (Game Engine)Joc HTML5 Canvas 60FPS integrat în React. Detecție de coliziuni (eat & grow), AI Boids inamici și demo de monetizare (Stripe/Crypto).Deschide macheta→",
 "key": "Cyber-Ocean Collision"
 },
 {
-"i": 657,
+"i": 749,
 "k": "text",
 "p": "/showcase",
 "t": "Abyss.io (Game Engine)",
@@ -5256,7 +5992,7 @@
 "key": "Abyss.io (Game Engine)"
 },
 {
-"i": 658,
+"i": 750,
 "k": "text",
 "p": "/showcase",
 "t": "Joc HTML5 Canvas 60FPS integrat în React. Detecție de coliziuni (eat & grow), AI Boids inamici și demo de monetizare (Stripe/Crypto).",
@@ -5264,15 +6000,15 @@
 "key": "Joc HTML# Canvas #FPS integrat în React. Detecție de coliziuni (eat & grow), AI Boids inamici și demo de monetizare (Stripe/Crypto)."
 },
 {
-"i": 659,
+"i": 751,
 "k": "text",
 "p": "/showcase",
 "t": "Dark to Light Recovery",
-"c": "Dark to Light Recovery41NeuroLuminaPlatformă interactivă de tip scroll-telling. O explorare empatică, bazată pe neuroștiință a adicției, trecând de la haos la homeostazie.Deschide macheta→",
+"c": "Dark to Light Recovery42NeuroLuminaPlatformă interactivă de tip scroll-telling. O explorare empatică, bazată pe neuroștiință a adicției, trecând de la haos la homeostazie.Deschide macheta→",
 "key": "Dark to Light Recovery"
 },
 {
-"i": 660,
+"i": 752,
 "k": "text",
 "p": "/showcase",
 "t": "NeuroLumina",
@@ -5280,7 +6016,7 @@
 "key": "NeuroLumina"
 },
 {
-"i": 661,
+"i": 753,
 "k": "text",
 "p": "/showcase",
 "t": "Platformă interactivă de tip scroll-telling. O explorare empatică, bazată pe neuroștiință a adicției, trecând de la haos la homeostazie.",
@@ -5288,15 +6024,15 @@
 "key": "Platformă interactivă de tip scroll-telling. O explorare empatică, bazată pe neuroștiință a adicției, trecând de la haos la homeostazie."
 },
 {
-"i": 662,
+"i": 754,
 "k": "text",
 "p": "/showcase",
 "t": "Premium Glassmorphism",
-"c": "Premium Glassmorphism42Acasă ShowcasePrezentare digitală pentru proiectele extrase din arhiva Acasă: NevronixAI, Florarte, inteligență artificială și ecosisteme de startup.Deschide macheta→",
+"c": "Premium Glassmorphism43Acasă ShowcasePrezentare digitală pentru proiectele extrase din arhiva Acasă: NevronixAI, Florarte, inteligență artificială și ecosisteme de startup.Deschide macheta→",
 "key": "Premium Glassmorphism"
 },
 {
-"i": 663,
+"i": 755,
 "k": "text",
 "p": "/showcase",
 "t": "Acasă Showcase",
@@ -5304,7 +6040,7 @@
 "key": "Acasă Showcase"
 },
 {
-"i": 664,
+"i": 756,
 "k": "text",
 "p": "/showcase",
 "t": "Prezentare digitală pentru proiectele extrase din arhiva Acasă: NevronixAI, Florarte, inteligență artificială și ecosisteme de startup.",
@@ -5312,15 +6048,15 @@
 "key": "Prezentare digitală pentru proiectele extrase din arhiva Acasă: NevronixAI, Florarte, inteligență artificială și ecosisteme de startup."
 },
 {
-"i": 665,
+"i": 757,
 "k": "text",
 "p": "/showcase",
 "t": "E-Commerce Fluid",
-"c": "E-Commerce Fluid43Guru StorePrezentare interactivă de produse. Un magazin online fluid și rapid, cu animații elegante.Deschide macheta→",
+"c": "E-Commerce Fluid44Guru StorePrezentare interactivă de produse. Un magazin online fluid și rapid, cu animații elegante.Deschide macheta→",
 "key": "E-Commerce Fluid"
 },
 {
-"i": 666,
+"i": 758,
 "k": "text",
 "p": "/showcase",
 "t": "Guru Store",
@@ -5328,7 +6064,7 @@
 "key": "Guru Store"
 },
 {
-"i": 667,
+"i": 759,
 "k": "text",
 "p": "/showcase",
 "t": "Prezentare interactivă de produse. Un magazin online fluid și rapid, cu animații elegante.",
@@ -5336,31 +6072,7 @@
 "key": "Prezentare interactivă de produse. Un magazin online fluid și rapid, cu animații elegante."
 },
 {
-"i": 668,
-"k": "text",
-"p": "/showcase",
-"t": "Ethereal Text",
-"c": "Ethereal Text44Spiritual ReadingPlatformă amplă de lectură conținând peste 140 de capitole, axată pe simplitate și claritatea textului pentru inteligență spirituală.Deschide macheta→",
-"key": "Ethereal Text"
-},
-{
-"i": 669,
-"k": "text",
-"p": "/showcase",
-"t": "Spiritual Reading",
-"c": "",
-"key": "Spiritual Reading"
-},
-{
-"i": 670,
-"k": "text",
-"p": "/showcase",
-"t": "Platformă amplă de lectură conținând peste 140 de capitole, axată pe simplitate și claritatea textului pentru inteligență spirituală.",
-"c": "",
-"key": "Platformă amplă de lectură conținând peste # de capitole, axată pe simplitate și claritatea textului pentru inteligență spirituală."
-},
-{
-"i": 671,
+"i": 760,
 "k": "text",
 "p": "/showcase",
 "t": "Mecanică monocromă",
@@ -5368,7 +6080,7 @@
 "key": "Mecanică monocromă"
 },
 {
-"i": 672,
+"i": 761,
 "k": "text",
 "p": "/showcase",
 "t": "Realitatea Umanoidă 2026",
@@ -5376,7 +6088,7 @@
 "key": "Realitatea Umanoidă #"
 },
 {
-"i": 673,
+"i": 762,
 "k": "text",
 "p": "/showcase",
 "t": "Website premium de prezentare despre revoluția robotică. Piața de 750 Mld $, liderii AI, VLA models și ghidul de supraviețuire pentru era post-umanoide.",
@@ -5384,7 +6096,7 @@
 "key": "Website premium de prezentare despre revoluția robotică. Piața de # Mld $, liderii AI, VLA models și ghidul de supraviețuire pentru era post-umanoide."
 },
 {
-"i": 674,
+"i": 763,
 "k": "linie",
 "p": "/showcase",
 "t": "Concepte și direcții",
@@ -5392,7 +6104,7 @@
 "key": "Concepte și direcții"
 },
 {
-"i": 675,
+"i": 764,
 "k": "linie",
 "p": "/showcase",
 "t": "de design.",
@@ -5400,7 +6112,7 @@
 "key": "de design."
 },
 {
-"i": 676,
+"i": 765,
 "k": "title",
 "p": "/showcase",
 "t": "Concepte și direcții de design | Reverb",
@@ -5408,7 +6120,7 @@
 "key": "Concepte și direcții de design | Reverb"
 },
 {
-"i": 677,
+"i": 766,
 "k": "attr",
 "p": "/",
 "t": "Închide meniul",
@@ -5416,7 +6128,7 @@
 "key": "Închide meniul"
 },
 {
-"i": 678,
+"i": 767,
 "k": "attr",
 "p": "/",
 "t": "Meniu",
@@ -5424,7 +6136,7 @@
 "key": "Meniu"
 },
 {
-"i": 679,
+"i": 768,
 "k": "linie",
 "p": "/",
 "t": "De la lansare la scalare.",
@@ -5432,7 +6144,7 @@
 "key": "De la lansare la scalare."
 },
 {
-"i": 680,
+"i": 769,
 "k": "text",
 "p": "/contact",
 "t": "Se trimite…",
@@ -5440,7 +6152,7 @@
 "key": "Se trimite…"
 },
 {
-"i": 681,
+"i": 770,
 "k": "text",
 "p": "/contact",
 "t": "Se încarcă formularul...",
@@ -5448,7 +6160,7 @@
 "key": "Se încarcă formularul..."
 },
 {
-"i": 682,
+"i": 771,
 "k": "text",
 "p": "/contact",
 "t": "Îți răspundem în română sau engleză.",
@@ -5456,7 +6168,7 @@
 "key": "Îți răspundem în română sau engleză."
 },
 {
-"i": 683,
+"i": 772,
 "k": "text",
 "p": "*",
 "t": "Această pagină există doar în română și engleză.",
@@ -5464,7 +6176,7 @@
 "key": "Această pagină există doar în română și engleză."
 },
 {
-"i": 684,
+"i": 773,
 "k": "text",
 "p": "*",
 "t": "Vezi în engleză",
@@ -5472,7 +6184,7 @@
 "key": "Vezi în engleză"
 },
 {
-"i": 685,
+"i": 774,
 "k": "attr",
 "p": "*",
 "t": "Închide",
@@ -5480,7 +6192,7 @@
 "key": "Închide"
 },
 {
-"i": 686,
+"i": 775,
 "k": "text",
 "p": "*",
 "t": "Limbă",
@@ -5488,7 +6200,7 @@
 "key": "Limbă"
 },
 {
-"i": 687,
+"i": 776,
 "k": "text",
 "p": "*",
 "t": "Țara detectată:",
@@ -5496,7 +6208,7 @@
 "key": "Țara detectată:"
 },
 {
-"i": 688,
+"i": 777,
 "k": "text",
 "p": "/",
 "t": "Închide fereastra",
@@ -5504,7 +6216,7 @@
 "key": "Închide fereastra"
 },
 {
-"i": 689,
+"i": 778,
 "k": "text",
 "p": "/",
 "t": "Deschide site-ul",
@@ -5512,7 +6224,7 @@
 "key": "Deschide site-ul"
 },
 {
-"i": 690,
+"i": 779,
 "k": "text",
 "p": "/",
 "t": "Se încarcă site-ul…",
@@ -5520,7 +6232,7 @@
 "key": "Se încarcă site-ul…"
 },
 {
-"i": 691,
+"i": 780,
 "k": "text",
 "p": "/",
 "t": "Închide previzualizarea",
@@ -5528,7 +6240,7 @@
 "key": "Închide previzualizarea"
 },
 {
-"i": 692,
+"i": 781,
 "k": "attr",
 "p": "/",
 "t": "Închide fereastra de previzualizare",
@@ -5536,7 +6248,7 @@
 "key": "Închide fereastra de previzualizare"
 },
 {
-"i": 693,
+"i": 782,
 "k": "attr",
 "p": "/",
 "t": "Deschide site-ul într-o filă nouă",
@@ -5544,7 +6256,7 @@
 "key": "Deschide site-ul într-o filă nouă"
 },
 {
-"i": 694,
+"i": 783,
 "k": "attr",
 "p": "/",
 "t": "Vedere pe calculator (100%)",
@@ -5552,7 +6264,7 @@
 "key": "Vedere pe calculator (#%)"
 },
 {
-"i": 695,
+"i": 784,
 "k": "attr",
 "p": "/",
 "t": "Vedere pe tabletă (768 px)",
@@ -5560,7 +6272,7 @@
 "key": "Vedere pe tabletă (# px)"
 },
 {
-"i": 696,
+"i": 785,
 "k": "attr",
 "p": "/",
 "t": "Vedere pe telefon (390 px)",

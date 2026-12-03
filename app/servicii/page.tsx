@@ -22,6 +22,9 @@ type Service = {
   /** Textul butonului, când „Cere acest serviciu” nu se potrivește. Fără preț în buton (25 nov 2026): prețul e în eticheta
    *  de deasupra, iar cu el butonul nu încăpea pe un rând la 13 px, în nicio limbă. */
   cta?: string;
+  /** Legătură opțională către pagina dedicată serviciului. */
+  detailsHref?: string;
+  detailsLabel?: string;
 };
 
 const mainServices: Service[] = [
@@ -112,6 +115,23 @@ const mainServices: Service[] = [
     ],
     href: "/contact?pachet=infrastructura-enterprise",
   },
+  {
+    id: "07",
+    tag: "BRANDING FIZIC",
+    price: pkg("cadouri-corporate-logo").price,
+    title: "Branding Fizic & Producție",
+    deliverables: [
+      `Identitate fizică de lansare: ${pkg("identitate-fizica-lansare").price}, în ${pkg("identitate-fizica-lansare").delivery}`,
+      `Cadouri corporate și obiecte cu logo (10+ buc.): ${pkg("cadouri-corporate-logo").price}, în ${pkg("cadouri-corporate-logo").delivery}`,
+      `Standuri expo, POSM și semnalistică: ${pkg("standuri-expo-semnalistica").price}, în ${pkg("standuri-expo-semnalistica").delivery}`,
+      "Print UV industrial, personalizare textilă DTG/DTF și gravură laser",
+      "Cutii și etichete de serie mică fără matriță, firme luminoase și colantare",
+      "Probă fizică pe prima bucată, aprobată pe poză înainte de serie",
+    ],
+    href: "/contact?pachet=cadouri-corporate-logo",
+    detailsHref: "/productie",
+    detailsLabel: "Vezi detalii producție →",
+  },
 ];
 
 export default function ServiciiPage() {
@@ -162,14 +182,24 @@ export default function ServiciiPage() {
                       <Linie>{srv.title}</Linie>
                     </h2>
                     {/* Un singur rând în română; într-o limbă cu text mai lung butonul are voie pe două rânduri echilibrate. */}
-                    <Link
-                      href={srv.href}
-                      data-umami-event="contact-click"
-                      data-umami-event-loc="servicii-card"
-                      className="inline-flex items-center justify-center rounded-full bg-white px-5 lg:px-3 xl:px-5 py-3 text-center text-[13px] leading-snug text-balance font-mono uppercase tracking-normal text-black hover:bg-neutral-200 transition-all font-bold"
-                    >
-                      {srv.cta ?? "Cere acest serviciu →"}
-                    </Link>
+                    <div className="flex flex-wrap items-center gap-3">
+                      <Link
+                        href={srv.href}
+                        data-umami-event="contact-click"
+                        data-umami-event-loc="servicii-card"
+                        className="inline-flex items-center justify-center rounded-full bg-white px-5 lg:px-3 xl:px-5 py-3 text-center text-[13px] leading-snug text-balance font-mono uppercase tracking-normal text-black hover:bg-neutral-200 transition-all font-bold"
+                      >
+                        {srv.cta ?? "Cere acest serviciu →"}
+                      </Link>
+                      {srv.detailsHref && srv.detailsLabel && (
+                        <Link
+                          href={srv.detailsHref}
+                          className="inline-flex items-center justify-center rounded-full border border-white/20 px-5 lg:px-3 xl:px-5 py-3 text-center text-[13px] leading-snug text-balance font-mono uppercase tracking-normal text-neutral-200 hover:bg-white/10 transition-all"
+                        >
+                          {srv.detailsLabel}
+                        </Link>
+                      )}
+                    </div>
                   </div>
 
                   <div className="lg:col-span-7 space-y-6">
