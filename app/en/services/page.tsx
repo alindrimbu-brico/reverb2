@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import { enDelivery, enPrice, VAT_NOTE_EN } from "@/lib/packagesEn";
+import { enDelivery, enPrice, packagesEn, VAT_NOTE_EN } from "@/lib/packagesEn";
 import { Linie } from "@/components/RunningLine";
 
 export const metadata: Metadata = {
@@ -44,6 +44,14 @@ const mainServices: ServiceEn[] = [
   },
   {
     id: "02",
+    tag: "AI WEBSITE MANAGEMENT",
+    price: enPrice("administrare-site-ai"),
+    title: packagesEn["administrare-site-ai"].name,
+    deliverables: packagesEn["administrare-site-ai"].includes,
+    href: "/en/contact?package=administrare-site-ai",
+  },
+  {
+    id: "03",
     tag: "SOCIAL MEDIA",
     price: `from ${enPrice("social-growth")}`,
     title: "Daily Videos for Social Media",
@@ -59,7 +67,7 @@ const mainServices: ServiceEn[] = [
     featured: true,
   },
   {
-    id: "03",
+    id: "04",
     tag: "AI SEARCH",
     // The GEO service is not a package in the registry: its price is written here.
     price: "from €588 / month",
@@ -74,7 +82,7 @@ const mainServices: ServiceEn[] = [
     href: "/en/contact?package=geo-search",
   },
   {
-    id: "04",
+    id: "05",
     tag: "PHYSICAL BRANDING",
     price: enPrice("cadouri-corporate-logo"),
     title: "Physical Branding & Production",
@@ -115,12 +123,16 @@ export default function ServicesPageEN() {
         </div>
       </section>
 
-      {/* Main 4 Pillars Grid */}
+      {/* Main Pillars Grid */}
       <section className="relative z-10 py-20 md:py-32">
         <div className="mx-auto max-w-7xl px-[min(1.5rem,6.2vw)]">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {mainServices.map((srv, idx) => (
-              <Reveal key={srv.id} delay={0.1 * idx}>
+              <Reveal
+                key={srv.id}
+                delay={0.1 * idx}
+                className={mainServices.length % 2 === 1 && idx === mainServices.length - 1 ? "lg:col-span-2" : undefined}
+              >
                 <div
                   className={`relative flex flex-col justify-between break-words p-[min(2rem,8.2vw)] sm:p-10 rounded-2xl border transition-all duration-300 h-full ${
                     srv.featured

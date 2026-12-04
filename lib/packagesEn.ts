@@ -135,6 +135,22 @@ export const packagesEn: Record<PackageId, PackageEn> = {
     ideal: "Retailers, distributors, local producers and growing brands that want to sell a lot online.",
     badge: "Complete System",
   },
+  "administrare-site-ai": {
+    name: "AI-Powered Website Management & Digital Infrastructure",
+    shortName: "AI Website Management & Infrastructure (monthly)",
+    tagline: "Your website updated, monitored and managed month by month with AI.",
+    delivery: "Monthly",
+    description:
+      "We take over the ongoing management of your existing website: page updates keeping your design intact, researched SEO articles ready for approval, continuous performance and security monitoring, and full change tracking with quick restore.",
+    includes: [
+      "Direct page updates and improvements while preserving your existing structure and design",
+      "Editorial workflow: research, writing, fact-checking, SEO, categories and drafts ready for approval",
+      "Continuous technical monitoring: speed, errors, updates, scheduled tasks and caching",
+      "Full change management: intervention log, before-and-after checks and quick restore when needed",
+      "No 12-month lock-in: continue only as long as you see results",
+    ],
+    ideal: "Companies and online stores that already have a website and want it kept fast, secure, updated and active every month without hiring an in-house team.",
+  },
   "infrastructura-enterprise": {
     name: "Large Projects & B2B",
     shortName: "Large Projects & B2B",

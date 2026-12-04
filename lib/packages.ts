@@ -12,6 +12,7 @@ export type PackageId =
   | "start-digital"
   | "magazin-start"
   | "magazin-digital-activ"
+  | "administrare-site-ai"
   | "vizibil-local"
   | "infrastructura-enterprise"
   | "identitate-fizica-lansare"
@@ -220,6 +221,27 @@ export const packages: Package[] = [
     href: "/contact",
     highlight: true,
     badge: "Sistem Complet",
+  },
+  {
+    // Prețul respectă regula 3/6 (1+9+5 = 15 → 6); propunere Alin din Londra / aprobat Alin 4 dec 2026 (Opțiunea 1).
+    id: "administrare-site-ai",
+    name: "Administrare Site & Infrastructură AI",
+    shortName: "Administrare Site & Infrastructură AI (lunar)",
+    tagline: "Site-ul tău administrat, actualizat și supravegheat lună de lună cu ajutorul AI.",
+    price: "de la €195 / lună",
+    delivery: "Lunar",
+    category: "web",
+    description:
+      "Preluăm administrarea completă a site-ului tău existent: modificări de pagini, articole SEO pregătite pentru aprobare, supraveghere tehnică permanentă și evidență clară a fiecărei intervenții, cu restaurare rapidă la nevoie.",
+    includes: [
+      "Modificări și pagini noi pe site, păstrând structura și designul existent",
+      "Articole SEO cercetate, redactate, verificate și pregătite pentru aprobarea ta",
+      "Supraveghere tehnică permanentă: viteză, erori, actualizări și securitate",
+      "Evidența fiecărei intervenții: comparație înainte și după și restaurare la nevoie",
+      "Fără contract obligatoriu pe 12 luni: continui doar cât timp vezi rezultate",
+    ],
+    ideal: "Firme și magazine care au deja un site și vor să îl țină rapid, sigur, actualizat și viu lună de lună, fără să angajeze o echipă internă.",
+    href: "/contact?pachet=administrare-site-ai",
   },
   {
     // Prețul: Alin, 14 nov 2026 („Da, 103”), după analiza de piață din reverb\motor-seo-local\docs\cercetare\preturi_piata_2026-11-14.md.

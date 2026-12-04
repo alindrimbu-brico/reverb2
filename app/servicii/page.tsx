@@ -56,8 +56,17 @@ const mainServices: Service[] = [
     href: "/contact?pachet=vizibil-local",
   },
   {
-    // Card separat, cu un singur buton (regula „doar date” a cardurilor): verificarea nu e pachet în registru.
+    // Administrare completă de site asistată de AI: textele și prețul vin direct din registru.
     id: "03",
+    tag: "ADMINISTRARE SITE AI",
+    price: pkg("administrare-site-ai").price,
+    title: pkg("administrare-site-ai").name,
+    deliverables: pkg("administrare-site-ai").includes,
+    href: "/contact?pachet=administrare-site-ai",
+  },
+  {
+    // Card separat, cu un singur buton (regula „doar date” a cardurilor): verificarea nu e pachet în registru.
+    id: "04",
     tag: "VERIFICARE GRATUITĂ",
     price: "Gratuit",
     title: "Verificarea gratuită a site-ului",
@@ -72,7 +81,7 @@ const mainServices: Service[] = [
     cta: "Cere verificarea →",
   },
   {
-    id: "04",
+    id: "05",
     tag: "REȚELE SOCIALE",
     price: `de la ${pkg("social-growth").price}`,
     title: "Clipuri zilnice pentru rețelele sociale",
@@ -88,7 +97,7 @@ const mainServices: Service[] = [
     featured: true,
   },
   {
-    id: "05",
+    id: "06",
     tag: "CĂUTAREA CU AI",
     // Serviciul GEO nu e pachet în registru: prețul lui se scrie aici.
     price: "de la €588 / lună",
@@ -103,7 +112,7 @@ const mainServices: Service[] = [
     href: "/contact?pachet=geo-search",
   },
   {
-    id: "06",
+    id: "07",
     tag: "FIRME MARI",
     price: pkg("infrastructura-enterprise").price,
     title: "Proiecte mari și sisteme pentru firme",
@@ -116,7 +125,7 @@ const mainServices: Service[] = [
     href: "/contact?pachet=infrastructura-enterprise",
   },
   {
-    id: "07",
+    id: "08",
     tag: "BRANDING FIZIC",
     price: pkg("cadouri-corporate-logo").price,
     title: "Branding Fizic & Producție",
