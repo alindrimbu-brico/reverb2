@@ -72,7 +72,7 @@ export default function HomePage() {
 
             <div className="hero3-rest">
               {/* De la cât pornește fiecare (din registru). Un singur șir, ca traducerea să nu se facă pe bucăți. */}
-              <p className="max-w-[40rem] text-[17px] leading-relaxed text-white [@media(min-aspect-ratio:1/1)_and_(min-width:1024px)]:mt-7">
+              <p className="max-w-[40rem] text-balance text-[17px] leading-relaxed text-white [@media(min-aspect-ratio:1/1)_and_(min-width:1024px)]:mt-7">
                 {`Site de la ${siteStart.price} · magazin online de la ${magazinStart.price} · clipuri de la ${social.price}`}
                 <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prețuri fără TVA. În lei, cu TVA inclus: site de la ${lei(siteStart.price)}, magazin de la ${lei(magazinStart.price)}.`}</span>
               </p>
@@ -92,6 +92,8 @@ export default function HomePage() {
                   rel="noopener noreferrer"
                   data-umami-event="whatsapp-click"
                   data-umami-event-loc="acasa-sus"
+                  data-no-lift
+                  data-no-magnetic
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-emerald-500/40 px-6 py-3.5 text-center text-[16px] font-medium leading-snug text-white transition hover:bg-white/5 sm:justify-start sm:border-transparent sm:px-1 sm:py-1 sm:font-mono sm:text-[15px] sm:font-normal sm:text-neutral-300 sm:hover:bg-transparent sm:hover:text-white"
                 >
                   <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
