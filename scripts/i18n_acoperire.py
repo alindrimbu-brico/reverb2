@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 
 BAZA = sys.argv[1].rstrip("/")
 LIMBI = sys.argv[2].split(",")
-PAGINI = ["/", "/servicii", "/productie", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"]
+PAGINI = ["/", "/servicii", "/productie", "/administrare-ai", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 CITESTE = """() => ({ lipsa: window.__rvI18nMisses ? [...window.__rvI18nMisses] : [], lang: document.documentElement.lang,
   randuri: document.querySelectorAll('[data-rl]').length,

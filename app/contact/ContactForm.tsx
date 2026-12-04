@@ -168,7 +168,7 @@ function ContactFormInner() {
     return (
       <>
         {liveRegion}
-        <div className="flex flex-col items-center justify-center rounded-3xl border border-emerald-500/30 bg-emerald-950/20 px-6 py-12 sm:p-12 text-center backdrop-blur-md">
+        <div className="flex flex-col items-center justify-center px-6 py-12 sm:p-12 text-center">
           <div aria-hidden="true" className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500 text-black text-2xl font-bold">
             ✓
           </div>
@@ -224,7 +224,7 @@ function ContactFormInner() {
         ref={formRef}
         onSubmit={handleSubmit}
         noValidate
-        className="rounded-3xl border border-white/10 bg-neutral-900/40 p-6 sm:p-8 md:p-12 backdrop-blur-md"
+        className="p-6 sm:p-8 md:p-10"
       >
         {/* Câmp-capcană pentru roboți: ascuns oamenilor și cititoarelor de ecran. Ruta nu trimite nimic dacă e completat. */}
         <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }}>

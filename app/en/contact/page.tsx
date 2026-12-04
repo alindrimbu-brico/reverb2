@@ -14,67 +14,60 @@ export const metadata: Metadata = {
     "Contact Reverb Digital: phone, WhatsApp, e-mail and a form. An answer within 24 working hours.",
 };
 
+// One "direct contact" row (board geist_contact.png): the mono label on the left, the value on the right.
+function Row({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-white/10 py-4">
+      <dt className="font-mono text-[13px] text-neutral-500">{label}</dt>
+      <dd className="ml-auto min-w-0 text-right text-[17px] text-white">{children}</dd>
+    </div>
+  );
+}
+
 export default function ContactPageEN() {
   return (
     <div className="text-white">
       <PageBackdrop />
-      {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10">
-        <div className="absolute inset-0" />
-        <div className="relative mx-auto max-w-7xl px-6 pt-32 pb-20 lg:px-10 lg:pt-40 lg:pb-28">
-          <Reveal>
-            <div className="font-mono text-[13px] uppercase tracking-[0.3em] text-neutral-400">Contact</div>
-          </Reveal>
-          <Reveal delay={80}>
-            <h1 className="mt-4 max-w-3xl text-5xl font-medium leading-[0.94] tracking-[-0.04em] md:text-7xl lg:text-[80px]">
-              <Linie>Let's talk.</Linie>
-            </h1>
-          </Reveal>
-          <Reveal delay={160}>
-            <p className="mt-8 max-w-2xl text-lg leading-8 text-neutral-300 md:text-xl">
-              An answer within 24 working hours.
-            </p>
-          </Reveal>
-        </div>
-      </section>
 
-      {/* Main content */}
-      <section className="mx-auto max-w-7xl px-6 py-20 lg:px-10 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
-          {/* Left: info. Below 1024 px the column dissolves (display: contents) so the form sits between
-              "Direct contact" and "Prices"; from 1024 px the order is today's, in two columns. */}
-          <div className="contents lg:block lg:space-y-8">
+      {/* Two columns (step 3, board geist_contact.png): title and direct contact on the left, the form on a solid panel on the right.
+          Below 1024 px the left column dissolves (display: contents) so the order is direct contact, form, prices. */}
+      <section className="relative mx-auto max-w-7xl px-6 pt-32 pb-20 md:pt-40 lg:px-10 lg:pb-28">
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-16 items-start">
+          <div className="contents lg:block lg:space-y-12">
             <Reveal className="order-1 lg:order-none">
-              <div className="card-hover rounded-3xl border border-white/10 bg-neutral-900/40 p-8">
-                <h2 className="font-mono text-[13px] uppercase tracking-[0.3em] text-neutral-400">Direct contact</h2>
-                <div className="mt-5 space-y-4 text-sm">
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-                    <span className="text-neutral-400">Contact</span>
-                    <span className="font-medium text-white">{company.contactName}</span>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-                    <span className="text-neutral-400">Phone</span>
-                    <a href={company.tel} className="whitespace-nowrap font-medium text-white hover:underline">{company.phoneIntl}</a>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-                    <span className="text-neutral-400">WhatsApp</span>
-                    <a
-                      href={company.whatsapp}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-umami-event="whatsapp-click"
-                      data-umami-event-loc="contact"
-                      className="font-medium text-emerald-400 hover:underline"
-                    >
-                      Message on WhatsApp ↗
-                    </a>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-                    <span className="text-neutral-400">E-mail</span>
-                    <a href={`mailto:${company.email}`} className="font-medium text-white hover:underline">{company.email}</a>
-                  </div>
-                </div>
-              </div>
+              <h1 className="text-[clamp(32px,3.4vw,48px)] font-normal tracking-[-0.02em] text-white leading-[1.1]">
+                <Linie>Let's talk.</Linie>
+              </h1>
+              <p className="mt-5 max-w-[64ch] text-[17px] leading-relaxed text-neutral-300">
+                An answer within 24 working hours.
+              </p>
+
+              <dl className="mt-8 border-t border-white/10">
+                <Row label="E-mail">
+                  <a href={`mailto:${company.email}`} className="hover:underline">{company.email}</a>
+                </Row>
+                <Row label="Phone">
+                  <span>{company.contactName}</span>
+                  <span className="text-neutral-500"> · </span>
+                  <a href={company.tel} className="whitespace-nowrap hover:underline">{company.phoneIntl}</a>
+                </Row>
+                <Row label="WhatsApp">
+                  <a
+                    href={company.whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-umami-event="whatsapp-click"
+                    data-umami-event-loc="contact"
+                    className="inline-flex items-center gap-2 hover:underline"
+                  >
+                    <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
+                    <span>Message on WhatsApp ↗</span>
+                  </a>
+                </Row>
+                <Row label="Company">
+                  <span>{`${company.legalName} · CUI ${company.cui}`}</span>
+                </Row>
+              </dl>
             </Reveal>
 
             <Reveal delay={100} className="order-3 lg:order-none">
@@ -93,9 +86,12 @@ export default function ContactPageEN() {
             </Reveal>
           </div>
 
-          {/* Right: form (on phones and tablets: second, before the prices) */}
+          {/* The form (on phones and tablets: second, before the prices). #formular is the target of the tier buttons and of the
+              price-table rows; the scroll margin leaves room for the fixed top bar. */}
           <Reveal delay={120} className="order-2 lg:order-none">
-            <ContactForm />
+            <div id="formular" className="fond-plin" style={{ scrollMarginTop: 112 }}>
+              <ContactForm />
+            </div>
           </Reveal>
         </div>
       </section>

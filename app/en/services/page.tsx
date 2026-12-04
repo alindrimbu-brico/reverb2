@@ -49,6 +49,8 @@ const mainServices: ServiceEn[] = [
     title: packagesEn["administrare-site-ai"].name,
     deliverables: packagesEn["administrare-site-ai"].includes,
     href: "/en/contact?package=administrare-site-ai",
+    detailsHref: "/en/ai-management",
+    detailsLabel: "See details →",
   },
   {
     id: "03",

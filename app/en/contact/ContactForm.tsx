@@ -149,7 +149,7 @@ function ContactFormInner() {
     return (
       <>
         {liveRegion}
-        <div className="flex flex-col items-center justify-center rounded-3xl border border-white/10 bg-neutral-900/40 p-12 text-center shadow-[0_20px_60px_rgba(29,39,49,0.06)]">
+        <div className="flex flex-col items-center justify-center p-12 text-center">
           <div aria-hidden="true" className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-black text-2xl">
             ✓
           </div>
@@ -203,7 +203,7 @@ function ContactFormInner() {
         ref={formRef}
         onSubmit={handleSubmit}
         noValidate
-        className="rounded-3xl border border-white/10 bg-neutral-900/40 p-8 shadow-[0_20px_60px_rgba(29,39,49,0.06)] md:p-10"
+        className="p-6 sm:p-8 md:p-10"
       >
         {/* Honeypot for bots: hidden from people and screen readers. The route sends nothing when it is filled. */}
         <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }}>

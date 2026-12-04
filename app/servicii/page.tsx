@@ -63,6 +63,8 @@ const mainServices: Service[] = [
     title: pkg("administrare-site-ai").name,
     deliverables: pkg("administrare-site-ai").includes,
     href: "/contact?pachet=administrare-site-ai",
+    detailsHref: "/administrare-ai",
+    detailsLabel: "Vezi detalii →",
   },
   {
     // Card separat, cu un singur buton (regula „doar date” a cardurilor): verificarea nu e pachet în registru.

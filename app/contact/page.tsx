@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import ContactForm from "./ContactForm";
 import { packages, VAT_NOTE } from "@/lib/packages";
@@ -13,75 +12,62 @@ export const metadata: Metadata = {
     "Contact Reverb Digital: telefon, WhatsApp, e-mail și formular. Răspuns în cel mult 24 de ore lucrătoare.",
 };
 
+// Un rând din „contact direct” (planșa geist_contact.png): eticheta mono în stânga, valoarea în dreapta.
+function Rand({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-white/10 py-4">
+      <dt className="font-mono text-[13px] text-neutral-500">{label}</dt>
+      <dd className="ml-auto min-w-0 text-right text-[17px] text-white">{children}</dd>
+    </div>
+  );
+}
+
 export default function ContactPage() {
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
-      
+
       <div className="fixed inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.03)_0%,transparent_70%)]" />
 
-      {/* Hero */}
-      <section className="relative z-10 pt-32 pb-20 md:pt-40 md:pb-28 border-b border-white/10">
-        <div className="relative mx-auto max-w-5xl px-6 text-center">
-          <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-[13px] font-mono uppercase tracking-[0.1em] sm:tracking-[0.14em] text-neutral-300 mb-6 backdrop-blur-md">
-              <span className="h-1.5 w-1.5 rounded-full bg-white" />
-              <span>Contact</span>
-            </div>
-          </Reveal>
-          <Reveal delay={80}>
-            <h1 className="text-5xl md:text-7xl font-medium tracking-tight text-white leading-tight">
-              <Linie>Hai să vorbim.</Linie>
-            </h1>
-          </Reveal>
-          <Reveal delay={160}>
-            <p className="mt-8 max-w-2xl mx-auto text-base md:text-lg text-neutral-400 font-light leading-relaxed">
-              Răspuns în cel mult 24 de ore lucrătoare.
-            </p>
-          </Reveal>
-        </div>
-      </section>
+      {/* Două coloane (treapta 3, planșa geist_contact.png): stânga titlul și contactul direct, dreapta formularul pe fond plin.
+          Sub 1024 px coloana stângă se desface (display: contents), ca ordinea să fie contact direct, formular, prețuri. */}
+      <section className="relative z-10 mx-auto max-w-7xl px-6 pt-32 pb-20 md:pt-40 lg:px-10 lg:pb-28 border-b border-white/10">
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-16 items-start">
 
-      {/* Main content */}
-      <section className="relative z-10 mx-auto max-w-7xl px-6 py-20 lg:px-10 lg:py-28 border-b border-white/10">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr] items-start">
-
-          {/* Left Column: Direct Info. Sub 1024 px coloana se desface (display: contents), ca formularul să stea
-              între „Contact direct” și „Prețuri”; de la 1024 px ordinea e cea de azi, în două coloane. */}
-          <div className="contents lg:block lg:space-y-8">
+          <div className="contents lg:block lg:space-y-12">
             <Reveal className="order-1 lg:order-none">
-              <div className="rounded-3xl border border-white/10 bg-neutral-900/30 p-8 md:p-10">
-                <h2 className="text-[13px] font-mono uppercase tracking-[0.25em] text-neutral-500 mb-6">Contact Direct</h2>
+              <h1 className="text-[clamp(32px,3.4vw,48px)] font-normal tracking-[-0.02em] text-white leading-[1.1]">
+                <Linie>Hai să vorbim.</Linie>
+              </h1>
+              <p className="mt-5 max-w-[64ch] text-[17px] leading-relaxed text-neutral-300">
+                Răspuns în cel mult 24 de ore lucrătoare.
+              </p>
 
-                <div className="space-y-4 text-[13px] font-mono">
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                    <span className="text-neutral-500">CONTACT:</span>
-                    <span data-no-translate className="text-white font-bold">{company.contactName}</span>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                    <span className="text-neutral-500">TELEFON:</span>
-                    <a href={company.tel} data-no-translate className="whitespace-nowrap text-white hover:underline font-bold">
-                      {company.phoneDisplay}
-                    </a>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                    <span className="text-neutral-500">WHATSAPP:</span>
-                    <a
-                      href={company.whatsapp}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-umami-event="whatsapp-click"
-                      data-umami-event-loc="contact"
-                      className="text-emerald-400 hover:underline font-bold"
-                    >
-                      Mesaj rapid WhatsApp ↗
-                    </a>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                    <span className="text-neutral-500">EMAIL:</span>
-                    <a href={`mailto:${company.email}`} data-no-translate className="text-neutral-300 hover:underline">{company.email}</a>
-                  </div>
-                </div>
-              </div>
+              <dl className="mt-8 border-t border-white/10">
+                <Rand label="E-mail">
+                  <a href={`mailto:${company.email}`} data-no-translate className="hover:underline">{company.email}</a>
+                </Rand>
+                <Rand label="Telefon">
+                  <span data-no-translate>{company.contactName}</span>
+                  <span className="text-neutral-500"> · </span>
+                  <a href={company.tel} data-no-translate className="whitespace-nowrap hover:underline">{company.phoneDisplay}</a>
+                </Rand>
+                <Rand label="WhatsApp">
+                  <a
+                    href={company.whatsapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-umami-event="whatsapp-click"
+                    data-umami-event-loc="contact"
+                    className="inline-flex items-center gap-2 hover:underline"
+                  >
+                    <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
+                    <span>Mesaj rapid WhatsApp ↗</span>
+                  </a>
+                </Rand>
+                <Rand label="Firma">
+                  <span data-no-translate>{`${company.legalName} · CUI ${company.cui}`}</span>
+                </Rand>
+              </dl>
             </Reveal>
 
             <Reveal delay={100} className="order-3 lg:order-none">
@@ -103,10 +89,11 @@ export default function ContactPage() {
             </Reveal>
           </div>
 
-          {/* Right Column: Formular (pe telefon și tabletă: al doilea, înaintea prețurilor) */}
+          {/* Formularul (pe telefon și tabletă: al doilea, înaintea prețurilor). #formular = ținta butoanelor „Cere această treaptă →”
+              și a rândurilor din tabelul de prețuri; scroll-margin lasă loc barei fixe de sus. */}
           <div className="order-2 lg:order-none">
             <Reveal delay={150}>
-              <div className="rounded-3xl border border-white/10 bg-neutral-900/30 p-6 sm:p-8 md:p-12">
+              <div id="formular" className="fond-plin" style={{ scrollMarginTop: 112 }}>
                 <ContactForm />
               </div>
             </Reveal>

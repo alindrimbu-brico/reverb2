@@ -66,7 +66,8 @@ export default function PortfolioIndex({ lang, projects }: { lang: Lang; project
       {/* Titlul */}
       <section className="relative z-10 pt-32 pb-12 md:pt-40 md:pb-16">
         <div className="relative mx-auto max-w-5xl px-6 text-center">
-          <h1 className="text-5xl md:text-7xl font-medium tracking-tight text-white leading-tight">
+          {/* Scara treptei 3: titlul de pagină = titlu de secțiune, clamp(32px, 3.4vw, 48px), grosimea 400 (ca pe Contact). */}
+          <h1 className="text-[clamp(32px,3.4vw,48px)] font-normal tracking-[-0.02em] text-white leading-[1.1]">
             <Linie>{t.h1}</Linie>
           </h1>
           <div className="mt-8">
@@ -108,10 +109,11 @@ export default function PortfolioIndex({ lang, projects }: { lang: Lang; project
       <section className="relative z-10 mx-auto max-w-5xl px-6 pb-20 md:pb-28">
         {groups.map((g) => (
           <div key={g.title} className="mb-14 last:mb-0">
-            <div className="flex items-center gap-2.5 pb-3 text-[13px] font-mono uppercase tracking-[0.14em] text-neutral-400">
-              <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${g.dot}`} />
+            {/* Titlul grupului pe scara treptei 3: 24 px, grosimea 500; numărul ca text secundar (15 px). */}
+            <div className="flex items-baseline gap-3 pb-4 text-[24px] font-medium leading-tight tracking-[-0.01em] text-white">
+              <span className={`h-2 w-2 shrink-0 self-center rounded-full ${g.dot}`} />
               <span>{g.title}</span>
-              <span data-no-translate className="text-neutral-600">{g.items.length}</span>
+              <span data-no-translate className="text-[15px] font-normal text-neutral-500">{g.items.length}</span>
             </div>
 
             <ul className="border-t border-white/10">

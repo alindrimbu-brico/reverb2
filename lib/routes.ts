@@ -12,6 +12,7 @@ export const RO_EN_PAIRS: [string, string][] = [
   ["/despre", "/en/about"],
   ["/servicii", "/en/services"],
   ["/productie", "/en/production"],
+  ["/administrare-ai", "/en/ai-management"],
   ["/pachete", "/en/packages"],
   ["/magazine-online", "/en/online-store"],
   ["/portofoliu", "/en/portfolio"],
