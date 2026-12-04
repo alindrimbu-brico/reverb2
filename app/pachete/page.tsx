@@ -4,6 +4,7 @@ import Reveal from "@/components/Reveal";
 import WhoWeAre from "@/components/WhoWeAre";
 import { costLead, costRows, costSummary, costVatNote } from "@/lib/thirdPartyCosts";
 import WorkShots from "@/components/WorkShots";
+import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
 import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceLei, VAT_LABEL } from "@/lib/packages";
 import { liveProjectsRo } from "@/lib/liveProjects";
@@ -102,6 +103,12 @@ export default function PachetePage() {
               <span className="text-neutral-400 font-light"><Linie>Fără costuri ascunse.</Linie></span>
             </h1>
           </Reveal>
+          {/* Treapta 3 a facelift-ului (planul treapta3/plan_constructie.md, §2): primul ecran = titlul + tabelul de prețuri pe fond
+              plin, cu cele 6 pachete de site și magazin (filtrul web || b2b, aceleași ca secțiunea #web) și apoi cele 3 de clipuri.
+              Tabelul e components/PriceTable.tsx (totul din registru); restul paginii rămâne neschimbat, sub el. */}
+          <div className="mt-12 text-left">
+            <PriceTable lang="ro" ids={[...webPackages, ...socialPackages].map((p) => p.id)} />
+          </div>
           <Reveal delay={160}>
             {/* Ce facem și de la cât pornește (din registru), apoi legătura spre exemplul de cost total. */}
             <p className="mt-8 max-w-2xl mx-auto text-lg md:text-xl text-white font-light leading-relaxed">

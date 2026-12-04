@@ -4,6 +4,7 @@ import Reveal from "@/components/Reveal";
 import WhoWeAre from "@/components/WhoWeAre";
 import { costLead, costRows, costSummary, costVatNote } from "@/lib/thirdPartyCosts";
 import WorkShots from "@/components/WorkShots";
+import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
 import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceEn, priceLei } from "@/lib/packages";
 import { packagesEn, enPrice, enDelivery, VAT_LABEL_EN } from "@/lib/packagesEn";
@@ -104,6 +105,13 @@ export default function PackagesPageEN() {
               <span className="text-neutral-400 font-light"><Linie>No hidden costs.</Linie></span>
             </h1>
           </Reveal>
+
+          {/* Step 3 of the facelift (plan treapta3/plan_constructie.md, §2): the first screen = the title + the price table on a solid
+              panel, with the 6 website and store packages (the web || b2b filter, the same as the #web section) and then the 3 video ones.
+              The table is components/PriceTable.tsx (everything from the registry); the rest of the page is unchanged, below it. */}
+          <div className="mt-12 text-left">
+            <PriceTable lang="en" ids={[...webPackages, ...socialPackages].map((p) => p.id)} />
+          </div>
 
           <Reveal delay={0.2}>
             {/* What we do and where prices start (from the registry), then the link to the total-cost example. */}
