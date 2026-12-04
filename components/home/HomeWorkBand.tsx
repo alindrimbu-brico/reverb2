@@ -13,9 +13,10 @@ import { liveProjectsEn, liveProjectsRo, shotOf } from "@/lib/liveProjects";
 const SHOWN = ["Bricolando.ro", "RaftPlin.ro", "Numerarium.app"];
 const NAMES = ["Kalki.work", "Kalki.nexus", "Millo.asia", "Salariuldupataxe.ro"];
 
-// Marginea laterală e aceeași ca a primului ecran (--hero-gutter din .hero3): 24 px pe telefon și până la 1280 px,
-// apoi conținutul rămâne la 1200 px, centrat. cqw = lățimea secțiunii (secțiunea e container).
-export const HOME_GUTTER = "px-[max(24px,calc((100cqw-1280px)/2+40px))]";
+// Marginea laterală e aceeași ca a primului ecran (--hero-gutter din .hero3) și ca în planșe: aliniată cu marginea barei de sus
+// (max-w-6xl = 1152 px): 24 px pe telefon, de la 768 px max(48 px, (lățimea − 1152 px) / 2) → 48 px la 1024, 144 px la 1440.
+// cqw = lățimea secțiunii (secțiunea e container).
+export const HOME_GUTTER = "px-6 md:px-[max(48px,calc((100cqw-1152px)/2))]";
 
 export default function HomeWorkBand({ lang = "ro" }: { lang?: "ro" | "en" }) {
   const en = lang === "en";

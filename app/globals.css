@@ -1010,12 +1010,14 @@ html.light .fond-plin { background: #fff; border-color: rgb(0 0 0 / 0.1); }
   --sun-y: calc(50lvh - max(125vw, 820px) * 8 / 340);
   --sun-r: max(3.125vw, 20.5px);
   --hero-gap: 32px;
-  --hero-gutter: max(24px, calc((100cqw - 1280px) / 2 + 40px)); /* cqw = lățimea secțiunii; un % în padding s-ar lua din celula grilei */
+  /* marginea laterală = marginea barei de sus (max-w-6xl, 1152 px), ca în planșe; cqw = lățimea secțiunii (un % în padding
+     s-ar lua din celula grilei). Aceeași formulă: HOME_GUTTER din components/home/HomeWorkBand.tsx. */
+  --hero-gutter: 24px;
   --hero-pt: 128px;
   padding-top: var(--hero-pt);
   container-type: inline-size;
 }
-@media (min-width: 768px) { .hero3 { --hero-pt: 160px; } }
+@media (min-width: 768px) { .hero3 { --hero-pt: 160px; --hero-gutter: max(48px, calc((100cqw - 1152px) / 2)); } }
 .hero3 h1 { font-size: clamp(28px, 9vw, 44px); }
 .hero3-text { padding-inline: var(--hero-gutter); }
 .hero3-work { display: none; }
