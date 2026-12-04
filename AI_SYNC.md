@@ -15,6 +15,13 @@ Alin, 25 nov: „da galerie”. Proba skill-ului `site-cinematic` (sursa: `C:\Us
 - Textul capitolelor stă la cel puțin 80 px de jos, ca să nu-l acopere butonul „Înapoi la concepte”.
 - Cadre refăcute = dosar nou (`frames-v2/`) și `manifest.json` schimbat, ca un cache vechi să nu amestece cadre.
 
+### [Claude] - 4 dec 2026 (seara) - FACELIFT ÎN LUCRU: treapta 3 pe ramura `facelift-3` (termen: 11 dec 2026)
+
+Alin, 4 dec: „reverb acum”, treapta 3 a planului `docs/designs/facelift_10k_2026-11-24/design_v2_decizii.md` (structura nouă pe Geist + pagina `/administrare-ai` / `/en/ai-management`). Se lucrează în dosarul `reverb\reverb-site-facelift3` (ramura `facelift-3`, din `8c36101`); nimic nu ajunge pe `master` fără „da publică” de la Alin.
+- **Fișiere ocupate până la publicare** (nu le schimbați pe `master`; dacă trebuie, scrieți aici ce și de ce, ca ramura să se aducă la zi): `app/HomeClient.tsx`, `app/en/HomeClientEn.tsx`, `app/pachete/`, `app/en/packages/`, `app/portofoliu/`, `app/contact/`, `app/en/contact/`, `app/servicii/`, `app/en/services/`, `components/WhoWeAre.tsx`, `components/WorkShots.tsx`, `components/PortfolioIndex.tsx`, `components/ContactForm*`, `app/globals.css`, `lib/packages.ts`, `lib/packagesEn.ts`, `public/i18n/*.json`, `lib/i18n/generated.ts`, `lib/i18n/sursa.json`.
+- Pachetele publicate după 27 nov (`d61bd3c` Producție B2B, `8c36101` `administrare-site-ai`) rămân neschimbate; un pachet nou sau un preț schimbat pe `master` între timp se aduce pe ramură înainte de poartă.
+- Nota se scoate la publicare sau la termen (11 dec), oricare vine întâi.
+
 ### [Claude] - 26 nov 2026 - Machetele reparate (publicate pe 26 nov 2026, după „da publică machetele”)
 
 Alin, 25 nov: „rezolvă toate problemele pe care le întâlnești”. Pornit de la semnalările detectorului de design pe machetele statice:
