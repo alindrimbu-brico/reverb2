@@ -402,10 +402,29 @@ export const packageAliases: Record<string, PackageId> = {
  *  verificarea în cel mult 2 zile lucrătoare (textul aprobat de Alin, 14 nov 2026: „da, confirmare”). */
 export const VERIFICARE_SITE = "verificare-site";
 
+/** Treapta 2 a ofertei AI de pe /administrare-ai (Alin, 4 dec 2026: „de la €492 / lună”; regula 3/6: 4+9+2 = 15 → 6).
+ *  Nu e pachet: nu apare pe /pachete, /servicii și în lista de prețuri de pe /contact; în formular e o opțiune (mai jos).
+ *  Dacă Alin alege „€588” (prețul cardului 06 de pe /servicii), se schimbă doar aici; dicționarele nu cer traducere nouă. */
+export const AI_TREAPTA_2 = {
+  name: "Pregătire pentru asistenți AI & automatizări",
+  price: "de la €492 / lună",
+  delivery: "Lunar",
+  includes: [
+    "Firma, produsele și prețurile scrise astfel încât ChatGPT, Gemini și asistenții de cumpărături să le citească corect",
+    "Răspunsuri la recenzii pregătite pentru tine, publicate doar după ce le aprobi",
+    "Oferte, facturi, cataloage și liste de produse preluate automat în programele firmei",
+    "Rapoarte și alerte trimise singure, la ora stabilită",
+    "Fiecare acțiune înregistrată și reversibilă",
+  ],
+  ideal: "Firme și magazine care primesc multe documente, întrebări și recenzii și vor să fie găsite corect de asistenții AI.",
+};
+export const AI_TREAPTA_2_ID = "ai-treapta-2";
+
 /** Opțiunile care nu sunt pachete, în formularul de contact. */
 export const extraServiceOptions = [
   { value: VERIFICARE_SITE, label: "Verificare gratuită a site-ului — Gratuit" },
   { value: "geo-search", label: "Să fiu găsit de asistenții AI (ChatGPT, Gemini)" },
+  { value: AI_TREAPTA_2_ID, label: `${AI_TREAPTA_2.name} — ${AI_TREAPTA_2.price}` },
   { value: "consultanta-alta", label: "Consultanță / Proiect Personalizat" },
 ];
 

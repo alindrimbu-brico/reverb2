@@ -995,3 +995,61 @@ html.translated-ltr .rl-glyphs, html.translated-rtl .rl-glyphs { display: none; 
 @media print {
   .rl-glyphs { display: none; }
 }
+
+/* ── Treapta 3 a facelift-ului (5 dec 2026; planul: docs/designs/facelift_10k_2026-11-24/treapta3/plan_constructie.md) ── */
+
+/* Fond plin sub tabelele de prețuri, formulare și cardurile treptelor AI (Alin, 4 dec 2026: „da fond”).
+   Doar acolo: restul paginii rămâne transparent peste fundalul cu planete. */
+.fond-plin { background: #0d0e10; border: 1px solid rgb(255 255 255 / 0.1); border-radius: 24px; }
+html.light .fond-plin { background: #fff; border-color: rgb(0 0 0 / 0.1); }
+
+/* Primul ecran: textul nu intră niciodată în discul Soarelui din SolarBackground.
+   Formula discului: centrul la 50lvh − w·8/340 (SolarBackground.tsx: CY = H/2 − 8, scara w/340; canvasul centrat vertical
+   în .solar-bg), raza w/40, cu w = max(125vw, 820px) (lățimea canvasului, mai sus). Poarta: treapta3/verificari/disc.py. */
+.hero3 {
+  --sun-y: calc(50lvh - max(125vw, 820px) * 8 / 340);
+  --sun-r: max(3.125vw, 20.5px);
+  --hero-gap: 32px;
+  --hero-gutter: max(24px, calc((100cqw - 1280px) / 2 + 40px)); /* cqw = lățimea secțiunii; un % în padding s-ar lua din celula grilei */
+  --hero-pt: 128px;
+  padding-top: var(--hero-pt);
+  container-type: inline-size;
+}
+@media (min-width: 768px) { .hero3 { --hero-pt: 160px; } }
+.hero3 h1 { font-size: clamp(28px, 9vw, 44px); }
+.hero3-text { padding-inline: var(--hero-gutter); }
+.hero3-work { display: none; }
+.hero3-label { display: none; }
+.hero3-firm { padding-inline: var(--hero-gutter); }
+
+/* peisaj ≥ 1024: două coloane simetrice față de centrul discului (suma coloanelor + golul = 100 %) */
+@media (min-aspect-ratio: 1/1) and (min-width: 1024px) {
+  .hero3-row {
+    display: grid;
+    grid-template-columns: calc(50% - var(--sun-r) - var(--hero-gap)) calc(50% - var(--sun-r) - var(--hero-gap));
+    column-gap: calc(2 * (var(--sun-r) + var(--hero-gap)));
+    align-items: center;
+  }
+  .hero3-text { padding-inline: var(--hero-gutter) 0; }
+  .hero3-work { display: block; padding-right: var(--hero-gutter); }
+  .hero3-label { display: block; }
+  .hero3 h1 { font-size: clamp(40px, 4.4vw, 68px); }
+}
+@media (min-aspect-ratio: 1/1) and (min-width: 1024px) and (max-height: 700px) {
+  .hero3-label { display: none; }
+}
+
+/* în picioare și telefon: deasupra discului doar titlul, aliniat jos; prețul și butoanele sub disc */
+@media (max-aspect-ratio: 999/1000), (max-width: 1023px) {
+  .hero3-top { height: calc(var(--sun-y) - var(--sun-r) - 16px - var(--hero-pt)); display: flex; flex-direction: column; justify-content: flex-end; }
+  .hero3-rest { margin-top: calc(2 * var(--sun-r) + 32px); }
+}
+@media (max-aspect-ratio: 999/1000) and (max-height: 700px), (max-width: 1023px) and (max-height: 700px) {
+  .hero3 { --hero-pt: 96px; }
+}
+
+/* Banda „Lucrări” de pe prima pagină: poze gri, colorate la cursor / focus; pe ecrane tactile colorate mereu; fără mărire. */
+.work-gray img { filter: grayscale(1); transition: filter 0.4s ease; }
+.work-gray:hover img, .work-gray:focus-visible img { filter: none; }
+@media (hover: none) { .work-gray img { filter: none; } }
+@media (prefers-reduced-motion: reduce) { .work-gray img { transition: none; } }

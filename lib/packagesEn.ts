@@ -3,7 +3,21 @@
 // Package texts are written for a reader who does not work in IT: no technology names
 // (Next.js, Payload, JSON-LD) and no abbreviations (GEO, A/B, SLA) in what the client sees.
 
-import { deliveryEn, HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceEn, type PackageId } from "./packages";
+import { AI_TREAPTA_2, AI_TREAPTA_2_ID, deliveryEn, HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceEn, type PackageId } from "./packages";
+
+/** Tier 2 of the AI offer on /en/ai-management (the price comes from AI_TREAPTA_2 in lib/packages.ts). */
+export const AI_TIER_2_EN = {
+  name: "AI Assistant Readiness & Process Automation",
+  delivery: "Monthly",
+  includes: [
+    "Your company, products and prices written so that ChatGPT, Gemini and shopping assistants read them correctly",
+    "Review replies prepared for you, published only after you approve them",
+    "Quotes, invoices, catalogues and product lists brought into your company's software automatically",
+    "Reports and alerts sent on their own, at the time you set",
+    "Every action recorded and reversible",
+  ],
+  ideal: "Companies and online stores that receive many documents, questions and reviews and want AI assistants to describe them correctly.",
+};
 
 export type PackageEn = {
   name: string;
@@ -244,6 +258,7 @@ export function serviceOptionsEn(): { value: string; label: string }[] {
   return [
     ...packages.map((p) => ({ value: p.id, label: `${packagesEn[p.id].shortName} — ${enPrice(p.id)}` })),
     { value: "geo-search", label: "Being found by AI assistants (ChatGPT, Gemini)" },
+    { value: AI_TREAPTA_2_ID, label: `${AI_TIER_2_EN.name} — ${priceEn(AI_TREAPTA_2.price)}` },
     { value: "consultanta-alta", label: "Consulting / Custom project" },
   ];
 }
