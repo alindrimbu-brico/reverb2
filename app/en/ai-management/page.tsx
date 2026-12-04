@@ -18,8 +18,8 @@ export const metadata: Metadata = {
     canonical: "/en/ai-management",
     languages: { ro: "/administrare-ai", en: "/en/ai-management", "x-default": "/administrare-ai" },
   },
-  // absolute: the title already ends in "| Reverb Digital"; the template in app/layout.tsx would add "| Reverb" again.
-  title: { absolute: "AI-powered website management: three tiers, clear prices | Reverb Digital" },
+  // The template in app/layout.tsx adds "| Reverb" (the suffix scripts/check-seo.mjs requires).
+  title: "AI-powered website management: three tiers, clear prices",
   description: `We manage your website month after month with the help of AI: page changes, articles prepared for your approval, technical monitoring and a record of every change. Three tiers, ${priceEn(pkg(T1).price)} ${VAT_LABEL_EN}.`,
 };
 

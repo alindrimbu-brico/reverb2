@@ -17,8 +17,8 @@ export const metadata: Metadata = {
     canonical: "/administrare-ai",
     languages: { ro: "/administrare-ai", en: "/en/ai-management", "x-default": "/administrare-ai" },
   },
-  // absolute: titlul are deja „| Reverb Digital”; șablonul din app/layout.tsx ar mai adăuga „| Reverb”.
-  title: { absolute: "Administrare site cu AI: trei trepte, prețuri clare | Reverb Digital" },
+  // Șablonul din app/layout.tsx adaugă „| Reverb” (sufixul cerut de scripts/check-seo.mjs).
+  title: "Administrare site cu AI: trei trepte, prețuri clare",
   description: `Administrăm site-ul tău lună de lună cu ajutorul AI: modificări, articole pregătite pentru aprobarea ta, supraveghere tehnică și evidența fiecărei intervenții. Trei trepte, ${t1.price} ${VAT_LABEL}.`,
 };
 
