@@ -19,7 +19,7 @@ function Row({ label, children }: { label: string; children: React.ReactNode }) 
   return (
     <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-white/10 py-4">
       <dt className="font-mono text-[13px] text-neutral-500">{label}</dt>
-      <dd className="ml-auto min-w-0 text-right text-[17px] text-white">{children}</dd>
+      <dd className="ml-auto min-w-0 text-right text-[17px] text-white [overflow-wrap:anywhere]">{children}</dd>
     </div>
   );
 }
@@ -32,7 +32,7 @@ export default function ContactPageEN() {
       {/* Two columns (step 3, board geist_contact.png): title and direct contact on the left, the form on a solid panel on the right.
           Below 1024 px the left column dissolves (display: contents) so the order is direct contact, form, prices. */}
       <section className="relative mx-auto max-w-7xl px-6 pt-32 pb-20 md:pt-40 lg:px-10 lg:pb-28">
-        <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-16 items-start">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-16 items-start">
           <div className="contents lg:block lg:space-y-12">
             <Reveal className="order-1 lg:order-none">
               <h1 className="text-[clamp(32px,3.4vw,48px)] font-normal tracking-[-0.02em] text-white leading-[1.1]">

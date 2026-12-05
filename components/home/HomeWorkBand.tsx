@@ -48,7 +48,7 @@ export default function HomeWorkBand({ lang = "ro" }: { lang?: "ro" | "en" }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={en ? `${p.name}: open the live site` : `${p.name}: deschide site-ul`}
-                className="work-gray group block rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-white/60 light:focus-visible:ring-black/50"
+                className="work-gray group block rounded-2xl"
               >
                 <img
                   src={p.src}
@@ -90,7 +90,7 @@ export default function HomeWorkBand({ lang = "ro" }: { lang?: "ro" | "en" }) {
           </ul>
           <Link
             href={en ? "/en/portfolio" : "/portofoliu"}
-            className="shrink-0 self-start rounded-full border border-white/20 px-6 py-3 text-[15px] font-medium text-white transition hover:bg-white hover:text-black @min-[45rem]:self-auto"
+            className="shrink-0 self-start rounded-full border border-white/20 px-6 py-3 text-[15px] font-medium text-white transition hover:bg-white hover:text-black light:hover:bg-black/[0.05] @min-[45rem]:self-auto"
           >
             {/* Un singur nod de text (cheia de traducere de azi, „Tot portofoliul →”). */}
             {en ? "Full portfolio →" : "Tot portofoliul →"}

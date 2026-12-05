@@ -19,7 +19,7 @@ export default function HeroWork({ lang = "ro" }: { lang?: "ro" | "en" }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={en ? `${p.name}: open the live site` : `${p.name}: deschide site-ul`}
-      className="group block outline-none focus-visible:ring-2 focus-visible:ring-white/60 light:focus-visible:ring-black/50 rounded-2xl"
+      className="group block rounded-2xl"
     >
       <img
         src={shot.src}

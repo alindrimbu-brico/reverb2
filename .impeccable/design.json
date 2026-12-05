@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "title": "Design System: reverb.ro",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "tonalRamp": [
+          "#070809",
+          "#0d0e10",
+          "#17181b",
+          "#23262b",
+          "#3a3d42",
+          "#5c5f64",
+          "#8b8b8b",
+          "#d4d4d4"
+        ]
+      },
+      "paper-white": {
+        "role": "primary",
+        "displayName": "Paper White",
+        "tonalRamp": [
+          "#5c5f64",
+          "#8b8b8b",
+          "#a3a3a3",
+          "#d4d4d4",
+          "#e5e5e5",
+          "#eef0f2",
+          "#f6f7f8",
+          "#ffffff"
+        ]
+      },
+      "solid-night": {
+        "role": "neutral",
+        "displayName": "Solid Night (fond-plin)",
+        "tonalRamp": [
+          "#070809",
+          "#0d0e10",
+          "#141518",
+          "#1c1e22",
+          "#2a2d32",
+          "#44474c",
+          "#6b6e73",
+          "#9a9da2"
+        ]
+      },
+      "bar-graphite": {
+        "role": "neutral",
+        "displayName": "Bar Graphite",
+        "tonalRamp": [
+          "#0d0e10",
+          "#17191c",
+          "#23262b",
+          "#33373d",
+          "#4a4e55",
+          "#6a6e75",
+          "#959aa1",
+          "#c9ccd0"
+        ]
+      },
+      "ash-300": {
+        "role": "neutral",
+        "displayName": "Ash 300 (secondary text)"
+      },
+      "ash-400": {
+        "role": "neutral",
+        "displayName": "Ash 400 (tertiary text)"
+      },
+      "ash-500": {
+        "role": "neutral",
+        "displayName": "Ash 500 (mono indices, ~5.8:1 on night)"
+      },
+      "hairline-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)"
+      },
+      "day": {
+        "role": "neutral",
+        "displayName": "Day",
+        "tonalRamp": [
+          "#111215",
+          "#1d2731",
+          "#344054",
+          "#475467",
+          "#98a2b3",
+          "#d0d5dd",
+          "#eef0f2",
+          "#f6f7f8"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink"
+      },
+      "day-card": {
+        "role": "neutral",
+        "displayName": "Day Card"
+      },
+      "slate-300": {
+        "role": "neutral",
+        "displayName": "Slate 300 (light secondary)"
+      },
+      "slate-400": {
+        "role": "neutral",
+        "displayName": "Slate 400 (light body)"
+      },
+      "slate-500": {
+        "role": "neutral",
+        "displayName": "Slate 500 (light captions)"
+      },
+      "hairline-light": {
+        "role": "neutral",
+        "displayName": "Hairline (light)"
+      },
+      "signal-green": {
+        "role": "tertiary",
+        "displayName": "Signal Green (WhatsApp/live dot only)",
+        "tonalRamp": [
+          "#022c22",
+          "#064e3b",
+          "#065f46",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#34d399",
+          "#a7f3d0"
+        ]
+      },
+      "signal-green-day": {
+        "role": "tertiary",
+        "displayName": "Signal Green, light theme"
+      },
+      "error-red": {
+        "role": "tertiary",
+        "displayName": "Error Red (validation only)"
+      },
+      "error-red-day": {
+        "role": "tertiary",
+        "displayName": "Error Red, light theme"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home first-screen h1 only, landscape >= 1024 px."
+      },
+      "display-narrow": {
+        "displayName": "Display (narrow)",
+        "purpose": "Same h1 on portrait and below 1024 px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, short, ending with a full stop."
+      },
+      "closing-email": {
+        "displayName": "Closing e-mail",
+        "purpose": "The e-mail address written large at the end of the home page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles, package names, prices, pillar words."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions, ~64ch max."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Secondary descriptions, notes."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary and line buttons."
+      },
+      "label": {
+        "displayName": "Label (Geist Mono)",
+        "purpose": "Indices, prices in lei, small links, data; sentence case."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift-dark",
+        "value": "0 14px 34px -12px rgba(255,255,255,0.24)",
+        "purpose": "Button hover/focus lift, dark theme, mouse only."
+      },
+      {
+        "name": "lift-light",
+        "value": "0 14px 28px -10px rgba(17,18,21,0.32)",
+        "purpose": "Button hover/focus lift, light theme."
+      },
+      {
+        "name": "highlight-card-light",
+        "value": "0 10px 30px rgba(29,39,49,0.08)",
+        "purpose": "Gradient feature cards in light theme."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for lifts, arrows, card hovers."
+      },
+      {
+        "name": "button-lift",
+        "value": "scale 1.045, 200ms; press scale 0.97, 100ms",
+        "purpose": "Buttons rise toward the viewer on hover/focus; off under reduced motion, touch, top bar, data-no-lift."
+      },
+      {
+        "name": "work-gray",
+        "value": "filter grayscale(1) -> none, 400ms ease",
+        "purpose": "Portfolio shots colour in on hover/focus; always colour on touch."
+      },
+      {
+        "name": "solar-fade-in",
+        "value": "opacity 0 -> 0.24 (0.20 light), 800ms ease",
+        "purpose": "Solar background appears after first draw."
+      },
+      {
+        "name": "running-line",
+        "value": "stroke-dash 480/6520, 6s linear infinite",
+        "purpose": "Band running along large heading outlines; frozen component."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "hero-landscape",
+        "value": "min-width 1024px and min-aspect-ratio 1/1"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "container-2col",
+        "value": "45rem (container)"
+      },
+      {
+        "name": "container-4col",
+        "value": "59rem (container)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action (Discută proiectul tău →). White on dark, ink on light.",
+      "html": "<button class=\"ds-btn-primary\">Discută proiectul tău&nbsp;→</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; background:#ffffff; color:#070809; font-family:Geist, Arial, sans-serif; font-size:16px; font-weight:500; line-height:1.375; padding:14px 24px; border:none; border-radius:12px; cursor:pointer; transition: scale .2s cubic-bezier(.16,1,.3,1), box-shadow .2s cubic-bezier(.16,1,.3,1), background-color .3s ease; } .ds-btn-primary:hover, .ds-btn-primary:focus-visible { background:#e5e5e5; scale:1.045; box-shadow:0 14px 34px -12px rgba(255,255,255,0.24); } .ds-btn-primary:focus-visible { outline:2px solid #ffffff; outline-offset:2px; } .ds-btn-primary:active { scale:.97; }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action (Vezi prețurile, Tot portofoliul →).",
+      "html": "<button class=\"ds-btn-line\">Vezi prețurile</button>",
+      "css": ".ds-btn-line { display:inline-flex; align-items:center; justify-content:center; background:transparent; color:#ffffff; font-family:Geist, Arial, sans-serif; font-size:16px; font-weight:500; line-height:1.375; padding:14px 24px; border:1px solid rgba(255,255,255,0.2); border-radius:12px; cursor:pointer; transition: scale .2s cubic-bezier(.16,1,.3,1), background-color .3s ease; } .ds-btn-line:hover, .ds-btn-line:focus-visible { background:rgba(255,255,255,0.1); scale:1.045; } .ds-btn-line:focus-visible { outline:2px solid #ffffff; outline-offset:2px; } .ds-btn-line:active { scale:.97; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Translucent step/product card over the solar background.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-index\">01</div><h3 class=\"ds-card-title\">Ce ai nevoie</h3><p class=\"ds-card-body\">De la tine: texte și poze. De la noi: termenul și prețul.</p></div>",
+      "css": ".ds-card { background:rgba(23,23,23,0.3); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:32px; color:#ffffff; font-family:Geist, Arial, sans-serif; } .ds-card-index { font-family:'Geist Mono', ui-monospace, monospace; font-size:13px; color:#8b8b8b; margin-bottom:24px; } .ds-card-title { font-size:24px; font-weight:500; line-height:1.25; margin:0 0 12px; } .ds-card-body { font-size:15px; line-height:1.625; color:#d4d4d4; margin:0; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field on the solid panel; mono label.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Nume complet *</span><input class=\"ds-input\" placeholder=\"Numele tău\"></label>",
+      "css": ".ds-field { display:block; font-family:'Geist Mono', ui-monospace, monospace; font-size:13px; color:#d4d4d4; } .ds-input { display:block; width:100%; margin-top:8px; background:rgba(255,255,255,0.04); color:#ffffff; border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:14px 16px; font-size:14px; font-family:inherit; outline:none; transition:border-color .25s ease, background-color .25s ease; } .ds-input::placeholder { color:#a3a3a3; } .ds-input:focus { border-color:rgba(255,255,255,0.4); background:rgba(255,255,255,0.07); }"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Floating blurred bar, max 1152 px, bracket hover on links, underline on active page.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-brand\">reverb.ro</span><a class=\"ds-nav-link ds-active\" href=\"#\">Servicii</a><a class=\"ds-nav-link\" href=\"#\">Pachete</a><a class=\"ds-nav-link\" href=\"#\">Portofoliu</a></nav>",
+      "css": ".ds-nav { display:flex; align-items:center; gap:12px; max-width:1152px; padding:12px 24px; background:rgba(35,38,43,0.9); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.1); border-radius:16px; font-family:Geist, Arial, sans-serif; } .ds-nav-brand { font-size:13px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:#f5f5f5; margin-right:auto; } .ds-nav-link { position:relative; font-size:15px; font-weight:500; color:#a3a3a3; text-decoration:none; padding:4px 8px; transition:color .2s ease; } .ds-nav-link::before { content:'['; opacity:0; margin-right:3px; color:rgba(255,255,255,.35); font-family:monospace; transition:opacity .2s ease; } .ds-nav-link::after { content:']'; opacity:0; margin-left:3px; color:rgba(255,255,255,.35); font-family:monospace; transition:opacity .2s ease; } .ds-nav-link:hover, .ds-nav-link:focus-visible { color:#ffffff; } .ds-nav-link:hover::before, .ds-nav-link:hover::after { opacity:1; } .ds-active { color:#ffffff; box-shadow: inset 0 -2px 0 #ffffff; }"
+    },
+    {
+      "name": "Price Row",
+      "kind": "custom",
+      "refersTo": "solid-panel",
+      "description": "One row of the price table on the solid panel; whole row links to the form. Values come only from lib/packages.ts.",
+      "html": "<div class=\"ds-price\"><a class=\"ds-price-row\" href=\"#\"><span class=\"ds-price-name\">Site Start</span><span class=\"ds-price-tag\">Site de prezentare</span><span class=\"ds-price-tag\">termen din registru</span><span class=\"ds-price-amt\">preț din registru <small>+ TVA</small></span></a></div>",
+      "css": ".ds-price { background:#0d0e10; border:1px solid rgba(255,255,255,0.1); border-radius:24px; padding:0 32px; font-family:Geist, Arial, sans-serif; } .ds-price-row { display:grid; grid-template-columns:1.1fr 1.4fr .8fr auto; gap:24px; align-items:baseline; padding:32px 0; color:#ffffff; text-decoration:none; border-radius:12px; } .ds-price-name { font-size:24px; font-weight:500; letter-spacing:-.01em; } .ds-price-row:hover .ds-price-name, .ds-price-row:focus-visible .ds-price-name { text-decoration:underline; text-underline-offset:4px; } .ds-price-row:focus-visible { outline:2px solid rgba(255,255,255,.6); } .ds-price-tag { font-size:15px; color:#d4d4d4; } .ds-price-amt { font-size:24px; font-weight:500; text-align:right; } .ds-price-amt small { font-size:13px; color:#a3a3a3; font-weight:400; }"
+    },
+    {
+      "name": "Work Tile",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Portfolio screenshot, grayscale at rest, colour on hover/focus (always colour on touch).",
+      "html": "<a class=\"ds-work\" href=\"#\"><div class=\"ds-work-img\"></div><span class=\"ds-work-meta\"><span class=\"ds-work-name\">Bricolando.ro</span><span class=\"ds-work-live\">site live ↗</span></span></a>",
+      "css": ".ds-work { display:block; text-decoration:none; color:#ffffff; font-family:Geist, Arial, sans-serif; } .ds-work-img { aspect-ratio:16/10; border-radius:16px; border:1px solid rgba(255,255,255,0.15); background:linear-gradient(135deg,#c2410c,#1f2a44); filter:grayscale(1); transition:filter .4s ease, border-color .3s ease; } .ds-work:hover .ds-work-img, .ds-work:focus-visible .ds-work-img { filter:none; border-color:rgba(255,255,255,0.4); } @media (hover:none) { .ds-work-img { filter:none; } } .ds-work-meta { display:flex; justify-content:space-between; align-items:baseline; margin-top:20px; } .ds-work-name { font-size:24px; font-weight:500; } .ds-work-live { font-family:'Geist Mono', ui-monospace, monospace; font-size:15px; color:#d4d4d4; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Orrery",
+    "overview": "A near-black (or near-white) sheet of plain Geist type sitting over a slow, real-physics solar system drawn in 1 px lines. The orrery is the only spectacle; everything on top of it is flat, monochrome and measured: a sans for what is said, a mono for labels, numbers and data, hairlines instead of boxes, and large calm headings ending with a full stop (\"Lucrări.\", \"Prețuri clare.\"). Density is low; sections are separated by a single hairline and 96 px of air. Dark is the default theme; a light theme is a full mapping of the same system, not a separate design.\n\nThe page is written for business owners, not engineers: no IT terms in customer-facing copy, prices stated plainly, contact always one step away. The design must survive 24 languages, so every text container is built to wrap long words, not to fit Romanian.\n\nDescriere dedusă din cod, de confirmat (personality inferred from code and page copy, to be confirmed by the owner): calm, direct, honest, technical-but-plain, slightly astronomical.",
+    "keyCharacteristics": [
+      "Geist sans + Geist Mono only; no serif.",
+      "Dark by default, light via `html.light`.",
+      "Animated solar background on every page (opacity 0.24 dark, 0.20 light).",
+      "Practically monochrome; green only as a small live/WhatsApp dot.",
+      "Hairlines rather than filled boxes; solid fill only where reading needs it.",
+      "Content edge aligned with the top bar (max 1152 px)."
+    ],
+    "rules": [
+      {
+        "name": "The Monochrome Rule",
+        "body": "Hierarchy comes from white → grey steps and weight, not from hue. A new screen adds no accent color.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Class, Two Themes Rule",
+        "body": "Write dark-theme Tailwind classes (`text-white`, `text-neutral-300`, `border-white/10`); `globals.css` remaps them for `html.light`. Use the `light:` variant only where the global map has no entry.",
+        "section": "colors"
+      },
+      {
+        "name": "The Balanced Heading Rule",
+        "body": "h1–h3 inside `main` use `text-wrap: balance`; on translated pages long words hyphenate. Never set a heading container narrower than its longest translated word can break into.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Use 400 and 500; 300 only for the hero's grey second line and the closing e-mail. The running-outline atlas exists only for w400 and w500.",
+        "section": "typography"
+      },
+      {
+        "name": "The Shared Edge Rule",
+        "body": "Every band uses the same gutter formula as the top bar. Do not introduce a second content width.",
+        "section": "layout"
+      },
+      {
+        "name": "The Solid Where Reading Rule",
+        "body": "Surfaces stay transparent over the orrery, except `.fond-plin` (solid fill, hairline, 24 px radius) under the price table and the contact form, so moving planets never cross figures or fields.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use Geist for all text and Geist Mono for labels, numbers and data.",
+      "Do ship every screen in both themes; write dark classes and let the global light map translate them.",
+      "Do keep the solar background on every page and, on the home page, keep first-screen text out of the Sun's disc.",
+      "Do align content with the top bar edge: 24 px on phones, max(48 px, (100cqw − 1152 px)/2) from 768 px.",
+      "Do put `.fond-plin` under forms and price tables.",
+      "Do take every price and delivery term from `lib/packages.ts`.",
+      "Do size containers for 24 languages: wrap, hyphenate, choose columns by container width.",
+      "Do show portfolio shots grey with colour on hover/focus (always colour on touch)."
+    ],
+    "donts": [
+      "Don't use a serif or any third family.",
+      "Don't add an accent hue; green is only the live/WhatsApp dot.",
+      "Don't make text-bearing elements capsules or set a custom radius on buttons.",
+      "Don't add glass/blur under forms or price tables.",
+      "Don't modify RunningLine, or put it on card outlines.",
+      "Don't use IT terms or technology names in customer-facing text.",
+      "Don't bring back tilting cards, laser scanlines, jumping badges or animated letter-spacing (removed 25 nov 2026)."
+    ]
+  }
+}
