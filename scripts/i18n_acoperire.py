@@ -6,13 +6,25 @@ stările lui (cu /api/contact simulat), ca scripts/i18n_extrage.py. Pentru celel
 și titlurile cu liniuțe. Ținta: 0 texte netraduse. Ce apare aici se rezolvă rulând din nou extragerea și traducerea.
 
   py -3 -X utf8 scripts/i18n_acoperire.py http://localhost:3417 de,fr,el
+  py -3 -X utf8 scripts/i18n_acoperire.py http://localhost:3417 toate      (toate limbile cu dicționar în public/i18n)
+
+Un cod fără dicționar oprește scriptul înainte de prima pagină: o limbă necunoscută nu se traduce deloc, deci „0 netraduse”
+pe ea nu dovedește nimic (5 dec 2026, „toate” trecuse drept cod de limbă).
 """
+import os
 import sys
 
 from playwright.sync_api import sync_playwright
 
+DICT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public", "i18n")
+CUNOSCUTE = sorted(f[:-5] for f in os.listdir(DICT) if f.endswith(".json") and len(f) == 7)
+if len(sys.argv) < 3:
+    sys.exit("Utilizare: i18n_acoperire.py <adresa> <coduri,separate,prin,virgulă | toate>")
 BAZA = sys.argv[1].rstrip("/")
-LIMBI = sys.argv[2].split(",")
+LIMBI = CUNOSCUTE if sys.argv[2].strip() == "toate" else [x.strip() for x in sys.argv[2].split(",") if x.strip()]
+NECUNOSCUTE = [x for x in LIMBI if x not in CUNOSCUTE]
+if NECUNOSCUTE or not LIMBI:
+    sys.exit(f"OPRIT: coduri fără dicționar: {NECUNOSCUTE or '(niciunul dat)'}. Cunoscute: {','.join(CUNOSCUTE)} sau „toate”.")
 PAGINI = ["/", "/servicii", "/productie", "/administrare-ai", "/pachete", "/portofoliu", "/despre", "/contact", "/magazine-online", "/showcase"]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 CITESTE = """() => ({ lipsa: window.__rvI18nMisses ? [...window.__rvI18nMisses] : [], lang: document.documentElement.lang,
