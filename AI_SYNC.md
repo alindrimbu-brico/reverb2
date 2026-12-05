@@ -15,6 +15,10 @@ Alin, 25 nov: „da galerie”. Proba skill-ului `site-cinematic` (sursa: `C:\Us
 - Textul capitolelor stă la cel puțin 80 px de jos, ca să nu-l acopere butonul „Înapoi la concepte”.
 - Cadre refăcute = dosar nou (`frames-v2/`) și `manifest.json` schimbat, ca un cache vechi să nu amestece cadre.
 
+### [Claude] - 5 dec 2026 - Producție: cardul 06 „Scule de lucru cu logo-ul firmei” (publicat pe 5 dec 2026, după „da publică”)
+
+Commit `b95e8f7`: al șaselea card în `capabilities` din `app/productie/page.tsx` („SCULE & INSTRUMENTE”) și `app/en/production/page.tsx` („TOOLS & INSTRUMENTS”), tradus în cele 22 de limbi (`lib/i18n/sursa.json` + `i18n_construieste.py`). Fără preț și fără pachet nou: prețurile rămân în `lib/packages.ts` (`cadouri-corporate-logo`). Cardul vine din primul proiect de personalizare al agenției (șublere cu logo-ul unui client, dec. 2026; pașii sunt în skill-ul `reverb-personalizare`). Un caz de studiu cu pozele și numele clientului intră pe site doar după livrare și cu acordul lui scris. Mesajele către ateliere și parteneri pe marketing pleacă din reverb@reverb.ro (`scripts/trimite_scrisoare.cjs`), semnate Reverb Digital (Alin, 5 dec 2026).
+
 ### [Claude] - 5 dec 2026 - Treapta 3 a faceliftului (publicată pe 5 dec 2026, după „da publică”)
 
 Ramura `facelift-3` e îmbinată în `master` (`cc5e833`); niciun fișier nu mai e „ocupat”. Ce rămâne valabil:
