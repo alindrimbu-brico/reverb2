@@ -15,12 +15,12 @@ Alin, 25 nov: „da galerie”. Proba skill-ului `site-cinematic` (sursa: `C:\Us
 - Textul capitolelor stă la cel puțin 80 px de jos, ca să nu-l acopere butonul „Înapoi la concepte”.
 - Cadre refăcute = dosar nou (`frames-v2/`) și `manifest.json` schimbat, ca un cache vechi să nu amestece cadre.
 
-### [Claude] - 4 dec 2026 (seara) - FACELIFT ÎN LUCRU: treapta 3 pe ramura `facelift-3` (termen: 11 dec 2026)
+### [Claude] - 5 dec 2026 - Treapta 3 a faceliftului (publicată pe 5 dec 2026, după „da publică”)
 
-Alin, 4 dec: „reverb acum”, treapta 3 a planului `docs/designs/facelift_10k_2026-11-24/design_v2_decizii.md` (structura nouă pe Geist + pagina `/administrare-ai` / `/en/ai-management`). Se lucrează în dosarul `reverb\reverb-site-facelift3` (ramura `facelift-3`, din `8c36101`); nimic nu ajunge pe `master` fără „da publică” de la Alin.
-- **Fișiere ocupate până la publicare** (nu le schimbați pe `master`; dacă trebuie, scrieți aici ce și de ce, ca ramura să se aducă la zi): `app/HomeClient.tsx`, `app/en/HomeClientEn.tsx`, `app/pachete/`, `app/en/packages/`, `app/portofoliu/`, `app/contact/`, `app/en/contact/`, `app/servicii/`, `app/en/services/`, `components/WhoWeAre.tsx`, `components/WorkShots.tsx`, `components/PortfolioIndex.tsx`, `components/ContactForm*`, `app/globals.css`, `lib/packages.ts`, `lib/packagesEn.ts`, `public/i18n/*.json`, `lib/i18n/generated.ts`, `lib/i18n/sursa.json`.
-- Pachetele publicate după 27 nov (`d61bd3c` Producție B2B, `8c36101` `administrare-site-ai`) rămân neschimbate; un pachet nou sau un preț schimbat pe `master` între timp se aduce pe ramură înainte de poartă.
-- Nota se scoate la publicare sau la termen (11 dec), oricare vine întâi.
+Ramura `facelift-3` e îmbinată în `master` (`cc5e833`); niciun fișier nu mai e „ocupat”. Ce rămâne valabil:
+- **Pagina AI:** `/administrare-ai` și `/en/ai-management`, cu 3 trepte. Treapta 1 = `pkg("administrare-site-ai")` (€195; „până la 8 ore de modificări pe lună” și „4 articole SEO pe lună, de cel puțin 1.000 de cuvinte”, Alin, 5 dec); treapta 2 = `AI_TREAPTA_2` (de la €588 / lună). Numele treptelor rămân. Prețurile și ce includ se schimbă doar în `lib/packages.ts` / `lib/packagesEn.ts`, apoi traducerile (`scripts/i18n_extrage.py … --doar-noi`, `i18n_construieste.py`).
+- **Fără Zylaris pe paginile AI** (Alin, 5 dec): `components/Footer.tsx` ascunde coloana „Partener” pe aceste două adrese (`aiPage`); pe restul site-ului rămâne.
+- **Prețul mare din carduri** se scrie cu `components/PriceBig.tsx` (suma pe un rând, „/ lună” și TVA mici lângă ea), nu cu `{pkg.price}` direct: altfel „lună” rămâne singur pe rândul al doilea.
 
 ### [Claude] - 26 nov 2026 - Machetele reparate (publicate pe 26 nov 2026, după „da publică machetele”)
 
