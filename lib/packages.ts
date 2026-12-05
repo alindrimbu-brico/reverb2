@@ -234,8 +234,10 @@ export const packages: Package[] = [
     description:
       "Preluăm administrarea completă a site-ului tău existent: modificări de pagini, articole SEO pregătite pentru aprobare, supraveghere tehnică permanentă și evidență clară a fiecărei intervenții, cu restaurare rapidă la nevoie.",
     includes: [
-      "Modificări și pagini noi pe site, păstrând structura și designul existent",
-      "Articole SEO cercetate, redactate, verificate și pregătite pentru aprobarea ta",
+      // Cantitățile: Alin, 5 dec 2026 („alege, după o analiză și un calcul… să avem oferta cea mai bună din piață”);
+      // calculul și concurenții citiți: lucrarea reverb-facelift-10k, Istoric 5 dec.
+      "Până la 8 ore de modificări pe lună: texte, prețuri, poze, produse și pagini noi, păstrând structura și designul existent",
+      "4 articole SEO pe lună, de cel puțin 1.000 de cuvinte: cercetate, redactate, verificate și pregătite pentru aprobarea ta",
       "Supraveghere tehnică permanentă: viteză, erori, actualizări și securitate",
       "Evidența fiecărei intervenții: comparație înainte și după și restaurare la nevoie",
       "Fără contract obligatoriu pe 12 luni: continui doar cât timp vezi rezultate",
@@ -402,12 +404,12 @@ export const packageAliases: Record<string, PackageId> = {
  *  verificarea în cel mult 2 zile lucrătoare (textul aprobat de Alin, 14 nov 2026: „da, confirmare”). */
 export const VERIFICARE_SITE = "verificare-site";
 
-/** Treapta 2 a ofertei AI de pe /administrare-ai (Alin, 4 dec 2026: „de la €492 / lună”; regula 3/6: 4+9+2 = 15 → 6).
- *  Nu e pachet: nu apare pe /pachete, /servicii și în lista de prețuri de pe /contact; în formular e o opțiune (mai jos).
- *  Dacă Alin alege „€588” (prețul cardului 06 de pe /servicii), se schimbă doar aici; dicționarele nu cer traducere nouă. */
+/** Treapta 2 a ofertei AI de pe /administrare-ai (Alin, 5 dec 2026: „da 588”, prețul cardului 06 „Găsit de asistenții AI”
+ *  de pe /servicii, care face doar o parte din treaptă; regula 3/6: 5+8+8 = 21 → 3).
+ *  Nu e pachet: nu apare pe /pachete, /servicii și în lista de prețuri de pe /contact; în formular e o opțiune (mai jos). */
 export const AI_TREAPTA_2 = {
   name: "Pregătire pentru asistenți AI & automatizări",
-  price: "de la €492 / lună",
+  price: "de la €588 / lună",
   delivery: "Lunar",
   includes: [
     "Firma, produsele și prețurile scrise astfel încât ChatGPT, Gemini și asistenții de cumpărături să le citească corect",

@@ -157,8 +157,8 @@ export const packagesEn: Record<PackageId, PackageEn> = {
     description:
       "We take over the ongoing management of your existing website: page updates keeping your design intact, researched SEO articles ready for approval, continuous performance and security monitoring, and full change tracking with quick restore.",
     includes: [
-      "Direct page updates and improvements while preserving your existing structure and design",
-      "Editorial workflow: research, writing, fact-checking, SEO, categories and drafts ready for approval",
+      "Up to 8 hours of changes a month: texts, prices, photos, products and new pages, keeping your existing structure and design",
+      "4 SEO articles a month, at least 1,000 words each: researched, written, fact-checked and ready for your approval",
       "Continuous technical monitoring: speed, errors, updates, scheduled tasks and caching",
       "Full change management: intervention log, before-and-after checks and quick restore when needed",
       "No 12-month lock-in: continue only as long as you see results",

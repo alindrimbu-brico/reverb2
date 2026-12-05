@@ -7,6 +7,7 @@ import WorkShots from "@/components/WorkShots";
 import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
 import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceLei, VAT_LABEL } from "@/lib/packages";
+import PriceBig from "@/components/PriceBig";
 import { liveProjectsRo } from "@/lib/liveProjects";
 
 // Trei lucrări reale arătate lângă prețuri; numele și adresele vin din lista unică de proiecte live.
@@ -235,7 +236,7 @@ export default function PachetePage() {
                   </div>
                   <h3 className="text-2xl font-medium text-white mb-2"><Linie>{pkg.name}</Linie></h3>
                   {/* Prețul și „+ TVA” nu se despart (spațiu care nu se rupe); plafonul în vw ține prețul pe ecran la zoom de text 200 %. */}
-                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1">{pkg.price}{"\u00a0"}<span className="whitespace-nowrap text-sm font-mono text-neutral-300">{VAT_LABEL}</span></div>
+                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1"><PriceBig price={pkg.price} vat={VAT_LABEL} /></div>
                   <div className="mb-4 text-[13px] text-neutral-400">{priceLei(pkg.price)}</div>
                   <p className="text-sm text-neutral-400 font-light leading-relaxed mb-6 border-b border-white/10 pb-6">
                     {pkg.description}
@@ -312,7 +313,7 @@ export default function PachetePage() {
                   </div>
                   <h3 className="text-2xl font-medium text-white mb-2"><Linie>{pkg.name}</Linie></h3>
                   {/* Prețul și „+ TVA” nu se despart (spațiu care nu se rupe); plafonul în vw ține prețul pe ecran la zoom de text 200 %. */}
-                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1">{pkg.price}{"\u00a0"}<span className="whitespace-nowrap text-sm font-mono text-neutral-300">{VAT_LABEL}</span></div>
+                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1"><PriceBig price={pkg.price} vat={VAT_LABEL} /></div>
                   <div className="mb-4 text-[13px] text-neutral-400">{priceLei(pkg.price)}</div>
                   <p className="text-sm text-neutral-400 font-light leading-relaxed mb-6 border-b border-white/10 pb-6">
                     {pkg.description}
@@ -391,7 +392,7 @@ export default function PachetePage() {
                     {pkg.delivery}
                   </div>
                   <h3 className="text-2xl font-medium text-white mb-2"><Linie>{pkg.name}</Linie></h3>
-                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1">{pkg.price}{"\u00a0"}<span className="whitespace-nowrap text-sm font-mono text-neutral-300">{VAT_LABEL}</span></div>
+                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1"><PriceBig price={pkg.price} vat={VAT_LABEL} /></div>
                   <div className="mb-4 text-[13px] text-neutral-400">{priceLei(pkg.price)}</div>
                   <p className="text-sm text-neutral-400 font-light leading-relaxed mb-6 border-b border-white/10 pb-6">
                     {pkg.description}

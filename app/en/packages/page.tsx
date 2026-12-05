@@ -8,6 +8,7 @@ import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
 import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceEn, priceLei } from "@/lib/packages";
 import { packagesEn, enPrice, enDelivery, VAT_LABEL_EN } from "@/lib/packagesEn";
+import PriceBig from "@/components/PriceBig";
 import { liveProjectsEn } from "@/lib/liveProjects";
 
 // Three real projects shown next to the prices; names and addresses come from the single list of live projects.
@@ -239,7 +240,7 @@ export default function PackagesPageEN() {
 
                       {/* The price and "+ VAT" stay together (no-break space). */}
                       <div className="text-2xl sm:text-3xl font-mono text-white mb-2 font-light">
-                        {enPrice(pkg.id)}{"\u00a0"}<span className="whitespace-nowrap text-sm text-neutral-300">{VAT_LABEL_EN}</span>
+                        <PriceBig price={enPrice(pkg.id)} vat={VAT_LABEL_EN} mono={false} />
                       </div>
                       <div className="mb-3 text-[13px] text-neutral-400">{priceLei(pkg.price, "en")}</div>
 
@@ -333,7 +334,7 @@ export default function PackagesPageEN() {
 
                       {/* The price and "+ VAT" stay together (no-break space). */}
                       <div className="text-2xl sm:text-3xl font-mono text-white mb-2 font-light">
-                        {enPrice(pkg.id)}{"\u00a0"}<span className="whitespace-nowrap text-sm text-neutral-300">{VAT_LABEL_EN}</span>
+                        <PriceBig price={enPrice(pkg.id)} vat={VAT_LABEL_EN} mono={false} />
                       </div>
                       <div className="mb-3 text-[13px] text-neutral-400">{priceLei(pkg.price, "en")}</div>
 
@@ -429,7 +430,7 @@ export default function PackagesPageEN() {
                       )}
 
                       <div className="text-2xl sm:text-3xl font-mono text-white mb-2 font-light">
-                        {enPrice(pkg.id)}{"\u00a0"}<span className="whitespace-nowrap text-sm text-neutral-300">{VAT_LABEL_EN}</span>
+                        <PriceBig price={enPrice(pkg.id)} vat={VAT_LABEL_EN} mono={false} />
                       </div>
                       <div className="mb-3 text-[13px] text-neutral-400">{priceLei(pkg.price, "en")}</div>
 

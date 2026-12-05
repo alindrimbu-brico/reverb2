@@ -15,6 +15,8 @@ interface SocialFooterLink {
 export default function Footer({ socialLinks = [] }: { socialLinks?: SocialFooterLink[] }) {
   const pathname = usePathname() || "";
   const isEn = pathname.startsWith("/en");
+  // Paginile ofertei AI nu pomenesc partenerul din Londra (Alin, 4 dec 2026; 5 dec: „zylaris fara pe ai”): fără coloana Partener.
+  const aiPage = /^\/(administrare-ai|en\/ai-management)\/?$/.test(pathname);
 
   const navInfo = {
     ro: [
@@ -185,6 +187,7 @@ export default function Footer({ socialLinks = [] }: { socialLinks?: SocialFoote
                 </div>
               </div>
 
+              {!aiPage && (
               <div className="space-y-3">
                 <div className="text-[13px] font-bold tracking-[0.14em] uppercase text-neutral-600 dark:text-neutral-500 border-b border-black/10 dark:border-white/10 pb-2">
                   {t.partner}
@@ -215,6 +218,7 @@ export default function Footer({ socialLinks = [] }: { socialLinks?: SocialFoote
                   </div>
                 </div>
               </div>
+              )}
             </div>
           </div>
         </div>

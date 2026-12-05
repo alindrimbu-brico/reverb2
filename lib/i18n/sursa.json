@@ -1035,17 +1035,17 @@
 "i": 130,
 "k": "text",
 "p": "/servicii",
-"t": "Modificări și pagini noi pe site, păstrând structura și designul existent",
+"t": "Până la 8 ore de modificări pe lună: texte, prețuri, poze, produse și pagini noi, păstrând structura și designul existent",
 "c": "",
-"key": "Modificări și pagini noi pe site, păstrând structura și designul existent"
+"key": "Până la # ore de modificări pe lună: texte, prețuri, poze, produse și pagini noi, păstrând structura și designul existent"
 },
 {
 "i": 131,
 "k": "text",
 "p": "/servicii",
-"t": "Articole SEO cercetate, redactate, verificate și pregătite pentru aprobarea ta",
+"t": "4 articole SEO pe lună, de cel puțin 1.000 de cuvinte: cercetate, redactate, verificate și pregătite pentru aprobarea ta",
 "c": "",
-"key": "Articole SEO cercetate, redactate, verificate și pregătite pentru aprobarea ta"
+"key": "# articole SEO pe lună, de cel puțin # de cuvinte: cercetate, redactate, verificate și pregătite pentru aprobarea ta"
 },
 {
 "i": 132,
@@ -4187,7 +4187,7 @@
 "i": 524,
 "k": "text",
 "p": "/contact",
-"t": "Pregătire pentru asistenți AI & automatizări — de la €492 / lună",
+"t": "Pregătire pentru asistenți AI & automatizări — de la €588 / lună",
 "c": "",
 "key": "Pregătire pentru asistenți AI & automatizări — de la €# / lună"
 },
