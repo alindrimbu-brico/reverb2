@@ -2,6 +2,6 @@
 // DICT_VERSION: limbile care au dicționar în public/i18n/ și hash-ul fișierului (intră în adresă, pentru cache).
 // LINES_OFF: limbile în care cel puțin un titlu are litere în afara atlasului „liniei care merge”; acolo titlurile sunt text simplu.
 
-export const DICT_VERSION: Record<string, string> = {"bg": "95bcd313", "cs": "9f46c7b7", "da": "95aff3d9", "de": "25629419", "el": "aed93263", "es": "071bbefe", "et": "9926f920", "fi": "e0220f74", "fr": "5b05df21", "ga": "4937143c", "hr": "98ba36c1", "hu": "6a42ae4b", "it": "4a5e4f4f", "lt": "bd249d89", "lv": "2e486cd7", "mt": "753d97db", "nl": "b38d593e", "pl": "6c25786a", "pt": "2b826a73", "sk": "aceab103", "sl": "c8e5758a", "sv": "fcd02a5c"};
+export const DICT_VERSION: Record<string, string> = {"bg": "0b512d0f", "cs": "2259fcf7", "da": "c1af4e52", "de": "02e1e460", "el": "44787d7d", "es": "cef78c0d", "et": "abc3da9c", "fi": "96b6a9a6", "fr": "a1464a9f", "ga": "7374c464", "hr": "0d7857fd", "hu": "69e9e4c2", "it": "064a120c", "lt": "a2dc1614", "lv": "e194e303", "mt": "2f84ddce", "nl": "b4eb199a", "pl": "17dac18b", "pt": "c4974c58", "sk": "ba8ecf68", "sl": "191f91c1", "sv": "e34bb60d"};
 
 export const LINES_OFF: string[] = ["bg", "cs", "el", "hr", "hu", "lt", "lv", "mt", "pl", "sk", "sl"];

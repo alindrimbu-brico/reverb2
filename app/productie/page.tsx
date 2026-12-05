@@ -68,6 +68,16 @@ const capabilities = [
       "Roll-Up, Pop-Up, mese de sampling și display-uri de raft POSM",
     ],
   },
+  {
+    num: "06",
+    tag: "SCULE & INSTRUMENTE",
+    title: "Scule de lucru cu logo-ul firmei",
+    items: [
+      "Șublere, rulete, truse și scule de atelier cu logo-ul firmei tale",
+      "Plăcuță printată UV pe cutia trusei, acolo unde capacul nu se printează direct",
+      "Machetă pe poza produsului real, apoi probă pe prima bucată",
+    ],
+  },
 ];
 
 const steps = [

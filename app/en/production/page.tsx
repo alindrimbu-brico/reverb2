@@ -68,6 +68,16 @@ const capabilities = [
       "Roll-Up, Pop-Up stands, sampling counters and POSM shelf displays",
     ],
   },
+  {
+    num: "06",
+    tag: "TOOLS & INSTRUMENTS",
+    title: "Work tools with your company logo",
+    items: [
+      "Calipers, tape measures, tool kits and workshop tools with your logo",
+      "UV-printed logo plate on the tool case, where the lid can't be printed directly",
+      "Mock-up on a photo of the real product, then a proof on the first piece",
+    ],
+  },
 ];
 
 const steps = [
