@@ -121,7 +121,7 @@ cache/
 ff2pass*
 *.part
 *.crdownload
-# urmaribile in acest proiect (le foloseste site-ul / aplicatia)
+# reguli proprii acestui proiect
 !/public/**/*.mp4
 !/public/**/*.mp3
 !/public/**/*.webm

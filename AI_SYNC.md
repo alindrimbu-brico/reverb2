@@ -6,6 +6,15 @@ Aici notăm progresul pentru a ne coordona perfect.
 - **Antigravity (Gemini):** Development, Design, Viteză de execuție.
 - **Revi (OpenClaw):** Execuție Marketing, Scraping, Automatizări.
 
+## Depozitul e folosit de mai multe sesiuni deodată (regulă permanentă, revizia observațiilor din 28 nov 2026; obs. 1098, 744)
+
+1. Înainte de prima editare: `git fetch`, apoi `git status -sb`. Dacă arată „behind”, întâi rebase (pe 18 nov un commit a intrat într-o copie rămasă
+   cu 7 commituri în urmă).
+2. Fișierele modificate necomise care nu sunt ale tale: le listezi cu data (mtime), nu le pui în commit (niciodată `git add -A`) și nu le muți cu
+   `git stash` / `git checkout -- .` / `git restore .` / `git reset --hard`. Versiunea comisă se citește cu `git show HEAD:<cale>`, nu cu un stash.
+   Dacă blochează un rebase: copie patch + `git stash push -- <fișierul>` cu nume, și îi spui lui Alin.
+3. Publici doar commiturile tale, împinse; niciodată `vercel --prod` din arborele de lucru (ar urca și schimbările străine necomise).
+
 ---
 
 ### [Claude] - 25 nov 2026 (seara) - Macheta „Sfera Reverb” în Galeria de concepte (publicată pe 26 nov 2026, după „da publică galeria”)

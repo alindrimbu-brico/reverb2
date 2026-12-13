@@ -1,0 +1,1003 @@
+# -*- coding: utf-8 -*-
+"""Reverb Studio — postările (text / grafic) ale mărcilor, de la idee la dovada publicării.
+
+Planul: docs\\designs\\studio_instrument_2026-11-12\\design_v2_decizii.md. Modulul e chemat din ciclul lucrătorului
+(`studio_muzica.py lucreaza`, sarcina Windows `bricolando-reverb-muzica`): aceeași coadă, același job lung.
+Catalogul C:\\Users\\alind\\reverb\\studio-postari\\catalog.json e scris DOAR de acest fișier.
+
+Linia de comandă (folosită de rutina Claude `studio-publica` și la probe):
+  py -3 -X utf8 scripts\\studio_postari.py lista
+  py -3 -X utf8 scripts\\studio_postari.py creeaza <marca> <text|grafic> <retea,retea> "ideea"      (probă locală, fără releu)
+  py -3 -X utf8 scripts\\studio_postari.py scadente                    rândurile de publicat acum (JSON); scrie semnul de viață al rutinei
+  py -3 -X utf8 scripts\\studio_postari.py incep <id> <retea>          ÎNAINTE de primul clic în browser
+  py -3 -X utf8 scripts\\studio_postari.py dovada <id> <retea> --url URL [--programata "AAAA-LL-ZZ HH:MM"]
+  py -3 -X utf8 scripts\\studio_postari.py dovada <id> <retea> --esec "motiv"
+"""
+import base64
+import csv
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import secrets
+import shutil
+import subprocess
+import sys
+import time
+import urllib.request
+from contextlib import contextmanager
+from pathlib import Path
+
+RAD = Path(os.environ.get("STUDIO_POSTARI_RAD", r"C:\Users\alind\reverb\studio-postari"))
+CATALOG = RAD / "catalog.json"
+MARCI = RAD / "marci.json"
+POSTARI = RAD / "postari"
+PUBLICARE = RAD / "publicare"
+LACAT = RAD / "catalog.lock"
+OPRIT = RAD / "OPRIT"
+JURNAL_PUB = RAD / "jurnal_publicari.csv"
+RUTINA_VIU = RAD / "rutina_viu.txt"
+GOL = RAD / "_gol"                                   # cwd pentru `claude -p`: fără CLAUDE.md, fără proiect
+SCRIPTS = Path(__file__).resolve().parent
+SABLON = SCRIPTS / "studio_sabloane" / "postare.html"
+GEMINI_KEYS = Path(r"C:\Users\alind\bricolando-price-agent\gemini_keys.json")
+HERMES = os.path.join(os.environ.get("LOCALAPPDATA", ""), "hermes", "bin", "hermes.cmd")
+MODEL_TEXT = "claude-fable-5-2"
+MODEL_REZERVA = "gemini-3.8-flash"
+MODEL_IMAGINE = "gemini-3-pro-image"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ReverbStudio/1.0"}
+
+STARI = ("in_lucru", "previzualizare", "aprobata", "programata", "publicata", "publicata_partial", "esuata", "respinsa")
+PERMIS = {
+    "post_refa": {"previzualizare", "esuata"},
+    "post_text": {"previzualizare"},
+    "post_publica": {"previzualizare"},
+    "post_reincearca": {"esuata", "publicata_partial"},
+    "post_respinge": {"in_lucru", "previzualizare", "aprobata", "programata", "publicata_partial", "esuata"},
+}
+SCURTE = {"post_text", "post_publica", "post_reincearca", "post_respinge", "post_oprire", "post_pornire"}
+LUNGI_MIN = {"post_creeaza": 15, "post_refa": 15}
+ACTIUNI = SCURTE | set(LUNGI_MIN)
+TERMEN_S = {"post_publica": 2 * 3600, "post_reincearca": 2 * 3600}      # restul: 7 zile (ideile așteaptă laptopul)
+TERMEN_IMPLICIT_S = 7 * 24 * 3600
+ID_GENERAL = "s-000000000000"                       # ținta comenzilor de oprire / pornire
+RE_POSTARE = re.compile(r"^s-[0-9a-f]{12}$")
+RE_CAND = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$")
+RE_URL = re.compile(r"https?://[^\s<>\"')]+", re.I)
+DOMENII_DOVADA = {
+    "facebook": ("facebook.com", "fb.com", "business.facebook.com"), "instagram": ("instagram.com",), "pinterest": ("pinterest.com", "pin.it"),
+    "x": ("x.com", "twitter.com"), "tiktok": ("tiktok.com",), "youtube": ("youtube.com", "youtu.be"),
+}
+PROGRAMARE_NATIVA = {"facebook", "instagram", "pinterest", "x", "youtube"}   # rețeaua publică singură la oră, cu laptopul închis
+PLAFON_IMAGINI_ZI = 12
+RUTINA_ABSENTA_S = 3 * 3600
+
+
+class Refuz(Exception):
+    """Comanda nu se execută; motivul ajunge la Alin, în Studio."""
+
+
+def acum():
+    return dt.datetime.now().astimezone().isoformat(timespec="seconds")
+
+
+def jurnal(msg):
+    linie = f"{dt.datetime.now():%Y-%m-%d %H:%M:%S} [postari] {msg}"
+    print(linie)
+    try:
+        RAD.mkdir(parents=True, exist_ok=True)
+        with open(RAD / "jurnal.log", "a", encoding="utf-8") as f:
+            f.write(linie + "\n")
+    except Exception:
+        pass
+
+
+def _txt(v, n):
+    return str(v or "").replace("\x00", "").strip()[:n]
+
+
+# ── catalogul ─────────────────────────────────────────────────────────────────────────────────────────────────
+@contextmanager
+def lacat(timp=60):
+    RAD.mkdir(parents=True, exist_ok=True)
+    t0 = time.time()
+    while True:
+        try:
+            fd = os.open(str(LACAT), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode())
+            os.close(fd)
+            break
+        except FileExistsError:
+            try:
+                if time.time() - LACAT.stat().st_mtime > 120:      # lacăt părăsit (aici nu se face rețea sub lacăt)
+                    LACAT.unlink(missing_ok=True)
+                    continue
+            except FileNotFoundError:
+                continue
+            if time.time() - t0 > timp:
+                raise RuntimeError("catalogul postărilor e blocat de alt proces")
+            time.sleep(0.2)
+    try:
+        yield
+    finally:
+        LACAT.unlink(missing_ok=True)
+
+
+def citeste_catalog():
+    if not CATALOG.exists():
+        return {"v": 1, "postari": {}, "erori": [], "imagini_zi": {}}
+    cat = json.loads(CATALOG.read_text(encoding="utf-8"))
+    cat.setdefault("postari", {})
+    cat.setdefault("erori", [])
+    cat.setdefault("imagini_zi", {})
+    return cat
+
+
+def scrie_catalog(cat):
+    tmp = CATALOG.with_suffix(".tmp")
+    tmp.write_text(json.dumps(cat, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(tmp, CATALOG)
+
+
+@contextmanager
+def catalog_rw():
+    with lacat():
+        cat = citeste_catalog()
+        yield cat
+        scrie_catalog(cat)
+
+
+def registru():
+    return json.loads(MARCI.read_text(encoding="utf-8"))
+
+
+def marca(reg, mid):
+    m = reg["marci"].get(mid)
+    if not m:
+        raise Refuz(f"marcă necunoscută: {mid[:30]}")
+    if not m.get("activ"):
+        raise Refuz(f"marca {m.get('nume', mid)} e {m.get('motiv', 'în pregătire')}")
+    return m
+
+
+def tipuri_active(m):
+    return m.get("tipuri_active", ["text", "grafic"])
+
+
+def dir_postare(pid):
+    if not RE_POSTARE.match(pid):
+        raise Refuz("id de postare invalid")
+    d = POSTARI / pid
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def istoric(p, ce):
+    p.setdefault("istoric", []).append({"la": acum(), "ce": ce[:200]})
+    p["istoric"] = p["istoric"][-30:]
+    p["actualizat_la"] = acum()
+
+
+# ── validarea comenzilor ──────────────────────────────────────────────────────────────────────────────────────
+def valideaza(cmd):
+    """Comandă de postare deja trecută prin verificarea semnăturii (studio_muzica.valideaza)."""
+    act, pid, date = cmd.get("actiune"), str(cmd.get("piesa", "")), cmd.get("date") or {}
+    if act not in ACTIUNI:
+        raise Refuz(f"acțiune necunoscută: {str(act)[:30]}")
+    if not RE_POSTARE.match(pid):
+        raise Refuz("id de postare invalid")
+    if not isinstance(date, dict):
+        raise Refuz("date invalide")
+    try:
+        varsta = time.time() - int(cmd.get("ts", 0))
+    except (TypeError, ValueError):
+        raise Refuz("comandă fără marcă de timp")
+    if varsta > TERMEN_S.get(act, TERMEN_IMPLICIT_S):
+        raise Refuz("comanda a expirat înainte să ajungă la laptop; apasă din nou")
+    if act == "post_creeaza":
+        reg = registru()
+        m = marca(reg, _txt(date.get("marca"), 30))
+        tip = _txt(date.get("tip"), 10)
+        if tip not in tipuri_active(m):
+            raise Refuz(f"tipul „{tip}” nu e pornit încă pentru {m['nume']}")
+        retele = [r for r in (date.get("retele") or []) if isinstance(r, str)]
+        permise = [r for r in m.get("retele_active", []) if r in reg["tipuri_retea"].get(tip, [])]
+        if not retele or any(r not in permise for r in retele):
+            raise Refuz(f"rețele nepotrivite pentru o postare de tip {tip}: alege dintre {', '.join(permise) or 'niciuna'}")
+        if len(_txt(date.get("ideea"), 1500)) < 8:
+            raise Refuz("scrie ideea postării (măcar câteva cuvinte)")
+        cand = _txt(date.get("cand"), 20) or "cat_mai_repede"
+        if cand != "cat_mai_repede" and not RE_CAND.match(cand):
+            raise Refuz("ora aleasă nu e validă")
+    if act == "post_text" and (not _txt(date.get("retea"), 20) or not _txt(date.get("text"), 4000)):
+        raise Refuz("textul e gol")
+    if act == "post_publica" and not re.fullmatch(r"[0-9a-f]{64}", str(date.get("hash", ""))):
+        raise Refuz("lipsește amprenta previzualizării; reîncarcă pagina și apasă din nou")
+    return cmd
+
+
+def verifica_tranzitie(p, act):
+    if p["stare"] not in PERMIS.get(act, set()):
+        raise Refuz(f"„{act.replace('post_', '')}” nu se poate din starea „{p['stare']}”")
+    if p.get("lucru"):
+        raise Refuz("postarea e în lucru; așteaptă să termine")
+
+
+# ── verificatorul de text ─────────────────────────────────────────────────────────────────────────────────────
+def _fara_diacritice(s):
+    return s.lower().translate(str.maketrans("ăâîșşțţ", "aaisstt"))
+
+
+def probleme_text(reg, m, retea, text, hashtaguri, titlu=""):
+    lim = reg["limite_retea"].get(retea, {"text": 900, "hashtaguri": 3})
+    pr, plat = [], _fara_diacritice(text + " " + titlu)
+    if not text.strip():
+        pr.append("textul e gol")
+    if len(text) > lim["text"]:
+        pr.append(f"textul are {len(text)} caractere, limita e {lim['text']}")
+    if len(hashtaguri) > lim.get("hashtaguri", 3):
+        pr.append(f"{len(hashtaguri)} hashtaguri, limita e {lim.get('hashtaguri', 3)}")
+    if "titlu" in lim and len(titlu) > lim["titlu"]:
+        pr.append(f"titlul are {len(titlu)} caractere, limita e {lim['titlu']}")
+    for cuv in m.get("interzis", []):
+        if _fara_diacritice(cuv) in plat:
+            pr.append(f"conține „{cuv}” (interzis pentru {m['nume']})")
+    for cuv in m.get("marci_excluse", []):
+        if re.search(r"\b" + re.escape(_fara_diacritice(cuv)) + r"\b", plat):
+            pr.append(f"pomenește marca exclusă „{cuv}”")
+    azi = dt.date.today()
+    if dt.date(azi.year, 2, 1) <= azi < dt.date(azi.year, 11, 15) and re.search(r"\bcraciun|\bmos craciun|\bcolind", plat):
+        pr.append("temă de Crăciun înainte de 15 noiembrie")
+    if re.search(r"\b\d+\s*(buc|bucati)\b.{0,12}\bstoc\b|\bstoc\b.{0,12}\b\d+\s*(buc|bucati)\b", plat):
+        pr.append("cifră de stoc în text")
+    if re.search(r"\b(boost|promoveaza postarea)\b", plat):
+        pr.append("îndemn la promovare plătită")
+    return pr
+
+
+# ── motorul de text ───────────────────────────────────────────────────────────────────────────────────────────
+def _claude_exe():
+    return shutil.which("claude") or str(Path.home() / ".local" / "bin" / "claude.exe")
+
+
+def _json_din(text):
+    t = text.strip()
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
+    a, b = t.find("{"), t.rfind("}")
+    if a < 0 or b <= a:
+        raise ValueError("răspunsul nu conține JSON")
+    return json.loads(t[a:b + 1])
+
+
+def _claude(sistem, cerere, timp=240):
+    GOL.mkdir(parents=True, exist_ok=True)
+    r = subprocess.run([_claude_exe(), "-p", "--model", MODEL_TEXT, "--tools", "", "--disable-slash-commands", "--strict-mcp-config",
+                        "--setting-sources", "", "--system-prompt", sistem, "--output-format", "json"],
+                       input=cerere, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timp, cwd=str(GOL),
+                       creationflags=0x08000000)
+    try:
+        inv = json.loads(r.stdout)
+    except Exception:
+        raise RuntimeError(f"claude: ieșire neașteptată ({(r.stdout or r.stderr)[:160]})")
+    if inv.get("is_error"):
+        raise RuntimeError(f"claude: {str(inv.get('result'))[:160]}")
+    return _json_din(str(inv.get("result", ""))), "claude " + ", ".join(k for k in (inv.get("modelUsage") or {}) if "haiku" not in k)
+
+
+def _gemini(sistem, cerere, timp=120):
+    k = json.loads(GEMINI_KEYS.read_text(encoding="utf-8"))["GEMINI_API_KEY"]
+    corp = {"systemInstruction": {"parts": [{"text": sistem}]}, "contents": [{"parts": [{"text": cerere}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_REZERVA}:generateContent",
+                                 data=json.dumps(corp).encode(), headers={"x-goog-api-key": k, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=timp) as r:
+        d = json.loads(r.read())
+    return _json_din(d["candidates"][0]["content"]["parts"][0]["text"]), "gemini " + MODEL_REZERVA
+
+
+def compune_text(reg, m, tip, retele, ideea, observatie="", anterior=None, probleme=None, fapte=None):
+    lim = reg["limite_retea"]
+    reguli_retea = "\n".join(
+        f"- {r}: text de cel mult {lim[r]['text']} caractere, cel mult {lim[r].get('hashtaguri', 3)} hashtaguri"
+        + (f", plus «titlu» de cel mult {lim[r]['titlu']} caractere" if "titlu" in lim[r] else "") for r in retele)
+    sistem = (
+        f"Ești redactorul de social media al mărcii {m['nume']} ({m['site']}). Scrii în română, cu diacritice corecte.\n"
+        "Vocea mărcii:\n- " + "\n- ".join(m.get("voce", [])) + "\n"
+        "Reguli fixe: nu pomeni numele firmei din spatele magazinului; fără cifre de stoc; fără prețuri sau reduceri care nu apar în idee; "
+        "fără emoji în lanț (cel mult unul pe text, deloc pe grafică); nu inventa caracteristici tehnice care nu sunt în idee sau în datele produsului; "
+        "despre un produs afirmi DOAR ce scrie în «Datele de pe pagina produsului» (când există); dacă ideea lui Alin contrazice pagina (de exemplu cum se folosește), urmezi pagina; "
+        "fără promisiuni absolute («uniform», «perfect», «tot ce îți trebuie», «fără efort»): spui ce face, nu cât de minunat; "
+        "un sfat practic îl dai doar dacă e sigur și general acceptat; dacă nu ești sigur de un detaliu tehnic (de exemplu cum se păstrează acumulatorii), îl formulezi prudent sau îl lași afară; "
+        f"nu folosi cuvintele: {', '.join(m.get('interzis', []))}; nu pomeni mărcile: {', '.join(m.get('marci_excluse', []))}.\n"
+        "Fiecare rețea primește textul ei, adaptat (nu același text copiat). Linkul spre site îl pui o singură dată, la final, dacă ideea conține unul; altfel pui "
+        f"{m['site']}.\nRăspunzi DOAR cu un obiect JSON, fără text în jur.")
+    cerere = (
+        f"Ideea lui Alin pentru postare:\n{ideea}\n\nTipul postării: {tip}. Rețele:\n{reguli_retea}\n\n"
+        "Întoarce JSON cu exact această formă:\n"
+        '{"sus": "eticheta mică de deasupra titlului, 2–4 cuvinte, max 28 de caractere",\n'
+        ' "titlu_grafic": "titlul de pe imagine, max 55 de caractere, fără punct la final",\n'
+        ' "subtitlu_grafic": "o propoziție sub titlu, max 110 caractere",\n'
+        ' "indemn": "textul butonului, max 24 de caractere",\n'
+        ' "prompt_imagine_en": "descriere în engleză, 1–2 fraze, a unei fotografii de fundal simple: cel mult 3–4 obiecte obișnuite, fără unelte electrice, acumulatori, cabluri sau etichete (ies strâmb), fără text, fără oameni",\n'
+        ' "retele": {"<retea>": {"text": "...", "hashtaguri": ["#..."], "titlu": "doar unde se cere"}}}\n')
+    if fapte:
+        cerere += ("\nDatele de pe pagina produsului (singura sursă de fapte despre produs; nu adăuga nimic peste ele):\n"
+                   + json.dumps({k: v for k, v in fapte.items() if k != "in_stoc"}, ensure_ascii=False, indent=1) + "\n")
+    if observatie:
+        cerere += f"\nObservația lui Alin la varianta anterioară (ține cont de ea): {observatie}\n"
+    if anterior:
+        cerere += f"\nVarianta anterioară, de îmbunătățit:\n{json.dumps(anterior, ensure_ascii=False)[:3000]}\n"
+    if probleme:
+        cerere += "\nVarianta ta de dinainte a fost respinsă de verificator pentru:\n- " + "\n- ".join(probleme) + "\nCorectează exact acestea.\n"
+    try:
+        return _claude(sistem, cerere)
+    except Exception as e:
+        jurnal(f"claude n-a răspuns ({str(e)[:140]}); trec pe rezerva Gemini")
+        return _gemini(sistem, cerere)
+
+
+def normalizeaza_text(reg, m, retele, d):
+    texte = {}
+    for r in retele:
+        x = (d.get("retele") or {}).get(r) or {}
+        hs = [h if h.startswith("#") else "#" + h for h in (x.get("hashtaguri") or []) if isinstance(h, str) and h.strip()]
+        hs = [re.sub(r"[^\w#ăâîșțĂÂÎȘȚ]", "", h) for h in hs][: reg["limite_retea"].get(r, {}).get("hashtaguri", 3)]
+        texte[r] = {"text": _txt(x.get("text"), 4000), "hashtaguri": hs, "titlu": _txt(x.get("titlu"), 120)}
+    grafica = {"sus": _txt(d.get("sus"), 32), "titlu": _txt(d.get("titlu_grafic"), 70).rstrip("."), "subtitlu": _txt(d.get("subtitlu_grafic"), 130),
+               "indemn": _txt(d.get("indemn"), 28) or "Vezi pe site", "prompt_imagine_en": _txt(d.get("prompt_imagine_en"), 700)}
+    return texte, grafica
+
+
+def toate_problemele(reg, m, texte, grafica, tip):
+    pr = []
+    for r, x in texte.items():
+        pr += [f"{r}: {p}" for p in probleme_text(reg, m, r, x["text"], x["hashtaguri"], x.get("titlu", ""))]
+    if tip == "grafic":
+        if not grafica["titlu"]:
+            pr.append("grafic: lipsește titlul")
+        pr += [f"grafic: {p}" for p in probleme_text(reg, m, "facebook", grafica["titlu"] + " " + grafica["subtitlu"], [])
+               if "caractere" not in p and "gol" not in p]
+    return pr
+
+
+# ── motorul grafic ────────────────────────────────────────────────────────────────────────────────────────────
+def _descarca(url, cale, timp=40):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timp) as r:
+        date = r.read(12_000_000)
+    cale.write_bytes(date)
+    return len(date)
+
+
+def _meta(pagina, cheie):
+    g = re.search(r'<meta[^>]+(?:property|name)=["\']' + re.escape(cheie) + r'["\'][^>]+content=["\']([^"\']*)', pagina) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+(?:property|name)=["\']' + re.escape(cheie) + r'["\']', pagina)
+    return html.unescape(g.group(1)).strip() if g else ""
+
+
+def fapte_produs(m, ideea):
+    """Ce scrie magazinul despre produsul din idee (titlu, descriere, descrierea scurtă din magazin). Singura sursă de fapte pentru text."""
+    for url in RE_URL.findall(ideea):
+        url = url.rstrip(".,;")
+        gazda = re.sub(r"^www\.", "", url.split("/")[2].lower())
+        if gazda not in m.get("domenii_produse", []):
+            continue
+        fapte = {"url": url}
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                pagina = r.read(600_000).decode("utf-8", "replace")
+            fapte["titlu"] = _meta(pagina, "og:title")[:200]
+            fapte["descriere"] = (_meta(pagina, "og:description") or _meta(pagina, "description"))[:500]
+        except Exception as e:
+            jurnal(f"pagina produsului n-a putut fi citită ({url[:80]}): {str(e)[:100]}")
+        try:
+            slug = [s for s in url.split("?")[0].split("/") if s][-1]
+            req = urllib.request.Request(f"https://{url.split('/')[2]}/wp-json/wc/store/v1/products?slug={slug}", headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                lista = json.loads(r.read(400_000))
+            if lista:
+                x = lista[0]
+                curat = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+                fapte["nume"] = curat(x.get("name"))[:200]
+                fapte["descriere_scurta"] = curat(x.get("short_description"))[:900]
+                fapte["in_stoc"] = bool(x.get("is_in_stock"))
+        except Exception:
+            pass
+        if len(fapte) > 1:
+            return fapte
+    return None
+
+
+def poza_produs(m, ideea, d):
+    """Dacă ideea conține un link spre un produs al mărcii, ia poza principală a paginii (og:image)."""
+    for url in RE_URL.findall(ideea):
+        gazda = re.sub(r"^www\.", "", url.split("/")[2].lower())
+        if gazda not in m.get("domenii_produse", []):
+            continue
+        try:
+            req = urllib.request.Request(url.rstrip(".,;"), headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                pagina = r.read(600_000).decode("utf-8", "replace")
+            g = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', pagina) or \
+                re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', pagina)
+            if not g or re.sub(r"^www\.", "", g.group(1).split("/")[2].lower()) not in m.get("domenii_produse", []):
+                continue
+            ext = ".png" if g.group(1).lower().split("?")[0].endswith(".png") else ".jpg"
+            cale = d / ("fond_produs" + ext)
+            if _descarca(html.unescape(g.group(1)), cale) > 5000:
+                return cale
+        except Exception as e:
+            jurnal(f"poza produsului n-a putut fi luată ({url[:80]}): {str(e)[:100]}")
+    return None
+
+
+def imagine_generata(prompt_en, d):
+    raise RuntimeError(
+        "OPRIT (Alin, 4 dec 2026): API-ul de imagini Google este dezactivat (0 bani extra). "
+        "Generează imaginea direct în Google Flow / aplicația Gemini (Google AI Ultra)."
+    )
+    k = json.loads(GEMINI_KEYS.read_text(encoding="utf-8"))["GEMINI_API_KEY"]
+    prompt = (f"{prompt_en}. Natural light, realistic photograph, shallow depth of field, calm composition with empty space, at most four simple objects. "
+              "No text, no letters, no numbers, no logos, no labels, no watermark, no brand names, no visible faces, no power cables, no chargers, "
+              "no battery packs, no screens, no hands. Plain unbranded objects with correct real-world shapes.")
+    corp = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "4:5"}}}
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL_IMAGINE}:generateContent",
+                                 data=json.dumps(corp).encode(), headers={"x-goog-api-key": k, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        rasp = json.loads(r.read())
+    for c in rasp.get("candidates", []):
+        for part in c.get("content", {}).get("parts", []):
+            if "inlineData" in part:
+                ext = ".png" if "png" in part["inlineData"].get("mimeType", "") else ".jpg"
+                cale = d / ("fond_generat" + ext)
+                cale.write_bytes(base64.b64decode(part["inlineData"]["data"]))
+                return cale
+    raise RuntimeError("generatorul de imagini n-a întors nicio imagine")
+
+
+def _fonturi_css(tema):
+    css = []
+    for cheie, cale in (tema.get("fonturi") or {}).items():
+        fam, _, gros = cheie.partition(":")
+        if Path(cale).exists():
+            css.append(f'@font-face {{ font-family: "{fam}"; font-weight: {gros or 400}; src: url("{Path(cale).as_uri()}"); }}')
+    return "\n".join(css)
+
+
+def _sigla_html(m):
+    cale = m.get("sigla")
+    if cale and Path(cale).exists():
+        if cale.lower().endswith(".svg"):
+            svg = Path(cale).read_text(encoding="utf-8")
+            return svg[svg.find("<svg"):]
+        return f'<img src="{Path(cale).as_uri()}" alt="">'
+    return f"<span>{html.escape(m.get('semnatura') or m['nume'])}</span>"
+
+
+def pagina_grafica(m, grafica, w, h, fond, fel_fond, eticheta_ai):
+    tema = m["tema"]
+    lat = w > h
+    n = len(grafica["titlu"])
+    marime = (5.0 if n <= 30 else 4.3 if n <= 46 else 3.7) if lat else (8.4 if n <= 28 else 7.2 if n <= 44 else 6.2)
+    clase = ("lat " if lat else "") + ("doar-text" if not fond else "")
+    inloc = {
+        "FONTURI": _fonturi_css(tema), "FOND": tema["fond"], "FOND_2": tema.get("fond_2", tema["fond"]), "HARTIE": tema.get("hartie", "#FFFFFF"),
+        "TEXT_PE_FOND": tema["text_pe_fond"], "TEXT_2_PE_FOND": tema.get("text_2_pe_fond", tema["text_pe_fond"]),
+        "ACCENT": tema["accent"], "TEXT_PE_ACCENT": tema.get("text_pe_accent", "#FFFFFF"),
+        "RAZA": str(tema.get("raza_px", 12)), "RAZA_BUTON": str(tema.get("raza_buton_px", 6)),
+        "LATIME": str(w), "INALTIME": str(h), "FONT_TEXT": tema["font_text"], "FONT_TITLU": tema["font_titlu"], "MARIME_TITLU": str(marime),
+        "POZA_CSS": f'url("{fond.as_uri()}")' if fond else "none", "CLASE": clase.strip(),
+        "CLASA_POZA": "fara" if not fond else ("produs" if fel_fond == "produs" else ""),
+        "ETICHETA_AI": '<span class="eticheta-ai">generat cu AI</span>' if eticheta_ai else "",
+        "SUS": html.escape(grafica["sus"]), "TITLU": html.escape(grafica["titlu"]), "SUBTITLU": html.escape(grafica["subtitlu"]),
+        "INDEMN": html.escape(grafica["indemn"]), "SIGLA": _sigla_html(m),
+    }
+    t = SABLON.read_text(encoding="utf-8")
+    for k, v in inloc.items():
+        t = t.replace("{{" + k + "}}", v)
+    rest = re.findall(r"\{\{[A-Z_0-9]+\}\}", t)
+    if rest:
+        raise RuntimeError(f"șablonul are câmpuri necompletate: {rest[:4]}")
+    return t
+
+
+def randeaza(m, reg, retele, grafica, d, fond, fel_fond, eticheta_ai):
+    """Un fișier pe fiecare format distinct cerut de rețele. Întoarce {"1080x1350": cale, …} și {retea: format}."""
+    from playwright.sync_api import sync_playwright
+    marimi, pe_retea = {}, {}
+    for r in retele:
+        w, h = reg["formate"].get(r, [1080, 1350])
+        pe_retea[r] = f"{w}x{h}"
+        marimi[f"{w}x{h}"] = (w, h)
+    fisiere = {}
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        try:
+            for cheie, (w, h) in marimi.items():
+                pg = br.new_page(viewport={"width": w, "height": h}, device_scale_factor=1)
+                sursa = d / f"g_{cheie}.html"
+                sursa.write_text(pagina_grafica(m, grafica, w, h, fond, fel_fond, eticheta_ai), encoding="utf-8")
+                pg.goto(sursa.as_uri(), wait_until="load")
+                pg.evaluate("() => document.fonts.ready")
+                pg.wait_for_timeout(300)
+                peste = pg.evaluate("""() => { const p = document.querySelector('.panou'), b = document.body;
+                    const ies = [...document.querySelectorAll('.sus, h1, p.sub, .indemn, .sigla')].filter(e => { const r = e.getBoundingClientRect();
+                        return r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || r.left < -1; }).map(e => e.className || e.tagName);
+                    const poza = document.querySelector('.poza').getBoundingClientRect();
+                    return {ies, poza_h: Math.round(poza.height), panou_h: Math.round(p.getBoundingClientRect().height), fonturi: [...document.fonts].filter(f => f.status === 'loaded').length}; }""")
+                if peste["ies"]:
+                    raise Refuz(f"textul nu încape pe grafica {cheie} ({', '.join(peste['ies'])}); scurtează titlul sau subtitlul")
+                if fond and peste["poza_h"] < h * 0.22 and w <= h:
+                    raise Refuz(f"textul ocupă prea mult din grafica {cheie}; scurtează titlul sau subtitlul")
+                out = d / f"g_{cheie}.jpg"
+                pg.screenshot(path=str(out), type="jpeg", quality=90)
+                pg.close()
+                fisiere[cheie] = out
+        finally:
+            br.close()
+    return fisiere, pe_retea
+
+
+# ── amprenta, previzualizările ────────────────────────────────────────────────────────────────────────────────
+def amprenta(p):
+    h = hashlib.sha256()
+    h.update(json.dumps(p.get("texte", {}), ensure_ascii=False, sort_keys=True).encode())
+    for cheie in sorted(p.get("fisiere", {})):
+        try:
+            h.update(cheie.encode() + hashlib.sha256(Path(p["fisiere"][cheie]).read_bytes()).digest())
+        except Exception:
+            h.update(b"lipsa")
+    return h.hexdigest()
+
+
+def _muzica():
+    sys.path.insert(0, str(SCRIPTS))
+    import studio_muzica                      # noqa: E402  (urcarea și ștergerea previzualizărilor, aceeași cale ca la muzică)
+    return studio_muzica
+
+
+def sterge_previzualizari(p):
+    sm = _muzica()
+    for nume in (p.get("previzualizari") or {}).values():
+        try:
+            sm.sterge_media(nume)
+        except Exception:
+            pass
+    p["previzualizari"] = {}
+
+
+# ── crearea (jobul lung) ──────────────────────────────────────────────────────────────────────────────────────
+def genereaza(p, observatie="", pas=lambda s: None):
+    reg = registru()
+    m = marca(reg, p["marca"])
+    d = dir_postare(p["id"])
+    pas("citesc pagina produsului")
+    fapte = fapte_produs(m, p["ideea"])
+    pas("scriu textul")
+    anterior = {"retele": p.get("texte"), "grafica": p.get("grafica")} if observatie and p.get("texte") else None
+    probleme, sursa = None, ""
+    for incercare in range(3):
+        brut, sursa = compune_text(reg, m, p["tip"], p["retele"], p["ideea"], observatie, anterior, probleme, fapte)
+        texte, grafica = normalizeaza_text(reg, m, p["retele"], brut)
+        probleme = toate_problemele(reg, m, texte, grafica, p["tip"])
+        if not probleme:
+            break
+        jurnal(f"{p['id']}: verificatorul a respins încercarea {incercare + 1}: {probleme[:3]}")
+    else:
+        raise Refuz("textul n-a trecut verificarea după 3 încercări: " + "; ".join(probleme[:3]))
+    fisiere, pe_retea, fel_fond, eticheta_ai = {}, {}, "", False
+    if p["tip"] == "grafic":
+        pas("caut imaginea")
+        fond = poza_produs(m, p["ideea"], d)
+        fel_fond = "produs" if fond else ""
+        if not fond and grafica["prompt_imagine_en"]:
+            zi = dt.date.today().isoformat()
+            with catalog_rw() as cat:
+                facute = cat["imagini_zi"].get(zi, 0)
+                cat["imagini_zi"] = {zi: facute + (1 if facute < PLAFON_IMAGINI_ZI else 0)}
+            if facute < PLAFON_IMAGINI_ZI:
+                try:
+                    pas("generez imaginea de fundal")
+                    fond, fel_fond, eticheta_ai = imagine_generata(grafica["prompt_imagine_en"], d), "generat", True
+                except Exception as e:
+                    jurnal(f"{p['id']}: imaginea generată a eșuat ({str(e)[:120]}); fac grafica doar din temă")
+            else:
+                jurnal(f"{p['id']}: plafonul zilnic de imagini generate ({PLAFON_IMAGINI_ZI}) e atins; fac grafica doar din temă")
+        pas("fac grafica")
+        for scurtare in range(3):
+            try:
+                cai, pe_retea = randeaza(m, reg, p["retele"], grafica, d, fond, fel_fond, eticheta_ai)
+                break
+            except Refuz as e:
+                if scurtare == 2:
+                    raise
+                jurnal(f"{p['id']}: {e}; cer un text mai scurt")
+                brut, sursa = compune_text(reg, m, p["tip"], p["retele"], p["ideea"], observatie,
+                                           {"grafica": grafica}, [str(e), "titlul de pe imagine să aibă cel mult 40 de caractere, subtitlul cel mult 80"], fapte)
+                texte2, grafica = normalizeaza_text(reg, m, p["retele"], brut)
+                if not toate_problemele(reg, m, texte2, grafica, p["tip"]):
+                    texte = texte2
+        fisiere = {k: str(v) for k, v in cai.items()}
+    pas("urc previzualizarea")
+    sm = _muzica()
+    previzualizari = {cheie: sm.urca_media(cale, "jpg") for cheie, cale in fisiere.items()}
+    return {"texte": texte, "grafica": grafica, "fisiere": fisiere, "format_retea": pe_retea, "previzualizari": previzualizari,
+            "fond": fel_fond or "tema", "eticheta_ai": eticheta_ai, "motor_text": sursa,
+            "fapte_produs": {k: fapte.get(k) for k in ("url", "titlu", "nume")} if fapte else None}
+
+
+def executa_lunga(cmd, pas=lambda s: None):
+    act, pid, date = cmd["actiune"], cmd["piesa"], cmd.get("date") or {}
+    with catalog_rw() as cat:
+        if act == "post_creeaza":
+            if pid in cat["postari"]:
+                raise Refuz("postarea există deja")
+            p = {"id": pid, "marca": _txt(date.get("marca"), 30), "tip": _txt(date.get("tip"), 10),
+                 "retele": [r for r in date.get("retele", []) if isinstance(r, str)][:6], "ideea": _txt(date.get("ideea"), 1500),
+                 "cand": _txt(date.get("cand"), 20) or "cat_mai_repede", "stare": "in_lucru", "eroare": None, "dovezi": {}, "creat_la": acum()}
+            cat["postari"][pid] = p
+        else:
+            p = cat["postari"].get(pid)
+            if not p:
+                raise Refuz("postarea nu există")
+            verifica_tranzitie(p, act)
+            p["stare"] = "in_lucru"
+        p["lucru"] = {"actiune": act, "de_la": acum()}
+        istoric(p, act.replace("post_", ""))
+        copie = dict(p)
+    try:
+        rez = genereaza(copie, _txt(date.get("observatie"), 600) if act == "post_refa" else "", pas)
+    except Exception as e:
+        with catalog_rw() as cat:
+            p = cat["postari"][pid]
+            p["lucru"], p["stare"] = None, "esuata" if not p.get("texte") else "previzualizare"
+            p["eroare"] = str(e)[:400] if isinstance(e, Refuz) else f"{e.__class__.__name__}: {str(e)[:300]}"
+            istoric(p, "eșec: " + p["eroare"])
+        jurnal(f"{pid}: {act} a eșuat: {str(e)[:200]}")
+        return
+    with catalog_rw() as cat:
+        p = cat["postari"][pid]
+        vechi = dict(p.get("previzualizari") or {})
+        p.update(rez)
+        p["lucru"], p["eroare"], p["stare"] = None, None, "previzualizare"
+        p["hash"] = amprenta(p)
+        istoric(p, "previzualizare gata")
+    sm = _muzica()
+    for nume in vechi.values():
+        if nume not in rez["previzualizari"].values():
+            sm.sterge_media(nume)
+    jurnal(f"{pid}: previzualizare gata ({rez['motor_text']}, fond {rez['fond']})")
+
+
+def job_intrerupt(pid, actiune):
+    with catalog_rw() as cat:
+        p = cat["postari"].get(pid)
+        if p and p.get("lucru"):
+            p["lucru"], p["eroare"] = None, "lucrul a fost întrerupt (laptop oprit sau a durat prea mult); apasă „Refă”"
+            p["stare"] = "previzualizare" if p.get("texte") else "esuata"
+            istoric(p, "job întrerupt")
+
+
+def job_intrerupt_toate():
+    """Nu rulează niciun job: orice postare rămasă „în lucru” e de fapt întreruptă."""
+    if not CATALOG.exists():
+        return
+    with catalog_rw() as cat:
+        for p in cat["postari"].values():
+            if p.get("lucru"):
+                p["lucru"], p["eroare"] = None, "lucrul a fost întrerupt (laptop oprit sau a durat prea mult); apasă „Refă”"
+                p["stare"] = "previzualizare" if p.get("texte") else "esuata"
+                istoric(p, "job întrerupt")
+
+
+# ── comenzile scurte ──────────────────────────────────────────────────────────────────────────────────────────
+def _ora_programare(cand):
+    if cand == "cat_mai_repede":
+        t = dt.datetime.now() + dt.timedelta(minutes=25)
+        t = t.replace(second=0, microsecond=0) + dt.timedelta(minutes=(5 - t.minute % 5) % 5)
+        return t.strftime("%Y-%m-%d %H:%M")
+    return cand.replace("T", " ")
+
+
+def publicate_azi(cat, mid):
+    azi = dt.date.today().isoformat()
+    return sum(1 for p in cat["postari"].values() if p["marca"] == mid and (p.get("aprobata_la") or "")[:10] == azi
+               and p["stare"] in ("aprobata", "programata", "publicata", "publicata_partial"))
+
+
+def scrie_rand(p, retea, incercare=1):
+    reg = registru()
+    x = p["texte"][retea]
+    cheie = (p.get("format_retea") or {}).get(retea)
+    rand = {"id": p["id"], "retea": retea, "marca": p["marca"], "cont": registru()["marci"][p["marca"]]["conturi"].get(retea, {}),
+            "tip": p["tip"], "text": x["text"], "hashtaguri": x["hashtaguri"], "titlu": x.get("titlu", ""),
+            "text_final": (x["text"].rstrip() + ("\n\n" + " ".join(x["hashtaguri"]) if x["hashtaguri"] else "")).strip(),
+            "fisiere": [p["fisiere"][cheie]] if cheie and cheie in p.get("fisiere", {}) else [],
+            "cand": p.get("cand", "cat_mai_repede"), "programare_nativa": retea in PROGRAMARE_NATIVA,
+            "eticheta_ai": bool(p.get("eticheta_ai")), "incercare": incercare, "scris_la": acum(), "inceput_la": None, "dovada": None}
+    del reg
+    PUBLICARE.mkdir(parents=True, exist_ok=True)
+    tmp = PUBLICARE / f"{p['id']}_{retea}.tmp"
+    tmp.write_text(json.dumps(rand, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(tmp, PUBLICARE / f"{p['id']}_{retea}.json")
+
+
+def executa_scurta(cmd):
+    act, pid, date = cmd["actiune"], cmd["piesa"], cmd.get("date") or {}
+    if act in ("post_oprire", "post_pornire"):
+        if act == "post_oprire":
+            OPRIT.write_text(acum(), encoding="utf-8")
+        else:
+            OPRIT.unlink(missing_ok=True)
+        jurnal("publicarea a fost " + ("OPRITĂ" if act == "post_oprire" else "repornită") + " din Studio")
+        return
+    with catalog_rw() as cat:
+        p = cat["postari"].get(pid)
+        if not p:
+            raise Refuz("postarea nu există")
+        verifica_tranzitie(p, act)
+        reg = registru()
+        if act == "post_text":
+            retea = _txt(date.get("retea"), 20)
+            if retea not in p.get("texte", {}):
+                raise Refuz("rețea necunoscută pentru această postare")
+            text = _txt(date.get("text"), 4000)
+            hs = re.findall(r"#[\wăâîșțĂÂÎȘȚ]+", text)
+            corp = re.sub(r"\s*(#[\wăâîșțĂÂÎȘȚ]+\s*)+$", "", text).strip() if hs else text
+            pr = probleme_text(reg, reg["marci"][p["marca"]], retea, corp, hs, p["texte"][retea].get("titlu", ""))
+            if pr:
+                raise Refuz("textul nu trece verificarea: " + "; ".join(pr[:3]))
+            p["texte"][retea].update({"text": corp, "hashtaguri": hs})
+            p["hash"], p["eroare"] = amprenta(p), None
+            istoric(p, f"text schimbat de Alin ({retea})")
+        elif act == "post_publica":
+            if OPRIT.exists():
+                raise Refuz("publicarea e oprită din butonul de oprire generală; pornește-o din Studio")
+            if date.get("hash") != amprenta(p):
+                raise Refuz("previzualizarea s-a schimbat de când ai văzut-o; reîncarcă și apasă din nou „Public”")
+            m = reg["marci"][p["marca"]]
+            if publicate_azi(cat, p["marca"]) >= m.get("plafon_zi", 6):
+                raise Refuz(f"plafonul de {m.get('plafon_zi', 6)} publicări pe zi pentru {m['nume']} e atins")
+            cand = _txt(date.get("cand"), 20)
+            if cand and (cand == "cat_mai_repede" or RE_CAND.match(cand)):
+                p["cand"] = cand
+            for r in p["retele"]:
+                scrie_rand(p, r)
+            p["stare"], p["aprobata_la"], p["eroare"], p["dovezi"] = "aprobata", acum(), None, {}
+            istoric(p, f"aprobată de Alin pentru {', '.join(p['retele'])}, {p['cand'].replace('T', ' ')}")
+        elif act == "post_reincearca":
+            if OPRIT.exists():
+                raise Refuz("publicarea e oprită din butonul de oprire generală")
+            reluate = [r for r in p["retele"] if (p.get("dovezi", {}).get(r) or {}).get("rezultat") != "ok"]
+            for r in reluate:
+                scrie_rand(p, r, incercare=int((p.get("dovezi", {}).get(r) or {}).get("incercare", 1)) + 1)
+                p.get("dovezi", {}).pop(r, None)
+            p["stare"], p["aprobata_la"], p["eroare"] = "aprobata", acum(), None
+            istoric(p, f"reîncercare pe {', '.join(reluate)}")
+        elif act == "post_respinge":
+            for r in p["retele"]:
+                f = PUBLICARE / f"{pid}_{r}.json"
+                if f.exists() and not (json.loads(f.read_text(encoding='utf-8')).get("dovada") or {}).get("rezultat") == "ok":
+                    f.unlink(missing_ok=True)
+            p["stare"], p["lucru"] = "respinsa", None
+            istoric(p, "respinsă de Alin")
+            de_sters = dict(p.get("previzualizari") or {})
+            p["previzualizari"] = {}
+    if act == "post_respinge":
+        sm = _muzica()
+        for nume in de_sters.values():
+            sm.sterge_media(nume)
+
+
+# ── rutina de publicare: scadente / incep / dovada ────────────────────────────────────────────────────────────
+def telegram(text):
+    try:
+        f = RAD / "telegram_msg.txt"
+        f.write_text(text, encoding="utf-8")
+        if os.path.exists(HERMES):
+            subprocess.run([HERMES, "send", "--to", "telegram", "--file", str(f)], check=False, timeout=60, capture_output=True)
+    except Exception as e:
+        jurnal(f"telegram n-a plecat: {str(e)[:100]}")
+
+
+def _randuri():
+    PUBLICARE.mkdir(parents=True, exist_ok=True)
+    for f in sorted(PUBLICARE.glob("s-*_*.json")):
+        try:
+            yield f, json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+
+
+def scadente():
+    RAD.mkdir(parents=True, exist_ok=True)
+    RUTINA_VIU.write_text(acum(), encoding="utf-8")
+    if OPRIT.exists():
+        return {"oprit": True, "de_publicat": [], "de_confirmat": []}
+    acum_l = dt.datetime.now()
+    de_publicat, de_confirmat = [], []
+    for f, r in _randuri():
+        dov = r.get("dovada") or {}
+        if dov.get("rezultat") == "ok" and dov.get("url"):
+            continue
+        if dov.get("rezultat") == "esec":
+            continue
+        if dov.get("rezultat") == "ok" and dov.get("programata"):
+            try:
+                if dt.datetime.strptime(dov["programata"], "%Y-%m-%d %H:%M") + dt.timedelta(minutes=10) <= acum_l:
+                    de_confirmat.append({k: r[k] for k in ("id", "retea", "marca", "cont")} | {"programata": dov["programata"], "primele_cuvinte": r["text"][:60]})
+            except ValueError:
+                pass
+            continue
+        scadent = r.get("programare_nativa") or r["cand"] == "cat_mai_repede" or r["cand"].replace("T", " ") <= acum_l.strftime("%Y-%m-%d %H:%M")
+        if scadent:
+            de_publicat.append({k: r[k] for k in ("id", "retea", "marca", "cont", "tip", "text_final", "titlu", "fisiere", "eticheta_ai", "incercare")} |
+                               {"ora_de_programat": _ora_programare(r["cand"]) if r.get("programare_nativa") else None,
+                                "deja_inceput": bool(r.get("inceput_la")), "primele_cuvinte": r["text"][:60]})
+    return {"oprit": False, "de_publicat": de_publicat, "de_confirmat": de_confirmat}
+
+
+def incep(pid, retea):
+    f = PUBLICARE / f"{pid}_{retea}.json"
+    if not RE_POSTARE.match(pid) or not f.exists():
+        raise Refuz("rândul de publicare nu există")
+    with lacat():
+        r = json.loads(f.read_text(encoding="utf-8"))
+        deja = r.get("inceput_la")
+        r["inceput_la"] = r.get("inceput_la") or acum()
+        tmp = f.with_suffix(".tmp")
+        tmp.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+        os.replace(tmp, f)
+    return {"ok": True, "deja_inceput": bool(deja),
+            "atentie": "A mai fost începută o dată: caută întâi postarea pe rețea (Programate / ultimele postări) și scrie dovada găsită; publică din nou doar dacă nu există." if deja else ""}
+
+
+def _stare_din_dovezi(p):
+    dz = p.get("dovezi", {})
+    rez = [(dz.get(r) or {}) for r in p["retele"]]
+    if any(not d for d in rez):
+        return p["stare"]
+    ok = [d for d in rez if d.get("rezultat") == "ok"]
+    if not ok:
+        return "esuata"
+    if len(ok) < len(rez):
+        return "publicata_partial"
+    return "publicata" if all(d.get("url") for d in ok) else "programata"
+
+
+def dovada(pid, retea, url="", programata="", esec=""):
+    f = PUBLICARE / f"{pid}_{retea}.json"
+    if not RE_POSTARE.match(pid) or not f.exists():
+        raise Refuz("rândul de publicare nu există")
+    if esec:
+        d = {"rezultat": "esec", "motiv": _txt(esec, 300)}
+    else:
+        url = _txt(url, 500)
+        if url:
+            gazda = re.sub(r"^(www|m|web)\.", "", (url.split("/")[2] if url.count("/") >= 2 else "").lower())
+            if not url.startswith("https://") or not any(gazda == g or gazda.endswith("." + g) for g in DOMENII_DOVADA.get(retea, ())):
+                raise Refuz(f"linkul nu e de pe {retea}: {url[:80]}")
+        if programata and not re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}", programata):
+            raise Refuz("ora programării nu e în forma AAAA-LL-ZZ HH:MM")
+        if not url and not programata:
+            raise Refuz("dovada cere --url (postarea publicată) sau --programata (ora la care e programată)")
+        d = {"rezultat": "ok", "url": url, "programata": programata}
+    with catalog_rw() as cat:
+        p = cat["postari"].get(pid)
+        if not p:
+            raise Refuz("postarea nu există în catalog")
+        r = json.loads(f.read_text(encoding="utf-8"))
+        d |= {"la": acum(), "incercare": r.get("incercare", 1)}
+        if d["rezultat"] == "ok" and not d["url"] and (p.get("dovezi", {}).get(retea) or {}).get("url"):
+            d["url"] = p["dovezi"][retea]["url"]
+        r["dovada"] = d
+        tmp = f.with_suffix(".tmp")
+        tmp.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+        os.replace(tmp, f)
+        p.setdefault("dovezi", {})[retea] = d
+        veche, p["stare"] = p["stare"], _stare_din_dovezi(p)
+        if p["stare"] in ("esuata", "publicata_partial"):
+            p["eroare"] = "; ".join(f"{k}: {v.get('motiv')}" for k, v in p["dovezi"].items() if v.get("rezultat") == "esec")[:400]
+        istoric(p, f"{retea}: " + (f"eșec ({d['motiv']})" if d["rezultat"] == "esec" else (d["url"] or f"programată {d['programata']}")))
+        nume_marca = registru()["marci"].get(p["marca"], {}).get("nume", p["marca"])
+        ideea = p["ideea"][:90]
+    with open(JURNAL_PUB, "a", encoding="utf-8", newline="") as fj:
+        csv.writer(fj).writerow([acum(), pid, nume_marca, retea, d["rezultat"], d.get("url", ""), d.get("programata", ""), d.get("motiv", ""), ideea])
+    if d["rezultat"] == "esec":
+        telegram(f"Reverb Studio · {nume_marca} · {retea}: publicarea a EȘUAT ({d['motiv']}). Postarea: „{ideea}”. Reîncearcă din Studio.")
+    elif d["url"]:
+        telegram(f"Reverb Studio · {nume_marca} · {retea}: publicată. {d['url']}\n„{ideea}”")
+    else:
+        telegram(f"Reverb Studio · {nume_marca} · {retea}: programată pentru {d['programata']}. „{ideea}”")
+    return {"ok": True, "stare": p["stare"], "inainte": veche}
+
+
+# ── ciclul de un minut și oglinda ─────────────────────────────────────────────────────────────────────────────
+def ciclu():
+    """Chemat din lucrător la fiecare minut: postările aprobate pe care rutina nu le-a atins devin eșuate, cu motiv clar."""
+    if not CATALOG.exists():
+        return
+    with catalog_rw() as cat:
+        for p in cat["postari"].values():
+            if p["stare"] != "aprobata" or not p.get("aprobata_la"):
+                continue
+            varsta = (dt.datetime.now().astimezone() - dt.datetime.fromisoformat(p["aprobata_la"])).total_seconds()
+            neatinse = [r for r in p["retele"] if not (p.get("dovezi", {}).get(r))]
+            if varsta > RUTINA_ABSENTA_S and neatinse and not any(
+                    (PUBLICARE / f"{p['id']}_{r}.json").exists() and json.loads((PUBLICARE / f"{p['id']}_{r}.json").read_text(encoding="utf-8")).get("inceput_la")
+                    for r in neatinse):
+                p["stare"] = "esuata"
+                p["eroare"] = "rutina de publicare nu a rulat în 3 ore (Claude Desktop închis sau Chrome nelogat). Deschide Claude și apasă „Reîncearcă”."
+                istoric(p, "rutina nu a rulat")
+                telegram(f"Reverb Studio: postarea „{p['ideea'][:80]}” n-a fost publicată: rutina de publicare nu a rulat în 3 ore.")
+
+
+def oglinda_postari():
+    reg = registru()
+    marci = [{"id": k, "nume": m["nume"], "activ": bool(m.get("activ")), "motiv": m.get("motiv", ""),
+              "retele_active": m.get("retele_active", []), "tipuri_active": tipuri_active(m) if m.get("activ") else [],
+              "conturi": {r: c.get("nume", "") for r, c in (m.get("conturi") or {}).items()}} for k, m in reg["marci"].items()]
+    cat = citeste_catalog()
+    lista = sorted(cat["postari"].values(), key=lambda p: p.get("actualizat_la", ""), reverse=True)[:40]
+    campuri = ("id", "marca", "tip", "retele", "stare", "lucru", "eroare", "cand", "texte", "previzualizari", "format_retea", "hash", "dovezi",
+               "eticheta_ai", "fond", "motor_text", "creat_la", "actualizat_la", "aprobata_la")
+    postari = [{k: p.get(k) for k in campuri} | {"ideea": p.get("ideea", "")[:400], "grafica": {k: v for k, v in (p.get("grafica") or {}).items() if k != "prompt_imagine_en"},
+                                                 "istoric": (p.get("istoric") or [])[-6:]} for p in lista]
+    return {"marci": marci, "tipuri_retea": reg["tipuri_retea"], "limite_retea": reg["limite_retea"], "postari": postari, "oprit": OPRIT.exists(),
+            "rutina_viu": RUTINA_VIU.read_text(encoding="utf-8").strip() if RUTINA_VIU.exists() else None,
+            "erori": cat["erori"][-10:]}
+
+
+def noteaza_refuz(cmd, motiv):
+    with catalog_rw() as cat:
+        cat["erori"].append({"comanda": str(cmd.get("id", "?"))[:20], "postare": str(cmd.get("piesa", ""))[:20],
+                             "actiune": str(cmd.get("actiune", ""))[:30], "la": acum(), "motiv": str(motiv)[:300]})
+        cat["erori"] = cat["erori"][-50:]
+        p = cat["postari"].get(str(cmd.get("piesa", "")))
+        if p:
+            p["eroare"] = str(motiv)[:400]
+            p["actualizat_la"] = acum()
+    jurnal(f"REFUZ {cmd.get('id')} {cmd.get('actiune')} {cmd.get('piesa')}: {motiv}")
+
+
+# ── linia de comandă ──────────────────────────────────────────────────────────────────────────────────────────
+def main(argv=None):
+    a = list(sys.argv[1:] if argv is None else argv)
+    if not a:
+        print(__doc__)
+        return 2
+    try:
+        if a[0] == "lista":
+            for p in sorted(citeste_catalog()["postari"].values(), key=lambda x: x.get("creat_la", "")):
+                print(f"{p['id']}  {p['stare']:<18} {p['marca']:<11} {p['tip']:<7} {','.join(p['retele']):<20} {p['ideea'][:60]}"
+                      + (f"   EROARE: {p['eroare'][:80]}" if p.get("eroare") else ""))
+        elif a[0] == "creeaza" and len(a) >= 5:
+            cmd = {"id": "c-" + secrets.token_hex(6), "ts": int(time.time()), "actiune": "post_creeaza", "piesa": "s-" + secrets.token_hex(6),
+                   "date": {"marca": a[1], "tip": a[2], "retele": a[3].split(","), "ideea": a[4], "cand": "cat_mai_repede"}}
+            valideaza(cmd)
+            executa_lunga(cmd, lambda s: print("  ·", s))
+            p = citeste_catalog()["postari"][cmd["piesa"]]
+            print(json.dumps({k: p.get(k) for k in ("id", "stare", "eroare", "texte", "grafica", "fisiere", "fond", "motor_text")}, ensure_ascii=False, indent=1))
+        elif a[0] == "scadente":
+            print(json.dumps(scadente(), ensure_ascii=False, indent=1))
+        elif a[0] == "incep" and len(a) == 3:
+            print(json.dumps(incep(a[1], a[2]), ensure_ascii=False))
+        elif a[0] == "dovada" and len(a) >= 5:
+            op = {a[i]: a[i + 1] for i in range(3, len(a) - 1, 2)}
+            print(json.dumps(dovada(a[1], a[2], url=op.get("--url", ""), programata=op.get("--programata", ""), esec=op.get("--esec", "")), ensure_ascii=False))
+        elif a[0] == "oglinda":
+            print(json.dumps(oglinda_postari(), ensure_ascii=False, indent=1)[:6000])
+        else:
+            print(__doc__)
+            return 2
+    except Refuz as e:
+        print(json.dumps({"ok": False, "refuz": str(e)}, ensure_ascii=False))
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
