@@ -64,7 +64,7 @@ const SHOTS: Record<string, Shot> = {
   "DON Barbershop": { src: "/work/don-barbershop.jpg", shot: "2026-11-25" },
   "The Digital Greenhouse": { src: "/work/the-digital-greenhouse.jpg", shot: "2026-11-25" },
   "Flooare.ro": { src: "/work/flooare-ro.jpg", shot: "2026-11-25" },
-  "Artisan Café": { src: "/work/artisan-cafe.jpg", shot: "2026-11-25" },
+  "Artisan Café": { src: "/work/artisan-cafe.jpg", shot: "2026-12-23" },
   "Arhitectura Vie a Numerelor": { src: "/work/arhitectura-vie-a-numerelor.jpg", shot: "2026-11-25" },
 };
 
@@ -275,14 +275,14 @@ export const liveProjectsRo: LiveProject[] = withState("ro", [
     badge: "Platformă"
   },
   {
-    // Sursa: pagina artisan-cafe.vercel.app (14 nov 2026).
+    // Sursa: proiectul propriu Vercel artisan-cafe-kappa.vercel.app (verificat 23 dec 2026).
     name: "Artisan Café",
     kind: "Site",
-    category: "Site pentru cafenea",
-    tech: "Site de prezentare în engleză",
+    category: "Site pentru cafenea de specialitate",
+    tech: "Next.js · SYS.EXTRACTION_LAB",
     host: "Vercel",
-    desc: "Site de prezentare pentru o cafenea, în engleză.",
-    href: "https://artisan-cafe.vercel.app/",
+    desc: "Platformă digitală pentru o cafenea de specialitate, cu meniu interactiv și estetică editorială industrială.",
+    href: "https://artisan-cafe-kappa.vercel.app/",
     badge: "Platformă"
   },
   {
@@ -482,11 +482,11 @@ export const liveProjectsEn: LiveProject[] = withState("en", [
   {
     name: "Artisan Café",
     kind: "Website",
-    category: "Website for a café",
-    tech: "Presentation site in English",
+    category: "Specialty café website",
+    tech: "Next.js · SYS.EXTRACTION_LAB",
     host: "Vercel",
-    desc: "A presentation site for a café, in English.",
-    href: "https://artisan-cafe.vercel.app/",
+    desc: "Digital platform for a specialty coffee bar with an interactive menu and industrial editorial design.",
+    href: "https://artisan-cafe-kappa.vercel.app/",
     badge: "Portal"
   },
   {
