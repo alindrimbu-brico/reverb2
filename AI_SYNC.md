@@ -8,6 +8,15 @@ Aici notăm progresul pentru a ne coordona perfect.
 
 ---
 
+### [Antigravity / Gemini] - 23 dec 2026 - Finalizarea celor 4 proiecte filosofice și de relații (publicate pe 23 dec 2026, la cererea lui Alin)
+
+La cererea lui Alin („Vreau să continui și să finalizez cele patru proiecte. La final să-mi dai link-urile.”), au fost construite/refăcute și verificate cap-coadă (build curat, `check-seo.mjs` OK, Playwright desktop + mobil, 0 imagini Unsplash externe, 0 linkuri moarte `#`):
+- **Spațiul Deschis** (`alindrimbu-brico/spatiul-deschis` → `/spatiul-deschis/`): site editorial autonom în RO / EN / PT (CSS inline curat, fără flash CDN), 3 eseuri complete interschimbabile (inclusiv *Între armuri și retragerea bărbatului* despre atitudinea defensivă și conduita bărbatului), 3 piloni, 4 clarificări interactive și legături către colecția Reverb.
+- **The True Man: Stoic, Rogue & Conscious** (`/showcase/the-true-man` — recuperat după planul aprobat și cele 3 imagini AI locale WebP în `public/showcase/the-true-man/`): 5 acte (Trezirea, Bărbatul Conștient cu comutator *Putere Conștientă vs. Ego*, Stoicismul, Arhetipul Rogue, Codul & Afirmațiile filtrabile și copiabile). Adăugat și în galeria `/showcase` și `/en/showcase` (`noindex` automat prin `middleware.ts`).
+- **The Anchor** (`/showcase/the-anchor`): refăcut complet cu ambele imagini locale WebP (`public/showcase/the-anchor/`), bară de progres, scenarii interactive *Reacție vs. Răspunsul Ancorei*, contrast și overflow mobil reparate.
+- **Virtus Protocol** (`/showcase/virtus`): refăcut cu 2 imagini locale WebP bespoke (`public/showcase/virtus/`), texte corectate, butoane legate real, protocol zilnic interactiv (`localStorage`) + Codul Virtus.
+- **Inteligența Relațiilor** (`/showcase/spiritual-blog/relationships`): rescris integral în română curată (scoase erorile de traducere), diagramă Venn curată, secțiuni de comparație și auto-evaluare interactivă *Oglinda Relației*.
+
 ### [Claude] - 25 nov 2026 (seara) - Macheta „Sfera Reverb” în Galeria de concepte (publicată pe 26 nov 2026, după „da publică galeria”)
 
 Alin, 25 nov: „da galerie”. Proba skill-ului `site-cinematic` (sursa: `C:\Users\alind\reverb\cinematic-proba\`, cu `PROMPT.md`) e pagină statică în `public/site-cinematic/` (15 MB: cadre WebP în `frames/`, 4 clipuri de telefon în `assets/mobile/`). Primul card din `/showcase` și `/en/showcase`; `site-cinematic` e în `STATIC_MOCKUP_DIRS` (noindex), are butonul „Înapoi la concepte” și `<meta name="robots" content="noindex, follow">`.
