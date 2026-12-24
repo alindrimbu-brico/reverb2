@@ -50,12 +50,13 @@ function validate(form: Record<string, string>): FieldErrors {
 }
 
 // Opțiunile vin din registru (valoarea = id-ul pachetului), ca linkurile ?pachet=<id> să preselecteze corect.
-const serviceOptions = buildServiceOptions();
 
 function ContactFormInner() {
   const searchParams = useSearchParams();
   // Valorile vechi se traduc; o valoare necunoscută lasă selectul gol, iar validarea cere alegerea.
   const initialPachet = resolveService(searchParams.get("pachet") ?? searchParams.get("package"));
+  // Un pachet scos din ofertă apare în listă doar dacă linkul îl cere.
+  const serviceOptions = buildServiceOptions(initialPachet);
 
   // true = pagina e afișată într-o limbă din dicționar (nu română, nu engleză)
   const i18n = useI18n();

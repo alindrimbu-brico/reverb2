@@ -3,20 +3,25 @@
 // Package texts are written for a reader who does not work in IT: no technology names
 // (Next.js, Payload, JSON-LD) and no abbreviations (GEO, A/B, SLA) in what the client sees.
 
-import { AI_TREAPTA_2, AI_TREAPTA_2_ID, deliveryEn, HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceEn, type PackageId } from "./packages";
+import { AI_TREAPTA_2, AI_TREAPTA_2_ID, deliveryEn, DUPA_REPARATIE, formPackages, HOSTING_AFTER_FIRST_YEAR, INTEGRARE, INTEGRARE_ID, pkg, priceEn, type PackageId } from "./packages";
 
 /** Tier 2 of the AI offer on /en/ai-management (the price comes from AI_TREAPTA_2 in lib/packages.ts). */
 export const AI_TIER_2_EN = {
-  name: "AI Assistant Readiness & Process Automation",
+  name: "AI Assistant Readiness & Automation",
   delivery: "Monthly",
   includes: [
     "Your company, products and prices written so that ChatGPT, Gemini and shopping assistants read them correctly",
     "Review replies prepared for you, published only after you approve them",
-    "Quotes, invoices, catalogues and product lists brought into your company's software automatically",
     "Reports and alerts sent on their own, at the time you set",
     "Every action recorded and reversible",
   ],
-  ideal: "Companies and online stores that receive many documents, questions and reviews and want AI assistants to describe them correctly.",
+  ideal: "Companies and online stores that receive many questions and reviews and want AI assistants to describe them correctly.",
+};
+
+/** The separate document project (its price comes from INTEGRARE in lib/packages.ts). */
+export const INTEGRARE_EN = {
+  name: "Your documents, brought into your company's software automatically",
+  description: "Quotes, invoices, catalogues and product lists. We set the exact price before we start, once we have seen your documents and your software.",
 };
 
 export type PackageEn = {
@@ -35,7 +40,26 @@ export type PackageEn = {
 export const VAT_LABEL_EN = "+ VAT"; // non-breaking space: the label stays on one line
 export const VAT_NOTE_EN = "Prices exclude VAT.";
 
+/** What comes after the repair: the same figures as dupaReparatie() in lib/packages.ts. */
+export function afterRepairEn(): string {
+  return `After the repair, if you want to continue: monthly maintenance, ${priceEn(DUPA_REPARATIE.intretinere)}, or a separate project, ${priceEn(DUPA_REPARATIE.proiect)}. ${VAT_NOTE_EN}`;
+}
+
 export const packagesEn: Record<PackageId, PackageEn> = {
+  "audit-reparatie": {
+    name: "Audit and repair",
+    shortName: "Audit and repair",
+    tagline: "Speed, conversion and visibility in ChatGPT and Google.",
+    delivery: "7 working days",
+    description: "For the website you already have. Fixed price, ready in 7 working days from the day we get access.",
+    includes: [
+      "You get a sheet with the problems we found and how to check them yourself",
+      "We repair up to 3 problems from the sheet, on up to 5 pages",
+      "We measure before and after",
+      "If a problem cannot be repaired, we tell you before you pay",
+    ],
+    ideal: "Companies and online stores that already have a website and want more enquiries from it.",
+  },
   "social-growth": {
     name: "Social Growth AI Video",
     shortName: "Social Growth (12 videos/mo)",
@@ -254,11 +278,12 @@ export function enDelivery(id: PackageId): string {
 }
 
 /** Options of the English contact form: the same values (package ids) as the Romanian one, so ?package=<id> preselects. */
-export function serviceOptionsEn(): { value: string; label: string }[] {
+export function serviceOptionsEn(chosen?: string): { value: string; label: string }[] {
   return [
-    ...packages.map((p) => ({ value: p.id, label: `${packagesEn[p.id].shortName} — ${enPrice(p.id)}` })),
+    ...formPackages(chosen).map((p) => ({ value: p.id, label: `${packagesEn[p.id].shortName} — ${enPrice(p.id)}` })),
     { value: "geo-search", label: "Being found by AI assistants (ChatGPT, Gemini)" },
     { value: AI_TREAPTA_2_ID, label: `${AI_TIER_2_EN.name} — ${priceEn(AI_TREAPTA_2.price)}` },
+    { value: INTEGRARE_ID, label: `${INTEGRARE_EN.name} — ${priceEn(INTEGRARE.price)}` },
     { value: "consultanta-alta", label: "Consulting / Custom project" },
   ];
 }

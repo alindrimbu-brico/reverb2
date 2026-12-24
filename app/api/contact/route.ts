@@ -28,7 +28,7 @@ export async function POST(req: NextRequest) {
     const serviceId = camp(body?.serviceId, 60);
 
     // Eticheta se ia din registru după id; textul trimis de formular rămâne doar ca rezervă (pagini vechi în cache).
-    const options = lang === "en" ? serviceOptionsEn() : serviceOptions();
+    const options = lang === "en" ? serviceOptionsEn(serviceId) : serviceOptions(serviceId);
     const fromRegistry = options.find((o) => o.value === serviceId)?.label;
     // Selectorul de limbă: cine a citit pagina românească în altă limbă (germană, franceză…) trimite `siteLang`; eticheta
     // din subiect arată limba lui în loc de [EN], ca să știm cu cine vorbim. Confirmarea către el pleacă în engleză.

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import ContactForm from "./ContactForm";
-import { packages, VAT_NOTE } from "@/lib/packages";
+import { visiblePackages, VAT_NOTE } from "@/lib/packages";
 import { company } from "@/lib/company";
 import { Linie } from "@/components/RunningLine";
 
@@ -74,10 +74,10 @@ export default function ContactPage() {
               <div className="rounded-3xl border border-white/10 bg-neutral-900/40 p-8">
                 <div className="text-[13px] font-mono uppercase tracking-[0.25em] text-neutral-500 mb-4">Prețuri</div>
                 <div className="space-y-3.5 text-[13px] font-mono">
-                  {packages.map((p, i) => (
+                  {visiblePackages.map((p, i) => (
                     <div
                       key={p.id}
-                      className={`flex items-start justify-between gap-4 ${i < packages.length - 1 ? "border-b border-white/5 pb-2.5" : ""}`}
+                      className={`flex items-start justify-between gap-4 ${i < visiblePackages.length - 1 ? "border-b border-white/5 pb-2.5" : ""}`}
                     >
                       <span className="min-w-0 text-neutral-300">{p.shortName}</span>
                       <span className="shrink-0 whitespace-nowrap text-white font-bold">{p.price}</span>

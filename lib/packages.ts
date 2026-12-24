@@ -5,6 +5,7 @@
 // (Next.js, Payload, JSON-LD) și fără prescurtări (GEO, A/B, SLA) în ce vede clientul.
 
 export type PackageId =
+  | "audit-reparatie"
   | "social-growth"
   | "daily-impact"
   | "dominance-3x"
@@ -36,6 +37,9 @@ export type Package = {
   badge?: string;
   /** „local” = abonamentul pentru firme locale (apare pe Contact și Servicii, nu pe Pachete); „productie” = Branding Fizic & Producție B2B. */
   category?: "social" | "web" | "b2b" | "local" | "productie";
+  /** Scos din ofertă (Alin, 24 dec 2026): nu apare în liste, dar linkul vechi ?pachet=<id> îl alege în continuare. Cele de
+   *  producție se văd doar pe /productie. Id-ul nu se șterge: `pkg()` dă eroare la construcție pentru un id lipsă. */
+  hidden?: boolean;
 };
 
 /** Toate prețurile din registru sunt fără TVA. Eticheta stă lângă preț, nota sub o listă de prețuri. */
@@ -50,11 +54,15 @@ export const EUR_RON = 5.3451;
 /** „€267” → „aproximativ 1.730 lei cu TVA”; „€330 / lună” → „… / lună”; „de la €3.315” → „de la aproximativ …”.
  *  Rotunjit la 10 lei. Pentru engleză: separator de mii cu virgulă și textul în engleză. */
 export function priceLei(price: string, lang: "ro" | "en" = "ro"): string {
-  const m = price.match(/€\s*([\d.]+)/);
+  // Și intervale: „€1.500–3.000” → „aproximativ 9.700–19.400 lei cu TVA”.
+  const m = price.match(/€\s*([\d.]+)(?:–([\d.]+))?/);
   if (!m) return "";
-  const eur = Number(m[1].replace(/\./g, ""));
-  const lei = Math.round((eur * (1 + VAT_RATE) * EUR_RON) / 10) * 10;
-  const n = String(lei).replace(/\B(?=(\d{3})+(?!\d))/g, lang === "en" ? "," : ".");
+  const inLei = (suma: string) => {
+    const eur = Number(suma.replace(/\./g, ""));
+    const lei = Math.round((eur * (1 + VAT_RATE) * EUR_RON) / 10) * 10;
+    return String(lei).replace(/\B(?=(\d{3})+(?!\d))/g, lang === "en" ? "," : ".");
+  };
+  const n = m[2] ? `${inLei(m[1])}–${inLei(m[2])}` : inLei(m[1]);
   const from = /^de la/i.test(price);
   const monthly = price.includes("/ lună");
   const yearly = price.includes("/ an");
@@ -67,7 +75,36 @@ export function priceLei(price: string, lang: "ro" | "en" = "ro"): string {
  *  Se schimbă doar aici: o citesc rândul pachetului Site Start (RO și EN) și caseta „Cât plătești în total” de pe Pachete. */
 export const HOSTING_AFTER_FIRST_YEAR = "€60 / an";
 
+/** Oferta principală (Alin, 24 dec 2026: „Da, aplică local”). Textul aprobat e în lucrarea reverb-oferta-490-miniaudit. */
+export const AUDIT_ID = "audit-reparatie" as const;
+
+/** Ce urmează după reparație: doar o orientare de preț, nu pachete. */
+export const DUPA_REPARATIE = { intretinere: "€690–990 / lună", proiect: "€1.500–2.500" };
+export function dupaReparatie(): string {
+  return `După reparație, dacă vrei să continuăm: întreținere lunară, ${DUPA_REPARATIE.intretinere}, sau un proiect separat, ${DUPA_REPARATIE.proiect}. ${VAT_NOTE}`;
+}
+
 export const packages: Package[] = [
+  {
+    id: AUDIT_ID,
+    name: "Audit și reparație",
+    shortName: "Audit și reparație",
+    tagline: "Viteză, conversie și vizibilitate în ChatGPT și Google.",
+    price: "€490",
+    delivery: "7 zile lucrătoare",
+    category: "web",
+    description:
+      "Pentru site-ul pe care îl ai deja. Preț fix, gata în 7 zile lucrătoare de când primim accesul.",
+    includes: [
+      "Primești o foaie cu problemele găsite și cum le verifici singur",
+      "Reparăm cel mult 3 probleme din foaie, pe cel mult 5 pagini",
+      "Măsurăm înainte și după",
+      "Dacă o problemă nu se poate repara, ți-o spunem înainte să plătești",
+    ],
+    ideal: "Firme și magazine care au deja un site și vor mai multe cereri de pe el.",
+    href: "/contact?pachet=audit-reparatie",
+    highlight: true,
+  },
   {
     id: "social-growth",
     name: "Social Growth AI Video",
@@ -133,6 +170,7 @@ export const packages: Package[] = [
   },
   {
     id: "site-start",
+    hidden: true,
     name: "Site Start",
     shortName: "Site Start",
     tagline: "Site de prezentare rapid, pornit dintr-un stil gata făcut.",
@@ -249,6 +287,7 @@ export const packages: Package[] = [
     // Prețul: Alin, 14 nov 2026 („Da, 103”), după analiza de piață din reverb\motor-seo-local\docs\cercetare\preturi_piata_2026-11-14.md.
     // Rândul „În fiecare lună…” e textul aprobat de Alin pentru e-mailul de verificare („Da, rând”).
     id: "vizibil-local",
+    hidden: true,
     name: "Vizibil Local",
     shortName: "Vizibil Local (site + Google, lunar)",
     tagline: "Site-ul și fișa firmei de pe Google, ținute la zi, lună de lună.",
@@ -290,6 +329,7 @@ export const packages: Package[] = [
   },
   {
     id: "identitate-fizica-lansare",
+    hidden: true,
     name: "Identitate Fizică de Lansare",
     shortName: "Identitate Fizică de Lansare",
     tagline: "Sediu, vitrină, echipă și materiale tipărite, pregătite odată cu lansarea.",
@@ -310,6 +350,7 @@ export const packages: Package[] = [
   },
   {
     id: "cadouri-corporate-logo",
+    hidden: true,
     name: "Cadouri Corporate & Obiecte cu Logo",
     shortName: "Cadouri Corporate & Obiecte cu Logo (10+ buc.)",
     tagline: "Personalizare industrială cu logo, cu probă fizică înainte de serie.",
@@ -332,6 +373,7 @@ export const packages: Package[] = [
   },
   {
     id: "standuri-expo-semnalistica",
+    hidden: true,
     name: "Standuri Expo, POSM & Semnalistică",
     shortName: "Standuri Expo, POSM & Semnalistică",
     tagline: "Standuri de târg, materiale la raft, firme luminoase și colantare flotă.",
@@ -351,6 +393,9 @@ export const packages: Package[] = [
     href: "/contact?pachet=standuri-expo-semnalistica",
   },
 ];
+
+/** Pachetele din ofertă: tot registrul, fără cele ascunse. Listele de pe site citesc de aici. */
+export const visiblePackages: Package[] = packages.filter((p) => !p.hidden);
 
 export function getPackage(id: string): Package | undefined {
   return packages.find((p) => p.id === id);
@@ -414,26 +459,39 @@ export const AI_TREAPTA_2 = {
   includes: [
     "Firma, produsele și prețurile scrise astfel încât ChatGPT, Gemini și asistenții de cumpărături să le citească corect",
     "Răspunsuri la recenzii pregătite pentru tine, publicate doar după ce le aprobi",
-    "Oferte, facturi, cataloage și liste de produse preluate automat în programele firmei",
     "Rapoarte și alerte trimise singure, la ora stabilită",
     "Fiecare acțiune înregistrată și reversibilă",
   ],
-  ideal: "Firme și magazine care primesc multe documente, întrebări și recenzii și vor să fie găsite corect de asistenții AI.",
+  ideal: "Firme și magazine care primesc multe întrebări și recenzii și vor să fie găsite corect de asistenții AI.",
 };
 export const AI_TREAPTA_2_ID = "ai-treapta-2";
+
+/** Preluarea documentelor: proiect separat, scos din abonamentul de mai sus (Alin, 24 dec 2026). Nici el nu e pachet. */
+export const INTEGRARE = {
+  name: "Documentele, preluate automat în programele firmei",
+  price: "€1.500–3.000",
+  description: "Oferte, facturi, cataloage și liste de produse. Prețul exact îl stabilim înainte de început, după ce vedem documentele și programele tale.",
+};
+export const INTEGRARE_ID = "integrare-documente";
 
 /** Opțiunile care nu sunt pachete, în formularul de contact. */
 export const extraServiceOptions = [
   { value: VERIFICARE_SITE, label: "Verificare gratuită a site-ului — Gratuit" },
   { value: "geo-search", label: "Să fiu găsit de asistenții AI (ChatGPT, Gemini)" },
   { value: AI_TREAPTA_2_ID, label: `${AI_TREAPTA_2.name} — ${AI_TREAPTA_2.price}` },
+  { value: INTEGRARE_ID, label: `${INTEGRARE.name} — ${INTEGRARE.price}` },
   { value: "consultanta-alta", label: "Consultanță / Proiect Personalizat" },
 ];
 
+/** Pachetele din formular: cele din ofertă, plus cel ascuns cerut prin link (`ales`), ca linkurile vechi să meargă. */
+export function formPackages(ales?: string): Package[] {
+  return packages.filter((p) => !p.hidden || p.id === ales);
+}
+
 /** Opțiunile formularului de contact, în ordinea registrului. */
-export function serviceOptions(): { value: string; label: string }[] {
+export function serviceOptions(ales?: string): { value: string; label: string }[] {
   return [
-    ...packages.map((p) => ({ value: p.id, label: `${p.shortName} — ${p.price}` })),
+    ...formPackages(ales).map((p) => ({ value: p.id, label: `${p.shortName} — ${p.price}` })),
     ...extraServiceOptions,
   ];
 }
@@ -442,5 +500,5 @@ export function serviceOptions(): { value: string; label: string }[] {
 export function resolveService(param: string | null | undefined): string {
   if (!param) return "";
   const v = packageAliases[param] ?? param;
-  return serviceOptions().some((o) => o.value === v) ? v : "";
+  return serviceOptions(v).some((o) => o.value === v) ? v : "";
 }

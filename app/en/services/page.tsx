@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import { enDelivery, enPrice, packagesEn, VAT_NOTE_EN } from "@/lib/packagesEn";
+import { INTEGRARE, INTEGRARE_ID, priceEn } from "@/lib/packages";
+import { enDelivery, enPrice, INTEGRARE_EN, packagesEn, VAT_NOTE_EN } from "@/lib/packagesEn";
 import { Linie } from "@/components/RunningLine";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/en/services", languages: { ro: "/servicii", en: "/en/services", "x-default": "/servicii" } },
   title: "Services — Reverb Digital",
   description:
-    "Websites and online stores with prices set from the start, daily AI-made videos for social media, and help to be found and recommended by AI assistants such as ChatGPT.",
+    "Audit and repair of the website you have, at a fixed price, new websites and online stores, daily AI-made videos for social media, and help to be found and recommended by AI assistants such as ChatGPT.",
 };
 
 type ServiceEn = {
@@ -25,14 +26,28 @@ type ServiceEn = {
 
 const mainServices: ServiceEn[] = [
   {
+    // The main offer (Alin, 24 Dec 2026): text and price from the registry.
     id: "01",
+    tag: "THE WEBSITE YOU HAVE",
+    price: enPrice("audit-reparatie"),
+    title: packagesEn["audit-reparatie"].name,
+    deliverables: [
+      packagesEn["audit-reparatie"].tagline,
+      ...packagesEn["audit-reparatie"].includes,
+      `Fixed price, ready in ${enDelivery("audit-reparatie")} from the day we get access`,
+    ],
+    href: "/en/contact?package=audit-reparatie",
+    featured: true,
+  },
+  {
+    id: "02",
     tag: "WEBSITES & STORES",
-    price: `from ${enPrice("site-start")}`,
-    title: "Websites & Online Stores",
+    price: `from ${enPrice("magazin-start")}`,
+    title: "New Websites & Online Stores",
     deliverables: [
       // Price and delivery term come from the registry (lib/packages.ts).
-      `Website: ${enPrice("site-start")}, in ${enDelivery("site-start")}`,
       `Online store: ${enPrice("magazin-start")}, in ${enDelivery("magazin-start")}`,
+      `Website with 15 launch videos: ${enPrice("start-digital")}, in ${enDelivery("start-digital")}`,
       "Pages that load in under 1.2 seconds",
       "An admin panel where you add products and change prices yourself",
       "Checkout in one step, so buyers do not give up halfway",
@@ -40,10 +55,10 @@ const mainServices: ServiceEn[] = [
       "Automatic invoices and courier labels (AWB)",
       "Works well on every phone and tablet",
     ],
-    href: "/en/contact?package=web-store",
+    href: "/en/contact?package=magazin-start",
   },
   {
-    id: "02",
+    id: "03",
     tag: "AI WEBSITE MANAGEMENT",
     price: enPrice("administrare-site-ai"),
     title: packagesEn["administrare-site-ai"].name,
@@ -53,7 +68,7 @@ const mainServices: ServiceEn[] = [
     detailsLabel: "See details →",
   },
   {
-    id: "03",
+    id: "04",
     tag: "SOCIAL MEDIA",
     price: `from ${enPrice("social-growth")}`,
     title: "Daily Videos for Social Media",
@@ -66,10 +81,9 @@ const mainServices: ServiceEn[] = [
       "You do not film anything",
     ],
     href: "/en/contact?package=social-growth",
-    featured: true,
   },
   {
-    id: "04",
+    id: "05",
     tag: "AI SEARCH",
     // The GEO service is not a package in the registry: its price is written here.
     price: "from €588 / month",
@@ -84,21 +98,13 @@ const mainServices: ServiceEn[] = [
     href: "/en/contact?package=geo-search",
   },
   {
-    id: "05",
-    tag: "PHYSICAL BRANDING",
-    price: enPrice("cadouri-corporate-logo"),
-    title: "Physical Branding & Production",
-    deliverables: [
-      `Physical launch identity: ${enPrice("identitate-fizica-lansare")}, in ${enDelivery("identitate-fizica-lansare")}`,
-      `Corporate gifts & logo items (10+ pcs): ${enPrice("cadouri-corporate-logo")}, in ${enDelivery("cadouri-corporate-logo")}`,
-      `Expo stands, POSM & signage: ${enPrice("standuri-expo-semnalistica")}, in ${enDelivery("standuri-expo-semnalistica")}`,
-      "Industrial UV printing, DTG/DTF apparel branding and laser engraving",
-      "Die-free short-run boxes and labels, illuminated signs and vehicle wrapping",
-      "Physical proof on the first piece, approved by photo before batch production",
-    ],
-    href: "/en/contact?package=cadouri-corporate-logo",
-    detailsHref: "/en/production",
-    detailsLabel: "See production details →",
+    // A separate project, taken out of the AI management subscription (Alin, 24 Dec 2026).
+    id: "06",
+    tag: "SEPARATE PROJECT",
+    price: priceEn(INTEGRARE.price),
+    title: INTEGRARE_EN.name,
+    deliverables: [INTEGRARE_EN.description],
+    href: `/en/contact?package=${INTEGRARE_ID}`,
   },
 ];
 

@@ -46,12 +46,13 @@ function validate(form: Record<string, string>): FieldErrors {
 }
 
 // Same values as the Romanian form (package ids), so /en/contact?package=<id> preselects the package.
-const serviceOptions = serviceOptionsEn();
 
 function ContactFormInner() {
   const searchParams = useSearchParams();
   // Old values are translated; an unknown value leaves the select empty and validation asks for a choice.
   const initialService = resolveService(searchParams.get("package") ?? searchParams.get("pachet"));
+  // A package taken out of the offer is listed only when the link asks for it.
+  const serviceOptions = serviceOptionsEn(initialService);
   const [state, setState] = useState<FormState>("idle");
   const [touched, setTouched] = useState<Record<string, boolean>>({});
   const [errors, setErrors] = useState<FieldErrors>({});

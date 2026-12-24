@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { OutlineRun, Linie } from "@/components/RunningLine";
 import { heroRo } from "@/lib/outlineRun/heroRo";
-import PriceTable from "@/components/PriceTable";
+import MainOffer from "@/components/MainOffer";
 import HeroWork from "@/components/home/HeroWork";
 import HeroFirmLine from "@/components/home/HeroFirmLine";
 import HomeWorkBand, { HOME_GUTTER } from "@/components/home/HomeWorkBand";
@@ -14,17 +14,12 @@ import { pkg, priceLei, VAT_LABEL, VAT_NOTE } from "@/lib/packages";
 // Prima pagină, treapta 3 a facelift-ului (planșele Geist din 27 nov 2026; planul:
 // docs/designs/facelift_10k_2026-11-24/treapta3/plan_constructie.md, §1). Ordinea: primul ecran → Lucrări → pilonii →
 // Cum lucrăm → Prețuri clare → Software propriu → căutarea cu AI → capătul. Aceeași pagină în engleză: app/en/HomeClientEn.tsx.
-// Prețurile și termenele vin doar din registru (lib/packages.ts); tabelul de prețuri e components/PriceTable.tsx.
+// Prețurile și termenele vin doar din registru (lib/packages.ts); oferta principală e components/MainOffer.tsx.
 // Secțiunea „Portofoliu.” de jos (6 lucrări alese) a ieșit, ca în planșe: toate lucrările rămân pe /portofoliu.
-const social = pkg("social-growth");
-const siteStart = pkg("site-start");
+const audit = pkg("audit-reparatie");
 const siteVideo = pkg("start-digital");
 const magazinStart = pkg("magazin-start");
 const magazinVideo = pkg("magazin-digital-activ");
-const vizibilLocal = pkg("vizibil-local");
-
-// „aproximativ 1.730 lei cu TVA” → „aproximativ 1.730 lei” (rândul de sub prețuri spune o singură dată că e cu TVA).
-const lei = (price: string) => priceLei(price).replace(" cu TVA", "");
 
 // Scara treptei 3 (în afara h1, care își ia mărimea din .hero3 h1): titlu de secțiune, nume și preț 24 px, text 17 px,
 // secundar 15 px, etichetă 13 px; grosimi 400 și 500 (atlasul liniei are w400 și w500).
@@ -71,10 +66,10 @@ export default function HomePage() {
             </div>
 
             <div className="hero3-rest">
-              {/* De la cât pornește fiecare (din registru). Un singur șir, ca traducerea să nu se facă pe bucăți. */}
+              {/* O singură ofertă (Alin, 24 dec 2026), din registru. Un singur șir, ca traducerea să nu se facă pe bucăți. */}
               <p className="max-w-[40rem] text-balance text-[17px] leading-relaxed text-white [@media(min-aspect-ratio:1/1)_and_(min-width:1024px)]:mt-7">
-                {`Site de la ${siteStart.price} · magazin online de la ${magazinStart.price} · clipuri de la ${social.price}`}
-                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prețuri fără TVA. În lei, cu TVA inclus: site de la ${lei(siteStart.price)}, magazin de la ${lei(magazinStart.price)}.`}</span>
+                {`Ai deja site? ${audit.name}, la preț fix: ${audit.price} ${VAT_LABEL}.`}
+                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`${audit.tagline} Gata în ${audit.delivery} de când primim accesul; ${priceLei(audit.price)}.`}</span>
               </p>
 
               {/* Pe telefon cele trei pe toată lățimea; de la 640 px pe un rând (WhatsApp trece singur dedesubt când nu încape). */}
@@ -130,7 +125,7 @@ export default function HomePage() {
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">02</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Lansare</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Site în ${siteStart.delivery}, magazin online în ${magazinStart.delivery}.`}</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Site reparat în ${audit.delivery}, magazin online nou în ${magazinStart.delivery}.`}</p>
             </div>
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">03</div>
@@ -140,7 +135,7 @@ export default function HomePage() {
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">04</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Susținere</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">30 de zile incluse, apoi mentenanță și consultanță continuă.</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">La site-urile noi, 30 de zile incluse; apoi mentenanță și consultanță continuă.</p>
             </div>
           </div>
         </div>
@@ -163,15 +158,15 @@ export default function HomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-6">/ 01 — DISCUTĂM</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-3"><Linie>Ce ai nevoie</Linie></h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                De la tine: texte și poze. De la noi: termenul și prețul, stabilite înainte de început.
+                De la tine: accesul la site sau, pentru unul nou, texte și poze. De la noi: termenul și prețul, stabilite înainte de început.
               </p>
             </div>
 
             <div className="relative rounded-2xl border border-white/10 bg-neutral-900/30 p-[32px]">
-              <div className="font-mono text-[13px] text-neutral-500 mb-6">/ 02 — CONSTRUIM</div>
+              <div className="font-mono text-[13px] text-neutral-500 mb-6">/ 02 — LUCRĂM</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-3"><Linie>Site-ul sau magazinul</Linie></h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                {`Site: ${siteStart.delivery}. Magazin: ${magazinStart.delivery}. Plată: jumătate la început, jumătate la predare.`}
+                {`Reparație: ${audit.delivery}. Magazin nou: ${magazinStart.delivery}, cu plata jumătate la început, jumătate la predare.`}
               </p>
             </div>
 
@@ -187,7 +182,7 @@ export default function HomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-6">/ 04 — RĂMÂNEM</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-3"><Linie>30 de zile lângă tine</Linie></h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                Sprijin pe WhatsApp, la telefon sau față în față.
+                După un site sau un magazin nou: sprijin pe WhatsApp, la telefon sau față în față.
               </p>
             </div>
 
@@ -195,7 +190,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Prețuri clare: tabelul din registru pe fond plin (planșele geist_preturi.png, geist_preturi_tel.png) ── */}
+      {/* ── Prețuri clare: oferta principală, din registru, pe fond plin; celelalte pachete sunt pe /pachete ── */}
       <section id="pachete" className="@container scroll-mt-16 relative z-10 border-b border-white/10">
         <div className={`@container ${HOME_GUTTER} py-24`}>
 
@@ -204,20 +199,15 @@ export default function HomePage() {
               <Linie>Prețuri clare.</Linie>
             </h2>
             <p className="max-w-[34rem] text-[15px] leading-relaxed text-neutral-300">
-              Pachetele se adaptează proiectului tău. Prețul stabilit la început nu se mai schimbă: orice lucru în plus îl aprobi tu înainte, cu prețul lui. Fără contract obligatoriu pe 12 luni. {VAT_NOTE}
+              Prețul stabilit la început nu se mai schimbă: orice lucru în plus îl aprobi tu înainte, cu prețul lui. Fără contract obligatoriu pe 12 luni. {VAT_NOTE}
             </p>
           </div>
 
-          <PriceTable lang="ro" ids={["site-start", "magazin-start", "social-growth", "daily-impact"]} />
+          <MainOffer lang="ro" />
 
-          {/* Firma care are deja site (Alin, 15 nov 2026). Textul și prețul din registru, un singur șir. Spațiul nedespărțit dinaintea
-              lui „+ TVA” îl ține lângă preț; spațiile nedespărțite se strâng la traducere (`norm` din lib/i18n/store.ts). */}
-          <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-4 text-[15px] leading-relaxed text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
-            <div>{`Ai deja site? ${vizibilLocal.tagline} Pachetul ${vizibilLocal.name}, de la ${vizibilLocal.price} ${VAT_LABEL}.`}</div>
-            <Link href="/servicii" className="shrink-0 text-[15px] font-medium text-white hover:underline underline-offset-4">
-              Vezi serviciile&nbsp;→
-            </Link>
-          </div>
+          <p className="mt-8 text-[15px] leading-relaxed text-neutral-300">
+            Vrei un site nou, un magazin online sau clipuri? Le găsești la pachete, fiecare cu prețul lui.
+          </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
             <Link href="/pachete" className={BTN_LINE}>
@@ -286,7 +276,7 @@ export default function HomePage() {
 
             {/* În ce pachete intră (numele din registru) și unde se cere separat. Un singur șir. */}
             <div className="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[15px] leading-relaxed text-neutral-300">
-              <div>{`Intră în pachetele ${siteVideo.name} și ${magazinVideo.name}. Se poate face și separat, pentru orice site.`}</div>
+              <div>{`Intră în „${audit.name}”, pentru site-ul pe care îl ai deja, și în pachetele ${siteVideo.name} și ${magazinVideo.name}.`}</div>
               <Link href="/servicii" className="shrink-0 text-[15px] font-medium text-white hover:underline underline-offset-4">
                 Vezi serviciile&nbsp;→
               </Link>

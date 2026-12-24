@@ -6,7 +6,7 @@ import { costLead, costRows, costSummary, costVatNote } from "@/lib/thirdPartyCo
 import WorkShots from "@/components/WorkShots";
 import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
-import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceLei, VAT_LABEL } from "@/lib/packages";
+import { dupaReparatie, pkg, priceLei, VAT_LABEL, visiblePackages } from "@/lib/packages";
 import PriceBig from "@/components/PriceBig";
 import { liveProjectsRo } from "@/lib/liveProjects";
 
@@ -15,13 +15,13 @@ const LUCRARI = ["Bricolando.ro", "RaftPlin.ro", "Kalki.nexus"];
 const lucrari = LUCRARI.map((n) => liveProjectsRo.find((p) => p.name === n)).filter((p) => !!p);
 
 // Prețurile de pornire, din registru: propoziția de sus, descrierea paginii și caseta „Cât plătești în total”.
-const site = pkg("site-start");
+const audit = pkg("audit-reparatie");
 const magazin = pkg("magazin-start");
 
 export const metadata: Metadata = {
   alternates: { canonical: "/pachete", languages: { ro: "/pachete", en: "/en/packages", "x-default": "/pachete" } },
   title: "Pachete & Prețuri — Reverb Digital",
-  description: `Prețuri clare pentru site-uri de prezentare, magazine online și clipuri video pentru rețelele sociale. Site de la ${site.price}, magazin online de la ${magazin.price}, plus TVA.`,
+  description: `Prețuri clare: ${audit.name.toLowerCase()} pentru site-ul pe care îl ai, ${audit.price}; magazin online de la ${magazin.price}; clipuri pentru rețelele sociale. Plus TVA.`,
 };
 
 // Caseta „Cât plătești în total”: ce scrie în registru și în întrebările frecvente; dedesubt, exemple de prețuri ale altor
@@ -29,12 +29,6 @@ export const metadata: Metadata = {
 // Fiecare rând e un singur șir (traducerea nu se face pe bucăți).
 const platesti = (p: { price: string }) =>
   `Ne plătești o singură dată ${p.price} ${VAT_LABEL} (${priceLei(p.price)}): jumătate la început, jumătate la predare.`;
-const costSite = [
-  platesti(site),
-  "Domeniul (numele site-ului, de exemplu numele-firmei.ro): câteva zeci de lei pe an, plătiți de tine firmei de la care îl cumperi.",
-  `Găzduirea (locul unde stă site-ul pe internet): inclusă în primul an. Din al doilea an, ${HOSTING_AFTER_FIRST_YEAR} ${VAT_LABEL} sau muți site-ul la altă firmă de găzduire.`,
-  `Pe scurt: în primul an ${site.price} și domeniul; apoi ${HOSTING_AFTER_FIRST_YEAR} și domeniul.`,
-];
 const costMagazin = [
   platesti(magazin),
   "Pentru magazin nu ne plătești nimic lunar.",
@@ -46,19 +40,19 @@ const costMagazin = [
 const faqs = [
   {
     q: "Cât durează un proiect?",
-    a: "Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
+    a: "Auditul cu reparație e gata în 7 zile lucrătoare de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
   },
   {
     q: "Cum funcționează plata?",
-    a: "Pentru pachetele de promovare video, plata se face lunar în avans. Pentru proiectele de construcție web/magazin: 50% avans la începere și 50% la predare și verificare completă.",
+    a: "Pentru pachetele de promovare video, plata se face lunar în avans. Pentru un site sau un magazin nou: 50% avans la începere și 50% la predare și verificare completă.",
   },
   {
     q: "Ce ajutor primesc după lansare?",
-    a: "La orice site sau magazin făcut de noi ai 30 de zile de sprijin după lansare: ne scrii pe WhatsApp, ne suni sau ne vedem, online ori la biroul nostru din Focșani. Îți arătăm cum adaugi produse și texte, ce să urmărești în primele săptămâni și ce ai de făcut ca să ajungi la primele comenzi.",
+    a: "La orice site sau magazin nou, făcut de noi, ai 30 de zile de sprijin după lansare: ne scrii pe WhatsApp, ne suni sau ne vedem, online ori la biroul nostru din Focșani. Îți arătăm cum adaugi produse și texte, ce să urmărești în primele săptămâni și ce ai de făcut ca să ajungi la primele comenzi.",
   },
   {
     q: "Ce mai plătesc pe lângă prețul pachetului?",
-    a: "TVA-ul, care se adaugă la prețurile afișate. La un site: domeniul (numele site-ului, câteva zeci de lei pe an), pe care îl cumperi pe firma ta; la Site Start găzduirea e inclusă în primul an, apoi o plătești anual (suma e scrisă în pachet) sau muți site-ul unde vrei. La un magazin: găzduirea, domeniul și comisioanele procesatorului de plăți și ale curierului, pe contractele tale. Îți spunem dinainte ce să alegi și cât costă fiecare, apoi le legăm noi de magazin.",
+    a: "TVA-ul, care se adaugă la prețurile afișate. La un site: domeniul (numele site-ului, câteva zeci de lei pe an), pe care îl cumperi pe firma ta, și găzduirea. La un magazin: găzduirea, domeniul și comisioanele procesatorului de plăți și ale curierului, pe contractele tale. Îți spunem dinainte ce să alegi și cât costă fiecare, apoi le legăm noi de magazin.",
   },
   {
     q: "Se poate schimba prețul după ce începem?",
@@ -79,9 +73,8 @@ const faqs = [
 ];
 
 export default function PachetePage() {
-  const socialPackages = packages.filter((p) => p.category === "social");
-  const webPackages = packages.filter((p) => p.category === "web" || p.category === "b2b");
-  const productionPackages = packages.filter((p) => p.category === "productie");
+  const socialPackages = visiblePackages.filter((p) => p.category === "social");
+  const webPackages = visiblePackages.filter((p) => p.category === "web" || p.category === "b2b");
 
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
@@ -113,13 +106,14 @@ export default function PachetePage() {
           <Reveal delay={160}>
             {/* Ce facem și de la cât pornește (din registru), apoi legătura spre exemplul de cost total. */}
             <p className="mt-8 max-w-2xl mx-auto text-lg md:text-xl text-white font-light leading-relaxed">
-              {`Facem site-uri de prezentare și magazine online. Site de la ${site.price} ${VAT_LABEL} (${priceLei(site.price)}), magazin online de la ${magazin.price} ${VAT_LABEL} (${priceLei(magazin.price)}).`}
+              {`Ai deja site? Îl verificăm și îl reparăm: ${audit.price} ${VAT_LABEL}, preț fix (${priceLei(audit.price)}). Vrei unul nou? Magazin online de la ${magazin.price} ${VAT_LABEL} (${priceLei(magazin.price)}).`}
             </p>
             <p className="mt-3 text-sm text-neutral-300 font-light">
               <a href="#cost" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">Vezi un exemplu de cost total ↓</a>
             </p>
+            <p className="mt-6 max-w-2xl mx-auto text-base text-neutral-300 font-light leading-relaxed">{dupaReparatie()}</p>
             <p className="mt-6 max-w-2xl mx-auto text-base md:text-lg text-neutral-400 font-light leading-relaxed">
-              Fiecare pachet are lista lui cu ce primești și un termen ferm de predare și se adaptează proiectului tău. Prețul stabilit la început nu se mai schimbă: orice lucru în plus îl aprobi tu înainte, cu prețul lui. Ce construim poate fi găsit pe Google și de oamenii care întreabă ChatGPT.
+              Fiecare pachet are lista lui cu ce primești și un termen ferm de predare. Prețul stabilit la început nu se mai schimbă: orice lucru în plus îl aprobi tu înainte, cu prețul lui. Ce construim poate fi găsit pe Google și de oamenii care întreabă ChatGPT.
             </p>
             <p className="mx-auto mt-5 max-w-2xl text-sm text-neutral-300 font-light leading-relaxed">
               Cauți clipuri pentru rețelele sociale?{" "}
@@ -145,7 +139,7 @@ export default function PachetePage() {
               <Linie>Site-uri, magazine online și proiecte mari</Linie>
             </h2>
             <p className="mt-4 text-sm text-neutral-400 font-light leading-relaxed">
-              Site-uri de prezentare și magazine online cu preț stabilit de la început: de la un început simplu, până la sisteme complete cu clipuri video și proiecte pentru companii mari.
+              Reparația site-ului pe care îl ai, site-uri și magazine online noi, cu preț stabilit de la început: de la un început simplu, până la sisteme complete cu clipuri video și proiecte pentru companii mari.
             </p>
             <div className="mt-6">
               <WhoWeAre umamiLoc="pachete-jos" />
@@ -160,15 +154,14 @@ export default function PachetePage() {
               „Cere acest pachet” deschide un formular scurt. Îți răspundem în cel mult 24 de ore lucrătoare, fără nicio obligație.
             </p>
 
-            {/* Cât plătești în total: două exemple */}
+            {/* Cât plătești în total: exemplul magazinului */}
             <div id="cost" className="scroll-mt-20 mt-8 rounded-2xl border border-white/10 bg-neutral-900/30 p-6 md:p-8">
               <h3 className="text-xl md:text-2xl font-medium text-white"><Linie>Cât plătești în total</Linie></h3>
               <p className="mt-2 text-sm text-neutral-400 font-light leading-relaxed">
-                Două exemple, cu tot ce se adaugă la prețul pachetului.
+                Exemplul unui magazin online, cu tot ce se adaugă la prețul pachetului.
               </p>
-              <div className="mt-6 grid grid-cols-1 gap-8 md:grid-cols-2">
+              <div className="mt-6 grid grid-cols-1 gap-8">
                 {[
-                  { nume: site.name, randuri: costSite },
                   { nume: magazin.name, randuri: costMagazin },
                 ].map((ex) => (
                   <div key={ex.nume} className="min-w-0">
@@ -346,85 +339,6 @@ export default function PachetePage() {
                     }`}
                   >
                     Alege Pachetul →
-                  </Link>
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
-      {/* Branding Fizic & Producție B2B */}
-      <section id="productie" className="scroll-mt-16 relative z-10 py-24 px-[min(1.5rem,6.2vw)] lg:px-10 max-w-7xl mx-auto border-b border-white/10">
-        <Reveal>
-          <div className="max-w-5xl mb-16">
-            <div className="text-[13px] font-mono uppercase tracking-[0.3em] text-neutral-500 mb-3">03 / BRANDING FIZIC ȘI PRODUCȚIE</div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-white tracking-tight leading-tight">
-              <Linie>Identitate fizică, obiecte cu logo și standuri expo</Linie>
-            </h2>
-            <p className="mt-4 text-sm text-neutral-400 font-light leading-relaxed">
-              Print UV industrial, personalizare textilă DTG/DTF, gravură laser, cutii de serie mică, firme luminoase și standuri expo.{" "}
-              <Link href="/productie" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">
-                Vezi pagina dedicată Producție →
-              </Link>
-            </p>
-          </div>
-        </Reveal>
-
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 items-stretch">
-          {productionPackages.map((pkg, idx) => (
-            <Reveal key={pkg.id} delay={idx * 100}>
-              <div
-                className={`relative h-full rounded-3xl p-[min(2rem,8.2vw)] md:p-10 flex flex-col justify-between break-words border transition-all duration-300 ${
-                  pkg.highlight
-                    ? "bg-gradient-to-b from-neutral-900 to-[#121316] border-white/30 shadow-[0_0_40px_rgba(255,255,255,0.06)] scale-100 lg:scale-[1.02]"
-                    : "bg-neutral-900/30 border-white/10"
-                }`}
-              >
-                {pkg.badge && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-4 py-1 text-[13px] font-mono font-bold uppercase tracking-widest text-black shadow-md">
-                    {pkg.badge}
-                  </div>
-                )}
-
-                <div>
-                  <div className="text-[13px] font-mono uppercase tracking-widest text-neutral-500 mb-2">
-                    {pkg.delivery}
-                  </div>
-                  <h3 className="text-2xl font-medium text-white mb-2"><Linie>{pkg.name}</Linie></h3>
-                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1"><PriceBig price={pkg.price} vat={VAT_LABEL} /></div>
-                  <div className="mb-4 text-[13px] text-neutral-400">{priceLei(pkg.price)}</div>
-                  <p className="text-sm text-neutral-400 font-light leading-relaxed mb-6 border-b border-white/10 pb-6">
-                    {pkg.description}
-                  </p>
-
-                  <ul className="space-y-3 text-[13px] text-neutral-300 font-mono mb-8">
-                    {pkg.includes.map((inc) => (
-                      <li key={inc} className="flex items-start gap-2.5">
-                        <span className="text-neutral-400 mt-0.5">•</span>
-                        <span className="min-w-0">{inc}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div>
-                  <div className="p-[min(1rem,4.1vw)] rounded-xl bg-white/[0.02] border border-white/5 text-[13px] text-neutral-400 font-light mb-6">
-                    <strong className="text-neutral-300 block mb-1">Ideal pentru:</strong>
-                    {pkg.ideal}
-                  </div>
-                  <Link
-                    href={`/contact?pachet=${pkg.id}`}
-                    data-umami-event="contact-click"
-                    data-umami-event-loc="pachete-card"
-                    data-umami-event-pachet={pkg.id}
-                    className={`block w-full text-center rounded-full px-3 lg:px-1 py-3.5 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider lg:tracking-normal xl:tracking-widest transition-all ${
-                      pkg.highlight
-                        ? "bg-white text-black font-bold hover:bg-neutral-200 shadow-md"
-                        : "border border-white/20 text-white hover:bg-white hover:text-black"
-                    }`}
-                  >
-                    Cere ofertă →
                   </Link>
                 </div>
               </div>

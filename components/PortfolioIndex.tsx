@@ -23,7 +23,7 @@ function offer(id: string, lang: Lang) {
 const copy = {
   ro: {
     h1: "Portofoliu.",
-    site: "Site de prezentare, până la 5 pagini: de la",
+    site: "Site de prezentare cu 15 clipuri video:",
     store: "Magazin online cu plăți și curieri: de la",
     contactCta: "Discută proiectul tău",
     contactHref: "/contact",
@@ -36,7 +36,7 @@ const copy = {
   },
   en: {
     h1: "Portfolio.",
-    site: "Presentation website, up to 5 pages: from",
+    site: "Presentation website with 15 videos:",
     store: "Online store with payments and couriers: from",
     contactCta: "Discuss your project",
     contactHref: "/en/contact",
@@ -52,7 +52,7 @@ const copy = {
 export default function PortfolioIndex({ lang, projects }: { lang: Lang; projects: LiveProject[] }) {
   const t = copy[lang];
   const pad = (i: number) => String(i + 1).padStart(2, "0");
-  const site = offer("site-start", lang);
+  const site = offer("start-digital", lang);
   const store = offer("magazin-start", lang);
   const groups = [
     { title: STATUS_LABEL[lang].managed, dot: "bg-emerald-400", items: projects.filter((p) => p.state === "managed") },

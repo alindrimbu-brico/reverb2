@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import ContactForm from "./ContactForm";
 import PageBackdrop from "@/components/PageBackdrop";
-import { packages } from "@/lib/packages";
+import { visiblePackages } from "@/lib/packages";
 import { packagesEn, enPrice, VAT_NOTE_EN } from "@/lib/packagesEn";
 import { company } from "@/lib/company";
 import { Linie } from "@/components/RunningLine";
@@ -74,7 +74,7 @@ export default function ContactPageEN() {
               <div className="rounded-3xl border border-white/10 bg-neutral-900/40 p-8 text-white">
                 <div className="font-mono text-[13px] uppercase tracking-[0.3em] text-neutral-400">Prices</div>
                 <div className="mt-5 space-y-4">
-                  {packages.map((p) => (
+                  {visiblePackages.map((p) => (
                     <div key={p.id} className="flex items-start justify-between gap-4 text-sm">
                       <span className="min-w-0 text-neutral-300">{packagesEn[p.id].shortName}</span>
                       <span className="shrink-0 whitespace-nowrap font-medium text-neutral-300">{enPrice(p.id)}</span>

@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import { pkg, VAT_NOTE } from "@/lib/packages";
+import { INTEGRARE, INTEGRARE_ID, pkg, VAT_NOTE } from "@/lib/packages";
 import { Linie } from "@/components/RunningLine";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/servicii", languages: { ro: "/servicii", en: "/en/services", "x-default": "/servicii" } },
   title: "Servicii — Reverb Digital",
   description:
-    "Site-uri și magazine online cu preț stabilit de la început, clipuri zilnice făcute cu AI pentru rețelele sociale și ajutor ca afacerea ta să fie găsită și recomandată de asistenți AI precum ChatGPT.",
+    "Auditul și reparația site-ului pe care îl ai, la preț fix, site-uri și magazine online noi, clipuri zilnice făcute cu AI pentru rețelele sociale și ajutor ca afacerea ta să fie găsită și recomandată de asistenți AI precum ChatGPT.",
 };
 
 type Service = {
@@ -29,14 +29,28 @@ type Service = {
 
 const mainServices: Service[] = [
   {
+    // Oferta principală (Alin, 24 dec 2026): textul și prețul din registru.
     id: "01",
+    tag: "SITE-UL PE CARE ÎL AI",
+    price: pkg("audit-reparatie").price,
+    title: pkg("audit-reparatie").name,
+    deliverables: [
+      pkg("audit-reparatie").tagline,
+      ...pkg("audit-reparatie").includes,
+      `Preț fix, gata în ${pkg("audit-reparatie").delivery} de când primim accesul`,
+    ],
+    href: "/contact?pachet=audit-reparatie",
+    featured: true,
+  },
+  {
+    id: "02",
     tag: "SITE-URI ȘI MAGAZINE",
-    price: `de la ${pkg("site-start").price}`,
-    title: "Site-uri și magazine online",
+    price: `de la ${pkg("magazin-start").price}`,
+    title: "Site-uri și magazine online noi",
     deliverables: [
       // Prețul și termenul vin din registru (lib/packages.ts): cititorii nu știau care preț e al site-ului și care al magazinului.
-      `Site: ${pkg("site-start").price}, în ${pkg("site-start").delivery}`,
       `Magazin online: ${pkg("magazin-start").price}, în ${pkg("magazin-start").delivery}`,
+      `Site cu 15 clipuri video pentru lansare: ${pkg("start-digital").price}, în ${pkg("start-digital").delivery}`,
       "Pagini care se încarcă în mai puțin de 1,2 secunde",
       "Un panou din care adaugi singur produse și schimbi prețuri",
       "Comandă într-un singur pas, ca omul să nu renunțe pe drum",
@@ -44,16 +58,7 @@ const mainServices: Service[] = [
       "Facturi automate (FGO sau SmartBill) și AWB pentru curieri",
       "Merge bine pe orice telefon și tabletă",
     ],
-    href: "/contact?pachet=site-start",
-  },
-  {
-    // Abonamentul pentru firme care au deja site: lista vine din registru, ca prețul și ce intră să nu se despartă.
-    id: "02",
-    tag: "FIRME LOCALE",
-    price: pkg("vizibil-local").price,
-    title: "Site-ul și fișa de pe Google, ținute la zi",
-    deliverables: pkg("vizibil-local").includes,
-    href: "/contact?pachet=vizibil-local",
+    href: "/contact?pachet=magazin-start",
   },
   {
     // Administrare completă de site asistată de AI: textele și prețul vin direct din registru.
@@ -96,7 +101,6 @@ const mainServices: Service[] = [
       "Tu nu filmezi nimic",
     ],
     href: "/contact?pachet=social-growth",
-    featured: true,
   },
   {
     id: "06",
@@ -127,21 +131,14 @@ const mainServices: Service[] = [
     href: "/contact?pachet=infrastructura-enterprise",
   },
   {
+    // Proiect separat, scos din abonamentul de administrare cu AI (Alin, 24 dec 2026).
     id: "08",
-    tag: "BRANDING FIZIC",
-    price: pkg("cadouri-corporate-logo").price,
-    title: "Branding Fizic & Producție",
-    deliverables: [
-      `Identitate fizică de lansare: ${pkg("identitate-fizica-lansare").price}, în ${pkg("identitate-fizica-lansare").delivery}`,
-      `Cadouri corporate și obiecte cu logo (10+ buc.): ${pkg("cadouri-corporate-logo").price}, în ${pkg("cadouri-corporate-logo").delivery}`,
-      `Standuri expo, POSM și semnalistică: ${pkg("standuri-expo-semnalistica").price}, în ${pkg("standuri-expo-semnalistica").delivery}`,
-      "Print UV industrial, personalizare textilă DTG/DTF și gravură laser",
-      "Cutii și etichete de serie mică fără matriță, firme luminoase și colantare",
-      "Probă fizică pe prima bucată, aprobată pe poză înainte de serie",
-    ],
-    href: "/contact?pachet=cadouri-corporate-logo",
-    detailsHref: "/productie",
-    detailsLabel: "Vezi detalii producție →",
+    tag: "PROIECT SEPARAT",
+    price: INTEGRARE.price,
+    title: INTEGRARE.name,
+    deliverables: [INTEGRARE.description],
+    href: `/contact?pachet=${INTEGRARE_ID}`,
+    cta: "Cere acest proiect →",
   },
 ];
 

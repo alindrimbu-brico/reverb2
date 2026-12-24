@@ -3,23 +3,22 @@
 import Link from "next/link";
 import { OutlineRun, Linie } from "@/components/RunningLine";
 import { heroEn } from "@/lib/outlineRun/heroEn";
-import PriceTable from "@/components/PriceTable";
+import MainOffer from "@/components/MainOffer";
 import HeroWork from "@/components/home/HeroWork";
 import HeroFirmLine from "@/components/home/HeroFirmLine";
 import HomeWorkBand, { HOME_GUTTER } from "@/components/home/HomeWorkBand";
 import { OWN_PRODUCTS, MODULES_TITLE_EN } from "@/lib/ownProducts";
 import { company } from "@/lib/company";
 import { pkg, priceLei } from "@/lib/packages";
-import { packagesEn, enPrice, enDelivery, VAT_NOTE_EN } from "@/lib/packagesEn";
+import { packagesEn, enPrice, enDelivery, VAT_LABEL_EN, VAT_NOTE_EN } from "@/lib/packagesEn";
 
 // The English home page, step 3 of the facelift (the Geist boards of 27 Nov 2026; the plan:
 // docs/designs/facelift_10k_2026-11-24/treapta3/plan_constructie.md, §1). Order: first screen → Work → pillars → How we work →
 // Clear pricing → Our own software → AI search → the closing block. The same page in Romanian: app/HomeClient.tsx.
-// Prices and delivery terms come only from the registry (lib/packages.ts, lib/packagesEn.ts); the price table is components/PriceTable.tsx.
+// Prices and delivery terms come only from the registry (lib/packages.ts, lib/packagesEn.ts); the main offer is components/MainOffer.tsx.
 // The lower "Portfolio." section (6 selected projects) is gone, as on the boards: every project stays on /en/portfolio.
 
-// "approx. 1,730 lei incl. VAT" → "approx. 1,730 lei" (the row under the prices says once that VAT is included).
-const lei = (id: "site-start" | "magazin-start") => priceLei(pkg(id).price, "en").replace(" incl. VAT", "");
+const audit = packagesEn["audit-reparatie"];
 
 // The step-3 type scale (outside the h1, which takes its size from .hero3 h1): section title, names and prices 24 px,
 // text 17 px, secondary 15 px, label 13 px; weights 400 and 500 (the line atlas has w400 and w500).
@@ -66,8 +65,8 @@ export default function EnglishHomePage() {
             <div className="hero3-rest">
               {/* Where each one starts (from the registry). */}
               <p className="max-w-[40rem] text-balance text-[17px] leading-relaxed text-white [@media(min-aspect-ratio:1/1)_and_(min-width:1024px)]:mt-7">
-                {`Website from ${enPrice("site-start")} · online store from ${enPrice("magazin-start")} · videos from ${enPrice("social-growth")}`}
-                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prices exclude VAT. In lei, VAT included: website from ${lei("site-start")}, online store from ${lei("magazin-start")}.`}</span>
+                {`Already have a website? ${audit.name}, at a fixed price: ${enPrice("audit-reparatie")} ${VAT_LABEL_EN}.`}
+                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`${audit.tagline} Ready in ${enDelivery("audit-reparatie")} from the day we get access; ${priceLei(pkg("audit-reparatie").price, "en")}.`}</span>
               </p>
 
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 sm:gap-y-3">
@@ -121,7 +120,7 @@ export default function EnglishHomePage() {
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">02</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Launch</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Website in ${enDelivery("site-start")}, online store in ${enDelivery("magazin-start")}.`}</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Website repaired in ${enDelivery("audit-reparatie")}, new online store in ${enDelivery("magazin-start")}.`}</p>
             </div>
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">03</div>
@@ -131,7 +130,7 @@ export default function EnglishHomePage() {
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">04</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Support</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">30 days included, then ongoing maintenance and advice.</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">New websites include 30 days; then ongoing maintenance and advice.</p>
             </div>
           </div>
         </div>
@@ -149,15 +148,15 @@ export default function EnglishHomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-4">01</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-2">We talk</h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                From you: texts and photos. From us: the deadline and the price, both set before work begins.
+                From you: access to the website or, for a new one, texts and photos. From us: the deadline and the price, both set before work begins.
               </p>
             </div>
 
             <div className="p-6 rounded-2xl border border-white/10 bg-neutral-900/30">
               <div className="font-mono text-[13px] text-neutral-500 mb-4">02</div>
-              <h3 className="text-[24px] leading-tight font-medium text-white mb-2">We build</h3>
+              <h3 className="text-[24px] leading-tight font-medium text-white mb-2">We repair or build</h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                {`Website: ${enDelivery("site-start")}. Store: ${enDelivery("magazin-start")}. Payment: half at the start, half on delivery.`}
+                {`Repair: ${enDelivery("audit-reparatie")}. New store: ${enDelivery("magazin-start")}, paid half at the start and half on delivery.`}
               </p>
             </div>
 
@@ -173,14 +172,14 @@ export default function EnglishHomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-4">04</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-2">We stay for 30 days</h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                Support on WhatsApp, by phone or face to face.
+                After a new website or store: support on WhatsApp, by phone or face to face.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── Clear pricing: the registry table on a solid panel (boards geist_preturi.png, geist_preturi_tel.png) ── */}
+      {/* ── Clear pricing: the main offer, from the registry, on a solid panel; the other packages are on /en/packages ── */}
       <section id="packages" className="@container scroll-mt-16 relative z-10 border-b border-white/10">
         {/* The automatic jump from the Romanian page keeps the #… part of the address; its anchor there is #pachete. */}
         <span id="pachete" className="block scroll-mt-16" aria-hidden="true" />
@@ -191,14 +190,15 @@ export default function EnglishHomePage() {
               <Linie>Clear pricing.</Linie>
             </h2>
             <p className="max-w-[34rem] text-[15px] leading-relaxed text-neutral-300">
-              Packages adapt to your project. The price agreed at the start doesn&apos;t change: anything extra is approved by you first, with its price. No mandatory 12-month contract. {VAT_NOTE_EN}
+              The price agreed at the start doesn&apos;t change: anything extra is approved by you first, with its price. No mandatory 12-month contract. {VAT_NOTE_EN}
             </p>
           </div>
 
-          <PriceTable lang="en" ids={["site-start", "magazin-start", "social-growth", "daily-impact"]} />
+          <MainOffer lang="en" />
 
-          {/* The Romanian page has a "Vizibil Local" row here (for businesses that already have a site). The English page had no
-              such row before step 3 and the plan gives no English sentence for it, so it is left out (see the step-3 report). */}
+          <p className="mt-8 text-[15px] leading-relaxed text-neutral-300">
+            Do you want a new website, an online store or videos? They are on the packages page, each with its price.
+          </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
             <Link href="/en/packages" className={BTN_LINE}>
@@ -267,7 +267,7 @@ export default function EnglishHomePage() {
 
             {/* Which packages include it (names from the registry texts) and where to ask for it separately. */}
             <div className="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-[15px] leading-relaxed text-neutral-300">
-              <div>{`Included in the ${packagesEn["start-digital"].name} and ${packagesEn["magazin-digital-activ"].name} packages. Also available separately, for any site.`}</div>
+              <div>{`Included in “${audit.name}”, for the website you already have, and in the ${packagesEn["start-digital"].name} and ${packagesEn["magazin-digital-activ"].name} packages.`}</div>
               <Link href="/en/services" className="shrink-0 text-[15px] font-medium text-white hover:underline underline-offset-4">
                 See all services&nbsp;→
               </Link>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
+import IntegrationProject from "@/components/IntegrationProject";
 import WorkShots from "@/components/WorkShots";
 import { Linie } from "@/components/RunningLine";
 import { liveProjectsRo } from "@/lib/liveProjects";
@@ -198,6 +199,7 @@ export default function AdministrareAiPage() {
             );
           })}
         </div>
+        <IntegrationProject lang="ro" />
       </section>
 
       {/* Cum păstrezi controlul */}
