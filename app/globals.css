@@ -1,4 +1,7 @@
 @import "tailwindcss";
+@source not "../public";
+@source not "../docs";
+@source not "../scripts";
 
 @custom-variant light (&:where(.light, .light *));
 /* dark: urmeaza tema site-ului (clasa de pe <html>), nu tema sistemului de operare.

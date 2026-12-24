@@ -18,7 +18,6 @@ import { pkg, priceLei, VAT_LABEL, VAT_NOTE } from "@/lib/packages";
 // Secțiunea „Portofoliu.” de jos (6 lucrări alese) a ieșit, ca în planșe: toate lucrările rămân pe /portofoliu.
 const audit = pkg("audit-reparatie");
 const siteVideo = pkg("start-digital");
-const magazinStart = pkg("magazin-start");
 const magazinVideo = pkg("magazin-digital-activ");
 
 // Scara treptei 3 (în afara h1, care își ia mărimea din .hero3 h1): titlu de secțiune, nume și preț 24 px, text 17 px,
@@ -125,7 +124,7 @@ export default function HomePage() {
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">02</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Lansare</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Site reparat în ${audit.delivery}, magazin online nou în ${magazinStart.delivery}.`}</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Site reparat în ${audit.delivery}, magazin online nou în ${magazinVideo.delivery}.`}</p>
             </div>
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">03</div>
@@ -166,7 +165,7 @@ export default function HomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-6">/ 02 — LUCRĂM</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-3"><Linie>Site-ul sau magazinul</Linie></h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                {`Reparație: ${audit.delivery}. Magazin nou: ${magazinStart.delivery}, cu plata jumătate la început, jumătate la predare.`}
+                {`Reparație: ${audit.delivery}. Magazin nou: ${magazinVideo.delivery}, cu plata jumătate la început, jumătate la predare.`}
               </p>
             </div>
 

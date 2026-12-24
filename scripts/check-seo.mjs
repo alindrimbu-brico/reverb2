@@ -11,7 +11,22 @@ import path from "node:path";
 
 const base = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");
 const SITE_URL = "https://reverb.ro";
-const NOINDEX = ["/portal", "/en/portal", "/guru", "/instaleaza", "/studio"];
+const NOINDEX = [
+  "/portal",
+  "/en/portal",
+  "/guru",
+  "/instaleaza",
+  "/studio",
+  "/nevronix",
+  "/en/nevronix",
+  "/xiaolong",
+  "/en/xiaolong",
+  "/humanoid-reality-2026",
+  "/humanoid-reality-2026/ai-leaders",
+  "/humanoid-reality-2026/democratization",
+  "/humanoid-reality-2026/mass-production",
+  "/humanoid-reality-2026/peak-performance",
+];
 const REDIRECTS = ["/showcase/xiaolong", "/en/showcase/xiaolong"];
 const SHOWCASE_INDEXABLE = ["florarte", "surya"];
 const MOCKUP_SAMPLES = [

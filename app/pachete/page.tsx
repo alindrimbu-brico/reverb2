@@ -14,14 +14,15 @@ import { liveProjectsRo } from "@/lib/liveProjects";
 const LUCRARI = ["Bricolando.ro", "RaftPlin.ro", "Kalki.nexus"];
 const lucrari = LUCRARI.map((n) => liveProjectsRo.find((p) => p.name === n)).filter((p) => !!p);
 
-// Prețurile de pornire, din registru: propoziția de sus, descrierea paginii și caseta „Cât plătești în total”.
+// Prețurile de pornire, din registru (site-start și magazin-start rămân active pe ?pachet=... și /magazine-online, dar nu intră în grila principală).
 const audit = pkg("audit-reparatie");
-const magazin = pkg("magazin-start");
+const site = pkg("start-digital");
+const magazin = pkg("magazin-digital-activ");
 
 export const metadata: Metadata = {
   alternates: { canonical: "/pachete", languages: { ro: "/pachete", en: "/en/packages", "x-default": "/pachete" } },
   title: "Pachete & Prețuri — Reverb Digital",
-  description: `Prețuri clare: ${audit.name.toLowerCase()} pentru site-ul pe care îl ai, ${audit.price}; magazin online de la ${magazin.price}; clipuri pentru rețelele sociale. Plus TVA.`,
+  description: `Prețuri clare: ${audit.name.toLowerCase()} pentru site-ul pe care îl ai, ${audit.price}; site nou de la ${site.price}, magazin online de la ${magazin.price}. Plus TVA.`,
 };
 
 // Caseta „Cât plătești în total”: ce scrie în registru și în întrebările frecvente; dedesubt, exemple de prețuri ale altor
@@ -29,6 +30,12 @@ export const metadata: Metadata = {
 // Fiecare rând e un singur șir (traducerea nu se face pe bucăți).
 const platesti = (p: { price: string }) =>
   `Ne plătești o singură dată ${p.price} ${VAT_LABEL} (${priceLei(p.price)}): jumătate la început, jumătate la predare.`;
+const costSite = [
+  platesti(site),
+  "Domeniul (numele site-ului, de exemplu numele-firmei.ro): câteva zeci de lei pe an, plătiți de tine firmei de la care îl cumperi.",
+  "Găzduirea și infrastructura se aleg pe numele firmei tale, în funcție de trafic — fără să fii legat de noi.",
+  `Pe scurt: ${site.price} (+ TVA) o singură dată pentru site + 15 clipuri, plus domeniul și găzduirea ta.`,
+];
 const costMagazin = [
   platesti(magazin),
   "Pentru magazin nu ne plătești nimic lunar.",
@@ -74,7 +81,7 @@ const faqs = [
 
 export default function PachetePage() {
   const socialPackages = visiblePackages.filter((p) => p.category === "social");
-  const webPackages = visiblePackages.filter((p) => p.category === "web" || p.category === "b2b");
+  const webPackages = visiblePackages.filter((p) => (p.category === "web" || p.category === "b2b") && p.id !== "magazin-start");
 
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
@@ -106,7 +113,7 @@ export default function PachetePage() {
           <Reveal delay={160}>
             {/* Ce facem și de la cât pornește (din registru), apoi legătura spre exemplul de cost total. */}
             <p className="mt-8 max-w-2xl mx-auto text-lg md:text-xl text-white font-light leading-relaxed">
-              {`Ai deja site? Îl verificăm și îl reparăm: ${audit.price} ${VAT_LABEL}, preț fix (${priceLei(audit.price)}). Vrei unul nou? Magazin online de la ${magazin.price} ${VAT_LABEL} (${priceLei(magazin.price)}).`}
+              {`Ai deja site? Îl verificăm și îl reparăm: ${audit.price} ${VAT_LABEL}, preț fix (${priceLei(audit.price)}). Vrei unul nou? Site de la ${site.price} ${VAT_LABEL}, magazin online de la ${magazin.price} ${VAT_LABEL}.`}
             </p>
             <p className="mt-3 text-sm text-neutral-300 font-light">
               <a href="#cost" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">Vezi un exemplu de cost total ↓</a>
@@ -154,14 +161,15 @@ export default function PachetePage() {
               „Cere acest pachet” deschide un formular scurt. Îți răspundem în cel mult 24 de ore lucrătoare, fără nicio obligație.
             </p>
 
-            {/* Cât plătești în total: exemplul magazinului */}
+            {/* Cât plătești în total: două exemple */}
             <div id="cost" className="scroll-mt-20 mt-8 rounded-2xl border border-white/10 bg-neutral-900/30 p-6 md:p-8">
               <h3 className="text-xl md:text-2xl font-medium text-white"><Linie>Cât plătești în total</Linie></h3>
               <p className="mt-2 text-sm text-neutral-400 font-light leading-relaxed">
-                Exemplul unui magazin online, cu tot ce se adaugă la prețul pachetului.
+                Două exemple, cu tot ce se adaugă la prețul pachetului.
               </p>
-              <div className="mt-6 grid grid-cols-1 gap-8">
+              <div className="mt-6 grid grid-cols-1 gap-8 md:grid-cols-2">
                 {[
+                  { nume: site.name, randuri: costSite },
                   { nume: magazin.name, randuri: costMagazin },
                 ].map((ex) => (
                   <div key={ex.nume} className="min-w-0">
@@ -207,7 +215,7 @@ export default function PachetePage() {
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 items-stretch">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 items-stretch">
           {webPackages.map((pkg, idx) => (
             <Reveal key={pkg.id} delay={idx * 100}>
               <div
@@ -344,6 +352,19 @@ export default function PachetePage() {
               </div>
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Branding Fizic & Producție B2B — mutat pe pagina dedicată /productie pentru claritatea grilei digitale B2B */}
+      <section id="productie" className="scroll-mt-16 relative z-10 py-14 px-[min(1.5rem,6.2vw)] lg:px-10 max-w-7xl mx-auto border-b border-white/10">
+        <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-5 text-sm leading-relaxed text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span className="font-medium text-white">Branding fizic, obiecte cu logo și standuri expo?</span>{" "}
+            <span>Pachetele de producție fizică stau separat, pe pagina lor dedicată.</span>
+          </div>
+          <Link href="/productie" className="shrink-0 font-mono text-[13px] font-medium text-white hover:underline underline-offset-4">
+            Vezi pagina dedicată Producție →
+          </Link>
         </div>
       </section>
 

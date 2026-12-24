@@ -15,21 +15,28 @@ import { liveProjectsEn } from "@/lib/liveProjects";
 const WORK = ["Bricolando.ro", "RaftPlin.ro", "Kalki.nexus"];
 const work = WORK.map((n) => liveProjectsEn.find((p) => p.name === n)).filter((p) => !!p);
 
-// Starting prices, from the registry: the sentence at the top, the page description and the "What you pay in total" box.
-const storeName = packagesEn["magazin-start"].name;
+// Starting B2B prices, from the registry (site-start and magazin-start remain valid via ?package=..., hidden from main B2B grid).
+const siteName = packagesEn["start-digital"].name;
+const storeName = packagesEn["magazin-digital-activ"].name;
 
 export const metadata: Metadata = {
   alternates: { canonical: "/en/packages", languages: { ro: "/pachete", en: "/en/packages", "x-default": "/pachete" } },
   title: "Packages & Pricing — Reverb Digital",
-  description: `Clear prices: audit and repair of the website you have, ${enPrice("audit-reparatie")}; online store from ${enPrice("magazin-start")}; short videos for social media. Plus VAT.`,
+  description: `Clear prices: audit and repair of the website you have, ${enPrice("audit-reparatie")}; new website from ${enPrice("start-digital")}, online store from ${enPrice("magazin-digital-activ")}. Plus VAT.`,
 };
 
 // The "What you pay in total" box: what the registry and the FAQ say; below it, example prices of other companies,
 // from lib/thirdPartyCosts.ts.
-const youPay = (id: "magazin-start") =>
+const youPay = (id: "start-digital" | "magazin-digital-activ") =>
   `You pay us once: ${enPrice(id)} ${VAT_LABEL_EN} (${priceLei(pkg(id).price, "en")}), half at the start and half on delivery.`;
+const costSite = [
+  youPay("start-digital"),
+  "The domain (the name of the site, for example your-business.com): a small yearly fee, paid by you to the company you buy it from.",
+  "Hosting and infrastructure are set up in your company's name, matched to your traffic — with no lock-in.",
+  `In short: ${enPrice("start-digital")} (+ VAT) once for website + 15 launch videos, plus your own domain and hosting.`,
+];
 const costStore = [
-  youPay("magazin-start"),
+  youPay("magazin-digital-activ"),
   "For the store you pay us nothing monthly.",
   "You pay even if you sell nothing: hosting, the domain and the invoicing program. You pay these yourself, directly to those companies.",
   "You pay only when you sell: a fee on each card payment and the courier for each parcel.",
@@ -73,7 +80,7 @@ const faqsEN = [
 
 export default function PackagesPageEN() {
   const socialPackages = visiblePackages.filter((p) => p.category === "social");
-  const webPackages = visiblePackages.filter((p) => p.category === "web" || p.category === "b2b");
+  const webPackages = visiblePackages.filter((p) => (p.category === "web" || p.category === "b2b") && p.id !== "magazin-start");
 
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
@@ -108,7 +115,7 @@ export default function PackagesPageEN() {
           <Reveal delay={0.2}>
             {/* What we do and where prices start (from the registry), then the link to the total-cost example. */}
             <p className="mx-auto mt-6 max-w-2xl text-lg md:text-xl text-white font-light leading-relaxed">
-              {`Already have a website? We check it and repair it: ${enPrice("audit-reparatie")} ${VAT_LABEL_EN}, fixed price (${priceLei(pkg("audit-reparatie").price, "en")}). Want a new one? Online store from ${enPrice("magazin-start")} ${VAT_LABEL_EN} (${priceLei(pkg("magazin-start").price, "en")}).`}
+              {`Already have a website? We check it and repair it: ${enPrice("audit-reparatie")} ${VAT_LABEL_EN}, fixed price (${priceLei(pkg("audit-reparatie").price, "en")}). Want a new one? Website from ${enPrice("start-digital")} ${VAT_LABEL_EN}, online store from ${enPrice("magazin-digital-activ")} ${VAT_LABEL_EN}.`}
             </p>
             <p className="mt-3 text-sm text-neutral-300 font-light">
               <a href="#cost" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">See an example of the total cost ↓</a>
@@ -155,14 +162,15 @@ export default function PackagesPageEN() {
                 “Ask for this package” opens a short form. We answer within 24 working hours, with no obligation.
               </p>
 
-              {/* What you pay in total: the store example */}
+              {/* What you pay in total: two examples */}
               <div id="cost" className="scroll-mt-20 mt-8 rounded-2xl border border-white/10 bg-neutral-900/30 p-6 md:p-8">
                 <h3 className="text-xl md:text-2xl font-medium text-white"><Linie>What you pay in total</Linie></h3>
                 <p className="mt-2 text-sm text-neutral-400 font-light leading-relaxed">
-                  The example of an online store, with everything that adds to the package price.
+                  Two examples, with everything that adds to the package price.
                 </p>
-                <div className="mt-6 grid grid-cols-1 gap-8">
+                <div className="mt-6 grid grid-cols-1 gap-8 md:grid-cols-2">
                   {[
+                    { name: siteName, rows: costSite },
                     { name: storeName, rows: costStore },
                   ].map((ex) => (
                     <div key={ex.name} className="min-w-0">
@@ -208,7 +216,7 @@ export default function PackagesPageEN() {
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {webPackages.map((pkg, idx) => {
               const details = packagesEn[pkg.id];
               return (
@@ -375,6 +383,21 @@ export default function PackagesPageEN() {
                 </Reveal>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Physical Branding & Production B2B — linked to dedicated /en/production page to keep digital B2B pricing focused */}
+      <section id="production" className="scroll-mt-16 relative z-10 py-14 bg-[#050607] border-t border-white/10">
+        <div className="mx-auto max-w-7xl px-[min(1.5rem,6.2vw)]">
+          <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-5 text-sm leading-relaxed text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <span className="font-medium text-white">Physical branding, branded items or expo stands?</span>{" "}
+              <span>Our physical production packages live on their own dedicated page.</span>
+            </div>
+            <Link href="/en/production" className="shrink-0 font-mono text-[13px] font-medium text-white hover:underline underline-offset-4">
+              See the Production page →
+            </Link>
           </div>
         </div>
       </section>

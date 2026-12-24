@@ -47,9 +47,9 @@ export const VAT_LABEL = "+ TVA"; // spațiu care nu se rupe: eticheta rămâne
 export const VAT_NOTE = "Prețurile nu includ TVA.";
 
 /** Cota de TVA și cursul pentru rândul „aproximativ … lei cu TVA” de sub prețuri.
- *  Cursul e orientativ (BCE, 11 nov 2026: 1 € = 5,3451 lei); se actualizează aici, într-un singur loc. */
+ *  Cursul e orientativ (BNR, 23 dec 2026: 1 € = 5,3493 lei); se actualizează aici, într-un singur loc. */
 export const VAT_RATE = 0.21;
-export const EUR_RON = 5.3451;
+export const EUR_RON = 5.3493;
 
 /** „€267” → „aproximativ 1.730 lei cu TVA”; „€330 / lună” → „… / lună”; „de la €3.315” → „de la aproximativ …”.
  *  Rotunjit la 10 lei. Pentru engleză: separator de mii cu virgulă și textul în engleză. */
@@ -187,7 +187,7 @@ export const packages: Package[] = [
       "Textele și pozele vin de la tine; două runde de modificări incluse",
       `Găzduire inclusă în primul an; apoi ${HOSTING_AFTER_FIRST_YEAR} sau îl muți la găzduirea ta`,
       "Publicat pe domeniul tău (domeniul se plătește separat)",
-      "30 de zile de sprijin după lansare: WhatsApp, telefon și întâlniri online sau la biroul nostru din Focșani",
+      "30 de zile de sprijin tehnic după lansare (e-mail, telefon și apeluri online programate)",
     ],
     ideal: "Firme mici, cabinete și meșteri care au nevoie repede de o prezență online corectă, cu buget mic.",
     href: "/contact",
@@ -209,7 +209,7 @@ export const packages: Package[] = [
       "Arată bine și pe telefon",
       "Pregătit ca să fie găsit de Google și de asistenții AI (ChatGPT, Gemini)",
       "15 clipuri video scurte pentru lansare",
-      "30 de zile de sprijin după lansare: WhatsApp, telefon și întâlniri online sau la biroul nostru din Focșani",
+      "30 de zile de sprijin tehnic după lansare (e-mail, telefon și apeluri online programate)",
     ],
     ideal: "Firme de servicii, cabinete, consultanți și ateliere care intră serios în online.",
     href: "/contact",
@@ -231,7 +231,7 @@ export const packages: Package[] = [
       "Facturare automată, prin FGO sau SmartBill (programe de facturare)",
       "Temă pregătită de noi, adaptată mărcii tale; două runde de modificări",
       "Găzduirea, domeniul și contractele cu procesatorul de plăți, curierul și programul de facturare sunt ale tale",
-      "30 de zile de sprijin după lansare: WhatsApp, telefon și întâlniri online sau la biroul nostru din Focșani",
+      "30 de zile de sprijin tehnic după lansare (e-mail, telefon și apeluri online programate)",
     ],
     ideal: "Producători locali și magazine mici care vor să înceapă să vândă online fără o investiție mare.",
     href: "/contact",
@@ -253,7 +253,7 @@ export const packages: Package[] = [
       "Catalog de produse organizat ca să fie ușor de cumpărat",
       "Pregătit ca să fie găsit de Google și de asistenții AI (ChatGPT, Gemini)",
       "30 de clipuri video de prezentare a produselor, pentru lansare",
-      "30 de zile de sprijin după lansare: WhatsApp, telefon și întâlniri online sau la biroul nostru din Focșani",
+      "30 de zile de sprijin tehnic după lansare (e-mail, telefon și apeluri online programate)",
     ],
     ideal: "Magazine, distribuitori, producători locali și mărci în creștere care vor să vândă mult online.",
     href: "/contact",

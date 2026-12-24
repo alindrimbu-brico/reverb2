@@ -7,6 +7,7 @@ export const metadata = pageMeta({
   description: "Reverb demo for an Asian paperboard and packaging manufacturer: industrial catalogue, dynamic markup pricing and a B2B structure.",
   path: "/en/xiaolong",
   languages: { ro: "/xiaolong", en: "/en/xiaolong", "x-default": "/xiaolong" },
+  noindex: true,
 });
 
 export default function Layout({ children }: { children: React.ReactNode }) {

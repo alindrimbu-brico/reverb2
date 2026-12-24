@@ -120,7 +120,7 @@ export default function EnglishHomePage() {
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">02</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Launch</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Website repaired in ${enDelivery("audit-reparatie")}, new online store in ${enDelivery("magazin-start")}.`}</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Website repaired in ${enDelivery("audit-reparatie")}, new online store in ${enDelivery("magazin-digital-activ")}.`}</p>
             </div>
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">03</div>
@@ -156,7 +156,7 @@ export default function EnglishHomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-4">02</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-2">We repair or build</h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                {`Repair: ${enDelivery("audit-reparatie")}. New store: ${enDelivery("magazin-start")}, paid half at the start and half on delivery.`}
+                {`Repair: ${enDelivery("audit-reparatie")}. New store: ${enDelivery("magazin-digital-activ")}, paid half at the start and half on delivery.`}
               </p>
             </div>
 
