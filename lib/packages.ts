@@ -91,13 +91,13 @@ export const packages: Package[] = [
     shortName: "Audit și reparație",
     tagline: "Viteză, conversie și vizibilitate în ChatGPT și Google.",
     price: "€490",
-    delivery: "7 zile lucrătoare",
+    delivery: "3 zile",
     category: "web",
     description:
-      "Pentru site-ul pe care îl ai deja. Preț fix, gata în 7 zile lucrătoare de când primim accesul.",
+      "Pentru site-ul pe care îl ai deja. Preț fix, gata în 3 zile de când primim accesul.",
     includes: [
       "Primești o foaie cu problemele găsite și cum le verifici singur",
-      "Reparăm cel mult 3 probleme din foaie, pe cel mult 5 pagini",
+      "Reparăm toate problemele găsite la audit",
       "Măsurăm înainte și după",
       "Dacă o problemă nu se poate repara, ți-o spunem înainte să plătești",
     ],

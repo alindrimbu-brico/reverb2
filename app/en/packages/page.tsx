@@ -46,7 +46,7 @@ const costStore = [
 const faqsEN = [
   {
     q: "How long does a project take?",
-    a: "The audit with repair is ready in 7 working days from the day we get access to the website. For video packages, the first clips arrive within 48 hours of signing. A presentation website takes 7 to 14 days, a complete online store 14 to 30 days.",
+    a: "The audit with repair is ready in 3 days from the day we get access to the website. For video packages, the first clips arrive within 48 hours of signing. A presentation website takes 7 to 14 days, a complete online store 14 to 30 days.",
   },
   {
     q: "How do I pay?",

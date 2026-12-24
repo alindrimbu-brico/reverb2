@@ -68,16 +68,16 @@
 "k": "text",
 "p": "/",
 "t": "Ai deja site? Audit și reparație, la preț fix: €490 + TVA.",
-"c": "Ai deja site? Audit și reparație, la preț fix: €490 + TVA.Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în 7 zile lucrătoare de când primim accesul; aproximativ 3.170 lei cu TVA.",
+"c": "Ai deja site? Audit și reparație, la preț fix: €490 + TVA.Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în 3 zile de când primim accesul; aproximativ 3.170 lei cu TVA.",
 "key": "Ai deja site? Audit și reparație, la preț fix: €# + TVA."
 },
 {
 "i": 10,
 "k": "text",
 "p": "/",
-"t": "Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în 7 zile lucrătoare de când primim accesul; aproximativ 3.170 lei cu TVA.",
-"c": "Ai deja site? Audit și reparație, la preț fix: €490 + TVA.Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în 7 zile lucrătoare de când primim accesul; aproximativ 3.170 lei cu TVA.",
-"key": "Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în # zile lucrătoare de când primim accesul; aproximativ # lei cu TVA."
+"t": "Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în 3 zile de când primim accesul; aproximativ 3.170 lei cu TVA.",
+"c": "Ai deja site? Audit și reparație, la preț fix: €490 + TVA.Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în 3 zile de când primim accesul; aproximativ 3.170 lei cu TVA.",
+"key": "Viteză, conversie și vizibilitate în ChatGPT și Google. Gata în # zile de când primim accesul; aproximativ # lei cu TVA."
 },
 {
 "i": 11,
@@ -187,9 +187,9 @@
 "i": 24,
 "k": "text",
 "p": "/",
-"t": "Site reparat în 7 zile lucrătoare, magazin online nou în 14–30 zile.",
+"t": "Site reparat în 3 zile, magazin online nou în 14–30 zile.",
 "c": "",
-"key": "Site reparat în # zile lucrătoare, magazin online nou în #–# zile."
+"key": "Site reparat în # zile, magazin online nou în #–# zile."
 },
 {
 "i": 25,
@@ -251,9 +251,9 @@
 "i": 32,
 "k": "text",
 "p": "/",
-"t": "Reparație: 7 zile lucrătoare. Magazin nou: 14–30 zile, cu plata jumătate la început, jumătate la predare.",
+"t": "Reparație: 3 zile. Magazin nou: 14–30 zile, cu plata jumătate la început, jumătate la predare.",
 "c": "",
-"key": "Reparație: # zile lucrătoare. Magazin nou: #–# zile, cu plata jumătate la început, jumătate la predare."
+"key": "Reparație: # zile. Magazin nou: #–# zile, cu plata jumătate la început, jumătate la predare."
 },
 {
 "i": 33,
@@ -331,9 +331,9 @@
 "i": 42,
 "k": "text",
 "p": "/",
-"t": "Reparăm cel mult 3 probleme din foaie, pe cel mult 5 pagini",
+"t": "Reparăm toate problemele găsite la audit",
 "c": "",
-"key": "Reparăm cel mult # probleme din foaie, pe cel mult # pagini"
+"key": "Reparăm toate problemele găsite la audit"
 },
 {
 "i": 43,
@@ -371,9 +371,9 @@
 "i": 47,
 "k": "text",
 "p": "/",
-"t": "Preț fix. Gata în 7 zile lucrătoare de când primim accesul.",
+"t": "Preț fix. Gata în 3 zile de când primim accesul.",
 "c": "",
-"key": "Preț fix. Gata în # zile lucrătoare de când primim accesul."
+"key": "Preț fix. Gata în # zile de când primim accesul."
 },
 {
 "i": 48,
@@ -851,9 +851,9 @@
 "i": 107,
 "k": "text",
 "p": "/servicii",
-"t": "Preț fix, gata în 7 zile lucrătoare de când primim accesul",
+"t": "Preț fix, gata în 3 zile de când primim accesul",
 "c": "",
-"key": "Preț fix, gata în # zile lucrătoare de când primim accesul"
+"key": "Preț fix, gata în # zile de când primim accesul"
 },
 {
 "i": 108,
@@ -2339,9 +2339,9 @@
 "i": 293,
 "k": "text",
 "p": "/pachete",
-"t": "7 zile lucrătoare",
-"c": "Audit și reparațieViteză, conversie și vizibilitate în ChatGPT și Google.7 zile lucrătoare€490+ TVAaproximativ 3.170 lei cu TVA",
-"key": "# zile lucrătoare"
+"t": "3 zile",
+"c": "Audit și reparațieViteză, conversie și vizibilitate în ChatGPT și Google.3 zile€490+ TVAaproximativ 3.170 lei cu TVA",
+"key": "# zile"
 },
 {
 "i": 294,
@@ -2755,9 +2755,9 @@
 "i": 345,
 "k": "text",
 "p": "/pachete",
-"t": "Pentru site-ul pe care îl ai deja. Preț fix, gata în 7 zile lucrătoare de când primim accesul.",
+"t": "Pentru site-ul pe care îl ai deja. Preț fix, gata în 3 zile de când primim accesul.",
 "c": "",
-"key": "Pentru site-ul pe care îl ai deja. Preț fix, gata în # zile lucrătoare de când primim accesul."
+"key": "Pentru site-ul pe care îl ai deja. Preț fix, gata în # zile de când primim accesul."
 },
 {
 "i": 346,
@@ -3179,9 +3179,9 @@
 "i": 398,
 "k": "text",
 "p": "/pachete",
-"t": "Auditul cu reparație e gata în 7 zile lucrătoare de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
+"t": "Auditul cu reparație e gata în 3 zile de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
 "c": "",
-"key": "Auditul cu reparație e gata în # zile lucrătoare de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în # de ore de la semnare. Un website de prezentare durează #–# zile, iar un magazin online complet între # și # de zile."
+"key": "Auditul cu reparație e gata în # zile de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în # de ore de la semnare. Un website de prezentare durează #–# zile, iar un magazin online complet între # și # de zile."
 },
 {
 "i": 399,

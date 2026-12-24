@@ -10,7 +10,7 @@
 ## Servicii și pachete B2B principale
 
 - [Pachete & Prețuri (RO)](https://reverb.ro/pachete):
-  - **Audit și reparație** — €490 (+ TVA), preț fix, gata în 7 zile lucrătoare de la primirea accesului: pentru site-ul pe care firma îl are deja. Foaie cu problemele găsite, cel mult 3 probleme reparate pe cel mult 5 pagini, măsurate înainte și după.
+  - **Audit și reparație** — €490 (+ TVA), preț fix, gata în 3 zile de la primirea accesului: pentru site-ul pe care firma îl are deja. Foaie cu problemele găsite; le reparăm pe toate și măsurăm înainte și după.
   - **Start Digital Web și Video** — €1.275 (+ TVA), livrare 7–14 zile: site rapid (3–5 pagini, design dedicat, pregătit pentru Google și asistenți AI) + 15 clipuri video scurte.
   - **Magazin Start** — €690 (+ TVA), livrare 14–21 zile: magazin WooCommerce gata de vânzare (până la 50 produse încărcate, plată cu cardul, facturare automată FGO/SmartBill, curier AWB).
   - **Magazin Digital Activ** — €2.499 (+ TVA), livrare 14–30 zile: magazin online complet cu automatizări de facturare/curieri, structură pentru Google și AI + 30 clipuri video.

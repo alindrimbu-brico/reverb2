@@ -47,7 +47,7 @@ const costMagazin = [
 const faqs = [
   {
     q: "Cât durează un proiect?",
-    a: "Auditul cu reparație e gata în 7 zile lucrătoare de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
+    a: "Auditul cu reparație e gata în 3 zile de când primim accesul la site. Pentru promovare video AI, primele livrabile încep în 48 de ore de la semnare. Un website de prezentare durează 7–14 zile, iar un magazin online complet între 14 și 30 de zile.",
   },
   {
     q: "Cum funcționează plata?",

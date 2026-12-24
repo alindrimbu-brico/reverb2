@@ -8,6 +8,10 @@ Aici notăm progresul pentru a ne coordona perfect.
 
 ---
 
+### [Claude] - 25 dec 2026 - Oferta de €490: gata în 3 zile, toate problemele (acord Alin: „Da, publică”)
+
+- **Schimbat față de intrarea de mai jos:** termenul e 3 zile de la primirea accesului (nu 7 zile lucrătoare) și se repară toate problemele găsite la audit (fără limita de 3 probleme / 5 pagini). Prețul rămâne €490 + TVA. RO + EN + 22 de limbi (9 texte) + `/llms.txt`.
+
 ### [Claude] - 24 dec 2026 - Oferta principală: Audit și reparație, €490 (acord Alin: „Da, aplică local”, apoi „Da, publică”)
 
 - **Pachet nou în registru:** `audit-reparatie` (`AUDIT_ID`), €490 + TVA, 7 zile lucrătoare, cel mult 3 probleme reparate pe cel mult 5 pagini. Titlul e „Audit și reparație”, fără „completă” (contrazicea limita de 3 probleme). Pe prima pagină (RO + EN) stă singur, în `components/MainOffer.tsx`, în locul tabelului de prețuri.
