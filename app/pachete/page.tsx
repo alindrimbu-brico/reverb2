@@ -6,7 +6,7 @@ import { costLead, costRows, costSummary, costVatNote } from "@/lib/thirdPartyCo
 import WorkShots from "@/components/WorkShots";
 import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
-import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceLei, VAT_LABEL } from "@/lib/packages";
+import { packages, pkg, priceLei, VAT_LABEL } from "@/lib/packages";
 import PriceBig from "@/components/PriceBig";
 import { liveProjectsRo } from "@/lib/liveProjects";
 
@@ -14,9 +14,9 @@ import { liveProjectsRo } from "@/lib/liveProjects";
 const LUCRARI = ["Bricolando.ro", "RaftPlin.ro", "Kalki.nexus"];
 const lucrari = LUCRARI.map((n) => liveProjectsRo.find((p) => p.name === n)).filter((p) => !!p);
 
-// Prețurile de pornire, din registru: propoziția de sus, descrierea paginii și caseta „Cât plătești în total”.
-const site = pkg("site-start");
-const magazin = pkg("magazin-start");
+// Prețurile de pornire B2B, din registru (site-start €267 și magazin-start €690 rămân active pe ?pachet=... și /magazine-online, dar nu intră în grila principală B2B).
+const site = pkg("start-digital");
+const magazin = pkg("magazin-digital-activ");
 
 export const metadata: Metadata = {
   alternates: { canonical: "/pachete", languages: { ro: "/pachete", en: "/en/packages", "x-default": "/pachete" } },
@@ -32,8 +32,8 @@ const platesti = (p: { price: string }) =>
 const costSite = [
   platesti(site),
   "Domeniul (numele site-ului, de exemplu numele-firmei.ro): câteva zeci de lei pe an, plătiți de tine firmei de la care îl cumperi.",
-  `Găzduirea (locul unde stă site-ul pe internet): inclusă în primul an. Din al doilea an, ${HOSTING_AFTER_FIRST_YEAR} ${VAT_LABEL} sau muți site-ul la altă firmă de găzduire.`,
-  `Pe scurt: în primul an ${site.price} și domeniul; apoi ${HOSTING_AFTER_FIRST_YEAR} și domeniul.`,
+  "Găzduirea și infrastructura se aleg pe numele firmei tale, în funcție de trafic — fără să fii legat de noi.",
+  `Pe scurt: ${site.price} (+ TVA) o singură dată pentru site + 15 clipuri, plus domeniul și găzduirea ta.`,
 ];
 const costMagazin = [
   platesti(magazin),
@@ -80,8 +80,7 @@ const faqs = [
 
 export default function PachetePage() {
   const socialPackages = packages.filter((p) => p.category === "social");
-  const webPackages = packages.filter((p) => p.category === "web" || p.category === "b2b");
-  const productionPackages = packages.filter((p) => p.category === "productie");
+  const webPackages = packages.filter((p) => (p.category === "web" || p.category === "b2b") && p.id !== "site-start" && p.id !== "magazin-start");
 
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
@@ -214,7 +213,7 @@ export default function PachetePage() {
           </div>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 items-stretch">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 items-stretch">
           {webPackages.map((pkg, idx) => (
             <Reveal key={pkg.id} delay={idx * 100}>
               <div
@@ -354,82 +353,16 @@ export default function PachetePage() {
         </div>
       </section>
 
-      {/* Branding Fizic & Producție B2B */}
-      <section id="productie" className="scroll-mt-16 relative z-10 py-24 px-[min(1.5rem,6.2vw)] lg:px-10 max-w-7xl mx-auto border-b border-white/10">
-        <Reveal>
-          <div className="max-w-5xl mb-16">
-            <div className="text-[13px] font-mono uppercase tracking-[0.3em] text-neutral-500 mb-3">03 / BRANDING FIZIC ȘI PRODUCȚIE</div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-white tracking-tight leading-tight">
-              <Linie>Identitate fizică, obiecte cu logo și standuri expo</Linie>
-            </h2>
-            <p className="mt-4 text-sm text-neutral-400 font-light leading-relaxed">
-              Print UV industrial, personalizare textilă DTG/DTF, gravură laser, cutii de serie mică, firme luminoase și standuri expo.{" "}
-              <Link href="/productie" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">
-                Vezi pagina dedicată Producție →
-              </Link>
-            </p>
+      {/* Branding Fizic & Producție B2B — mutat pe pagina dedicată /productie pentru claritatea grilei digitale B2B */}
+      <section id="productie" className="scroll-mt-16 relative z-10 py-14 px-[min(1.5rem,6.2vw)] lg:px-10 max-w-7xl mx-auto border-b border-white/10">
+        <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-5 text-sm leading-relaxed text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span className="font-medium text-white">Branding fizic, obiecte cu logo și standuri expo?</span>{" "}
+            <span>Pachetele de producție fizică stau separat, pe pagina lor dedicată.</span>
           </div>
-        </Reveal>
-
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3 items-stretch">
-          {productionPackages.map((pkg, idx) => (
-            <Reveal key={pkg.id} delay={idx * 100}>
-              <div
-                className={`relative h-full rounded-3xl p-[min(2rem,8.2vw)] md:p-10 flex flex-col justify-between break-words border transition-all duration-300 ${
-                  pkg.highlight
-                    ? "bg-gradient-to-b from-neutral-900 to-[#121316] border-white/30 shadow-[0_0_40px_rgba(255,255,255,0.06)] scale-100 lg:scale-[1.02]"
-                    : "bg-neutral-900/30 border-white/10"
-                }`}
-              >
-                {pkg.badge && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white px-4 py-1 text-[13px] font-mono font-bold uppercase tracking-widest text-black shadow-md">
-                    {pkg.badge}
-                  </div>
-                )}
-
-                <div>
-                  <div className="text-[13px] font-mono uppercase tracking-widest text-neutral-500 mb-2">
-                    {pkg.delivery}
-                  </div>
-                  <h3 className="text-2xl font-medium text-white mb-2"><Linie>{pkg.name}</Linie></h3>
-                  <div className="text-[length:min(2.25rem,11vw)] font-light text-white mb-1"><PriceBig price={pkg.price} vat={VAT_LABEL} /></div>
-                  <div className="mb-4 text-[13px] text-neutral-400">{priceLei(pkg.price)}</div>
-                  <p className="text-sm text-neutral-400 font-light leading-relaxed mb-6 border-b border-white/10 pb-6">
-                    {pkg.description}
-                  </p>
-
-                  <ul className="space-y-3 text-[13px] text-neutral-300 font-mono mb-8">
-                    {pkg.includes.map((inc) => (
-                      <li key={inc} className="flex items-start gap-2.5">
-                        <span className="text-neutral-400 mt-0.5">•</span>
-                        <span className="min-w-0">{inc}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div>
-                  <div className="p-[min(1rem,4.1vw)] rounded-xl bg-white/[0.02] border border-white/5 text-[13px] text-neutral-400 font-light mb-6">
-                    <strong className="text-neutral-300 block mb-1">Ideal pentru:</strong>
-                    {pkg.ideal}
-                  </div>
-                  <Link
-                    href={`/contact?pachet=${pkg.id}`}
-                    data-umami-event="contact-click"
-                    data-umami-event-loc="pachete-card"
-                    data-umami-event-pachet={pkg.id}
-                    className={`block w-full text-center rounded-full px-3 lg:px-1 py-3.5 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider lg:tracking-normal xl:tracking-widest transition-all ${
-                      pkg.highlight
-                        ? "bg-white text-black font-bold hover:bg-neutral-200 shadow-md"
-                        : "border border-white/20 text-white hover:bg-white hover:text-black"
-                    }`}
-                  >
-                    Cere ofertă →
-                  </Link>
-                </div>
-              </div>
-            </Reveal>
-          ))}
+          <Link href="/productie" className="shrink-0 font-mono text-[13px] font-medium text-white hover:underline underline-offset-4">
+            Vezi pagina dedicată Producție →
+          </Link>
         </div>
       </section>
 

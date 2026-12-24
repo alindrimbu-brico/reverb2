@@ -8,6 +8,13 @@ Aici notăm progresul pentru a ne coordona perfect.
 
 ---
 
+### [Antigravity / Gemini] - 24 dec 2026 - Curățare B2B, viteză mobil 4G, /llms.txt și curățare sitemap (acord Alin: „4. da curata reverb”)
+
+- **Viteză mobil 4G:** scos `fetchPriority="high"` și pus `loading="lazy"` pe `components/home/HeroWork.tsx` (imaginea desktop `bricolando-ro.jpg` `53,7 KB` nu mai concurează pe mobil 4G cu CSS-ul critic când `.hero3-work` e `display: none`); adăugat `@source not "../public"`, `"../docs"`, `"../scripts"` în `app/globals.css`; șters fișierul orfan nefolosit `public/ai_human_poster.png` (`830 KB`).
+- **Grilă B2B curată (RO + EN, ZERO ID-uri șterse din `lib/packages.ts`):** `EUR_RON = 5.3493` (BNR 23 dec 2026); pe `/` (`/en`) și `/pachete` (`/en/packages`) sunt evidențiate pachetele B2B coerente (`start-digital` €1.275, `magazin-digital-activ` €2.499, `administrare-site-ai` de la €195/lună, `infrastructura-enterprise` de la €3.315, plus video social), ascunzând `site-start` (€267) și `magazin-start` (€690) din grila principală și mutând `#productie` spre link discret către `/productie` (`/en/production`), păstrând 100% din `PackageId`, `pkg()` și `?pachet=...` aliases intacte. Clarificate formulările de suport post-lansare (e-mail/telefon/apel online programat) și integrări ERP complexe (proiect separat) în `lib/packages.ts` și `lib/packagesEn.ts`.
+- **`public/llms.txt`:** adăugat fișierul structurat `https://reverb.ro/llms.txt` (RO + EN, prețuri și URL-uri reale din registru).
+- **Sitemap curățat (`36` adrese indexabile, `0` 404):** `/nevronix`, `/en/nevronix`, `/xiaolong`, `/en/xiaolong` și `/humanoid-reality-2026` (+ cele 4 capitole) scoase din `sitemap.xml` și trecute în `NOINDEX` (`lib/routes.ts`, `scripts/check-seo.mjs`, `middleware.ts` cu `X-Robots-Tag: noindex, follow` și metadata `robots` pe pagini) — paginile rămân accesibile la URL-urile lor.
+
 ### [Antigravity / Gemini] - 23 dec 2026 - Finalizarea celor 4 proiecte filosofice și de relații (publicate pe 23 dec 2026, la cererea lui Alin)
 
 La cererea lui Alin („Vreau să continui și să finalizez cele patru proiecte. La final să-mi dai link-urile.”), au fost construite/refăcute și verificate cap-coadă (build curat, `check-seo.mjs` OK, Playwright desktop + mobil, 0 imagini Unsplash externe, 0 linkuri moarte `#`):

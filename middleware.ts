@@ -142,6 +142,17 @@ export async function middleware(request: NextRequest) {
   if (!gazdaProprie && isMockupPath(url.pathname)) {
     response.headers.set('X-Robots-Tag', 'noindex, follow');
   }
+  // Pagini experimentale/non-B2B păstrate accesibile la URL, dar scoase din indexare (24 dec 2026).
+  if (
+    url.pathname === '/nevronix' ||
+    url.pathname === '/en/nevronix' ||
+    url.pathname === '/xiaolong' ||
+    url.pathname === '/en/xiaolong' ||
+    url.pathname === '/humanoid-reality-2026' ||
+    url.pathname.startsWith('/humanoid-reality-2026/')
+  ) {
+    response.headers.set('X-Robots-Tag', 'noindex, follow');
+  }
   // Copiile de pe *.vercel.app (reverb-one, reverb2, previzualizări) nu trebuie indexate: doar reverb.ro.
   if (hostname.endsWith('.vercel.app')) {
     response.headers.set('X-Robots-Tag', 'noindex, nofollow');

@@ -6,7 +6,7 @@ import { costLead, costRows, costSummary, costVatNote } from "@/lib/thirdPartyCo
 import WorkShots from "@/components/WorkShots";
 import PriceTable from "@/components/PriceTable";
 import { Linie } from "@/components/RunningLine";
-import { HOSTING_AFTER_FIRST_YEAR, packages, pkg, priceEn, priceLei } from "@/lib/packages";
+import { packages, pkg, priceLei } from "@/lib/packages";
 import { packagesEn, enPrice, enDelivery, VAT_LABEL_EN } from "@/lib/packagesEn";
 import PriceBig from "@/components/PriceBig";
 import { liveProjectsEn } from "@/lib/liveProjects";
@@ -15,29 +15,28 @@ import { liveProjectsEn } from "@/lib/liveProjects";
 const WORK = ["Bricolando.ro", "RaftPlin.ro", "Kalki.nexus"];
 const work = WORK.map((n) => liveProjectsEn.find((p) => p.name === n)).filter((p) => !!p);
 
-// Starting prices, from the registry: the sentence at the top, the page description and the "What you pay in total" box.
-const siteName = packagesEn["site-start"].name;
-const storeName = packagesEn["magazin-start"].name;
-const hostingLater = priceEn(HOSTING_AFTER_FIRST_YEAR);
+// Starting B2B prices, from the registry (site-start and magazin-start remain valid via ?package=..., hidden from main B2B grid).
+const siteName = packagesEn["start-digital"].name;
+const storeName = packagesEn["magazin-digital-activ"].name;
 
 export const metadata: Metadata = {
   alternates: { canonical: "/en/packages", languages: { ro: "/pachete", en: "/en/packages", "x-default": "/pachete" } },
   title: "Packages & Pricing — Reverb Digital",
-  description: `Clear prices for presentation websites, online stores and short videos for social media. Website from ${enPrice("site-start")}, online store from ${enPrice("magazin-start")}, plus VAT.`,
+  description: `Clear prices for presentation websites, online stores and short videos for social media. Website from ${enPrice("start-digital")}, online store from ${enPrice("magazin-digital-activ")}, plus VAT.`,
 };
 
 // The "What you pay in total" box: what the registry and the FAQ say; below it, example prices of other companies,
 // from lib/thirdPartyCosts.ts.
-const youPay = (id: "site-start" | "magazin-start") =>
+const youPay = (id: "start-digital" | "magazin-digital-activ") =>
   `You pay us once: ${enPrice(id)} ${VAT_LABEL_EN} (${priceLei(pkg(id).price, "en")}), half at the start and half on delivery.`;
 const costSite = [
-  youPay("site-start"),
+  youPay("start-digital"),
   "The domain (the name of the site, for example your-business.com): a small yearly fee, paid by you to the company you buy it from.",
-  `Hosting (where the site lives on the internet): included for the first year. From the second year, ${hostingLater} ${VAT_LABEL_EN}, or you move the site to another hosting company.`,
-  `In short: ${enPrice("site-start")} and the domain in the first year; then ${hostingLater} and the domain.`,
+  "Hosting and infrastructure are set up in your company's name, matched to your traffic — with no lock-in.",
+  `In short: ${enPrice("start-digital")} (+ VAT) once for website + 15 launch videos, plus your own domain and hosting.`,
 ];
 const costStore = [
-  youPay("magazin-start"),
+  youPay("magazin-digital-activ"),
   "For the store you pay us nothing monthly.",
   "You pay even if you sell nothing: hosting, the domain and the invoicing program. You pay these yourself, directly to those companies.",
   "You pay only when you sell: a fee on each card payment and the courier for each parcel.",
@@ -81,8 +80,7 @@ const faqsEN = [
 
 export default function PackagesPageEN() {
   const socialPackages = packages.filter((p) => p.category === "social");
-  const webPackages = packages.filter((p) => p.category === "web" || p.category === "b2b");
-  const productionPackages = packages.filter((p) => p.category === "productie");
+  const webPackages = packages.filter((p) => (p.category === "web" || p.category === "b2b") && p.id !== "site-start" && p.id !== "magazin-start");
 
   return (
     <div className="bg-[#070809] text-neutral-100 min-h-screen font-sans selection:bg-neutral-700 selection:text-white antialiased">
@@ -117,7 +115,7 @@ export default function PackagesPageEN() {
           <Reveal delay={0.2}>
             {/* What we do and where prices start (from the registry), then the link to the total-cost example. */}
             <p className="mx-auto mt-6 max-w-2xl text-lg md:text-xl text-white font-light leading-relaxed">
-              {`We build presentation websites and online stores. Website from ${enPrice("site-start")} ${VAT_LABEL_EN} (${priceLei(pkg("site-start").price, "en")}), online store from ${enPrice("magazin-start")} ${VAT_LABEL_EN} (${priceLei(pkg("magazin-start").price, "en")}).`}
+              {`We build presentation websites and online stores. Website from ${enPrice("start-digital")} ${VAT_LABEL_EN} (${priceLei(pkg("start-digital").price, "en")}), online store from ${enPrice("magazin-digital-activ")} ${VAT_LABEL_EN} (${priceLei(pkg("magazin-digital-activ").price, "en")}).`}
             </p>
             <p className="mt-3 text-sm text-neutral-300 font-light">
               <a href="#cost" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">See an example of the total cost ↓</a>
@@ -217,7 +215,7 @@ export default function PackagesPageEN() {
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {webPackages.map((pkg, idx) => {
               const details = packagesEn[pkg.id];
               return (
@@ -388,98 +386,17 @@ export default function PackagesPageEN() {
         </div>
       </section>
 
-      {/* Physical Branding & Production B2B */}
-      <section id="production" className="scroll-mt-16 relative z-10 py-20 md:py-28 bg-[#050607] border-t border-white/10">
+      {/* Physical Branding & Production B2B — linked to dedicated /en/production page to keep digital B2B pricing focused */}
+      <section id="production" className="scroll-mt-16 relative z-10 py-14 bg-[#050607] border-t border-white/10">
         <div className="mx-auto max-w-7xl px-[min(1.5rem,6.2vw)]">
-          <Reveal>
-            <div className="mb-12 border-b border-white/10 pb-6 max-w-5xl">
-              <div className="text-[13px] font-mono uppercase tracking-[0.14em] text-neutral-500 mb-2">
-                03 / PHYSICAL BRANDING AND PRODUCTION
-              </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light text-white tracking-tight leading-tight">
-                <Linie>Physical identity, logo items and expo stands</Linie>
-              </h2>
-              <p className="mt-4 text-sm text-neutral-400 font-light leading-relaxed">
-                Industrial UV printing, DTG/DTF apparel branding, laser engraving, die-free short-run boxes, illuminated signs and expo stands.{" "}
-                <Link href="/en/production" className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">
-                  See the Production page →
-                </Link>
-              </p>
+          <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-5 text-sm leading-relaxed text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <span className="font-medium text-white">Physical branding, branded items or expo stands?</span>{" "}
+              <span>Our physical production packages live on their own dedicated page.</span>
             </div>
-          </Reveal>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {productionPackages.map((pkg, idx) => {
-              const details = packagesEn[pkg.id];
-              return (
-                <Reveal key={pkg.id} delay={0.1 * idx}>
-                  <div
-                    className={`relative flex flex-col justify-between break-words p-[min(2rem,8.2vw)] sm:p-10 rounded-2xl border transition-all duration-300 h-full ${
-                      pkg.highlight
-                        ? "bg-gradient-to-b from-neutral-900 to-[#121316] border-white/30 shadow-[0_0_40px_rgba(255,255,255,0.05)]"
-                        : "bg-[#0c0d0e]/80 border-white/10 hover:border-white/20"
-                    }`}
-                  >
-                    <div>
-                      {details.badge && (
-                        <div className="mb-4">
-                          <span className="inline-block whitespace-nowrap px-3 py-1 text-[13px] font-mono uppercase tracking-widest bg-white text-black font-bold rounded-full">
-                            {details.badge}
-                          </span>
-                        </div>
-                      )}
-
-                      <div className="text-2xl sm:text-3xl font-mono text-white mb-2 font-light">
-                        <PriceBig price={enPrice(pkg.id)} vat={VAT_LABEL_EN} mono={false} />
-                      </div>
-                      <div className="mb-3 text-[13px] text-neutral-400">{priceLei(pkg.price, "en")}</div>
-
-                      <div className="text-[13px] font-mono text-neutral-400 mb-4 pb-4 border-b border-white/10">
-                        {enDelivery(pkg.id)}
-                      </div>
-
-                      <h3 className="text-xl font-medium text-white mb-2">
-                        <Linie>{details.name}</Linie>
-                      </h3>
-
-                      <p className="text-[13px] leading-snug font-mono text-neutral-400 uppercase tracking-wider mb-4">
-                        {details.tagline}
-                      </p>
-
-                      <p className="text-sm text-neutral-300 font-light leading-relaxed mb-8">
-                        {details.description}
-                      </p>
-
-                      <div className="space-y-2.5 pt-6 border-t border-white/10 font-mono text-[13px] text-neutral-400 mb-8">
-                        <div className="text-[13px] uppercase tracking-[0.14em] text-neutral-400 font-bold mb-3">
-                          What you get:
-                        </div>
-                        {details.includes.map((inc, i) => (
-                          <div key={i} className="flex items-start gap-2.5">
-                            <span className="text-white text-[13px] mt-0.5">▪</span>
-                            <span className="min-w-0 text-neutral-300 font-sans text-sm leading-relaxed">{inc}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-
-                    <Link
-                      href={`/en/contact?package=${pkg.id}`}
-                      data-umami-event="contact-click"
-                      data-umami-event-loc="pachete-card"
-                      data-umami-event-pachet={pkg.id}
-                      className={`inline-flex items-center justify-center rounded-full py-3.5 px-4 lg:px-2 text-[13px] leading-snug text-balance font-mono uppercase tracking-wider lg:tracking-normal xl:tracking-widest transition-all text-center ${
-                        pkg.highlight
-                          ? "bg-white text-black hover:bg-neutral-200 font-bold shadow-md"
-                          : "border border-white/20 bg-white/5 text-white hover:bg-white/10"
-                      }`}
-                    >
-                      Request a quote →
-                    </Link>
-                  </div>
-                </Reveal>
-              );
-            })}
+            <Link href="/en/production" className="shrink-0 font-mono text-[13px] font-medium text-white hover:underline underline-offset-4">
+              See the Production page →
+            </Link>
           </div>
         </div>
       </section>

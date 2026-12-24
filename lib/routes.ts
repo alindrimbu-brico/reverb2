@@ -20,8 +20,6 @@ export const RO_EN_PAIRS: [string, string][] = [
   ["/contact", "/en/contact"],
   ["/legal", "/en/legal"],
   ["/confidentialitate", "/en/privacy"],
-  ["/nevronix", "/en/nevronix"],
-  ["/xiaolong", "/en/xiaolong"],
   ["/showcase", "/en/showcase"],
 ];
 
@@ -29,11 +27,6 @@ export const RO_EN_PAIRS: [string, string][] = [
 export const RO_ONLY: string[] = [
   "/clarity-architecture",
   "/convertor",
-  "/humanoid-reality-2026",
-  "/humanoid-reality-2026/ai-leaders",
-  "/humanoid-reality-2026/democratization",
-  "/humanoid-reality-2026/mass-production",
-  "/humanoid-reality-2026/peak-performance",
 ];
 
 /** Showcase-uri care există și în RO (/showcase/x), și în EN (/en/showcase/x). */
@@ -150,8 +143,23 @@ export function isMockupPath(pathname: string): boolean {
   return STATIC_MOCKUP_DIRS.includes(first);
 }
 
-/** Pagini care rămân accesibile, dar nu se indexează. */
-export const NOINDEX: string[] = ["/portal", "/en/portal", "/guru", "/instaleaza", "/studio"];
+/** Pagini care rămân accesibile, dar nu se indexează (inclusiv paginile non-B2B scoase din sitemap pe 24 dec 2026). */
+export const NOINDEX: string[] = [
+  "/portal",
+  "/en/portal",
+  "/guru",
+  "/instaleaza",
+  "/studio",
+  "/nevronix",
+  "/en/nevronix",
+  "/xiaolong",
+  "/en/xiaolong",
+  "/humanoid-reality-2026",
+  "/humanoid-reality-2026/ai-leaders",
+  "/humanoid-reality-2026/democratization",
+  "/humanoid-reality-2026/mass-production",
+  "/humanoid-reality-2026/peak-performance",
+];
 
 /** Pagini care doar redirecționează (nu au conținut propriu). */
 export const REDIRECT_PAGES: string[] = ["/showcase/xiaolong", "/en/showcase/xiaolong"];

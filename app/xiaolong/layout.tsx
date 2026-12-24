@@ -7,6 +7,7 @@ export const metadata = pageMeta({
   description: "Prezentare demonstrativă Reverb pentru un producător asiatic de carton și ambalaje: catalog industrial, prețuri cu adaos dinamic și structură B2B.",
   path: "/xiaolong",
   languages: { ro: "/xiaolong", en: "/en/xiaolong", "x-default": "/xiaolong" },
+  noindex: true,
 });
 
 export default function Layout({ children }: { children: React.ReactNode }) {

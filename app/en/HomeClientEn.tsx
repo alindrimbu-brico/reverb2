@@ -19,7 +19,7 @@ import { packagesEn, enPrice, enDelivery, VAT_NOTE_EN } from "@/lib/packagesEn";
 // The lower "Portfolio." section (6 selected projects) is gone, as on the boards: every project stays on /en/portfolio.
 
 // "approx. 1,730 lei incl. VAT" → "approx. 1,730 lei" (the row under the prices says once that VAT is included).
-const lei = (id: "site-start" | "magazin-start") => priceLei(pkg(id).price, "en").replace(" incl. VAT", "");
+const lei = (id: "start-digital" | "magazin-digital-activ") => priceLei(pkg(id).price, "en").replace(" incl. VAT", "");
 
 // The step-3 type scale (outside the h1, which takes its size from .hero3 h1): section title, names and prices 24 px,
 // text 17 px, secondary 15 px, label 13 px; weights 400 and 500 (the line atlas has w400 and w500).
@@ -66,8 +66,8 @@ export default function EnglishHomePage() {
             <div className="hero3-rest">
               {/* Where each one starts (from the registry). */}
               <p className="max-w-[40rem] text-balance text-[17px] leading-relaxed text-white [@media(min-aspect-ratio:1/1)_and_(min-width:1024px)]:mt-7">
-                {`Website from ${enPrice("site-start")} · online store from ${enPrice("magazin-start")} · videos from ${enPrice("social-growth")}`}
-                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prices exclude VAT. In lei, VAT included: website from ${lei("site-start")}, online store from ${lei("magazin-start")}.`}</span>
+                {`Website from ${enPrice("start-digital")} · online store from ${enPrice("magazin-digital-activ")} · AI management ${enPrice("administrare-site-ai")}`}
+                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prices exclude VAT. In lei, VAT included: website from ${lei("start-digital")}, online store from ${lei("magazin-digital-activ")}.`}</span>
               </p>
 
               <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 sm:gap-y-3">
@@ -121,7 +121,7 @@ export default function EnglishHomePage() {
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">02</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Launch</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Website in ${enDelivery("site-start")}, online store in ${enDelivery("magazin-start")}.`}</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Website in ${enDelivery("start-digital")}, online store in ${enDelivery("magazin-digital-activ")}.`}</p>
             </div>
             <div className="min-w-0">
               <div className="mb-3 font-mono text-[13px] text-neutral-500">03</div>
@@ -157,7 +157,7 @@ export default function EnglishHomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-4">02</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-2">We build</h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                {`Website: ${enDelivery("site-start")}. Store: ${enDelivery("magazin-start")}. Payment: half at the start, half on delivery.`}
+                {`Website: ${enDelivery("start-digital")}. Store: ${enDelivery("magazin-digital-activ")}. Payment: half at the start, half on delivery.`}
               </p>
             </div>
 
@@ -195,7 +195,7 @@ export default function EnglishHomePage() {
             </p>
           </div>
 
-          <PriceTable lang="en" ids={["site-start", "magazin-start", "social-growth", "daily-impact"]} />
+          <PriceTable lang="en" ids={["start-digital", "magazin-digital-activ", "administrare-site-ai", "infrastructura-enterprise"]} />
 
           {/* The Romanian page has a "Vizibil Local" row here (for businesses that already have a site). The English page had no
               such row before step 3 and the plan gives no English sentence for it, so it is left out (see the step-3 report). */}

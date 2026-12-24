@@ -1,0 +1,39 @@
+# Reverb Digital
+
+> Agenție digitală B2B din Focșani, România (Kalki Drim Magazin SRL). Construim, promovăm și administrăm site-uri rapide, magazine online și fluxuri automate pregătite pentru Google și asistenții AI (ChatGPT, Gemini, Perplexity).
+
+- Site oficial: https://reverb.ro
+- English version: https://reverb.ro/en
+- Contact: reverb@reverb.ro | +40 767 235 693 | Str. Măgura 57 F, Focșani, Vrancea, România
+- Regim prețuri: toate prețurile afișate pe site sunt clare, stabilite de la început, fără TVA (+ 21% TVA) și fără contract obligatoriu pe 12 luni.
+
+## Servicii și pachete B2B principale
+
+- [Pachete & Prețuri (RO)](https://reverb.ro/pachete):
+  - **Start Digital Web și Video** — €1.275 (+ TVA), livrare 7–14 zile: site rapid (3–5 pagini, design dedicat, pregătit pentru Google și asistenți AI) + 15 clipuri video scurte.
+  - **Magazin Start** — €690 (+ TVA), livrare 14–21 zile: magazin WooCommerce gata de vânzare (până la 50 produse încărcate, plată cu cardul, facturare automată FGO/SmartBill, curier AWB).
+  - **Magazin Digital Activ** — €2.499 (+ TVA), livrare 14–30 zile: magazin online complet cu automatizări de facturare/curieri, structură pentru Google și AI + 30 clipuri video.
+  - **Administrare Site & Infrastructură AI** — de la €195 / lună (+ TVA): până la 8 ore modificări/lună, 4 articole SEO (min. 1.000 cuvinte), supraveghere tehnică, evidență reversibilă.
+  - **Pregătire pentru asistenți AI & automatizări (Treapta 2)** — de la €588 / lună (+ TVA): structurare ofertă pentru ChatGPT/Gemini, fluxuri automate de cataloage/rapoarte/recenzii.
+  - **Proiecte Mari și B2B (Enterprise)** — de la €3.315 (+ TVA): infrastructură dedicată, portaluri B2B, integrări ERP și asistenți AI pentru companii.
+  - **Promovare Video Social Media AI** — Social Growth €330 / lună (12 video), Daily Impact €588 / lună (30 video), Dominance 3X €1.275 / lună (90 video).
+- [Servicii (RO)](https://reverb.ro/servicii) / [Services (EN)](https://reverb.ro/en/services)
+- [Administrare site cu AI — 3 trepte (RO)](https://reverb.ro/administrare-ai) / [AI Website Management (EN)](https://reverb.ro/en/ai-management)
+- [Magazine online (RO)](https://reverb.ro/magazine-online) / [Online Stores (EN)](https://reverb.ro/en/online-store)
+- [Branding fizic & producție B2B (RO)](https://reverb.ro/productie) / [Physical Branding & Production (EN)](https://reverb.ro/en/production)
+- [Contact (RO)](https://reverb.ro/contact) / [Contact (EN)](https://reverb.ro/en/contact)
+
+## Portofoliu real în administrare
+
+Operăm direct infrastructura și comerțul electronic pentru proiecte proprii și partenere ([Portofoliu complet](https://reverb.ro/portofoliu)):
+- [Bricolando.ro](https://bricolando.ro) — magazin online de scule și utilaje (WooCommerce + module proprii, automatizări prețuri, facturare FGO și curieri).
+- [RaftPlin.ro](https://raftplin.ro) — magazin online pentru casă, grădină și cadouri (WooCommerce + temă proprie).
+- [DulceVrancea.ro](https://dulcevrancea.ro) — magazin online de miere și produse apicole din Vrancea.
+- [Kalki.work](https://kalki.work) — software propriu (Argot căutare e-commerce, Kalki Voice dictare).
+
+## Informații legale și politică de confidențialitate
+
+- [Despre noi](https://reverb.ro/despre) / [About](https://reverb.ro/en/about)
+- [Confidențialitate](https://reverb.ro/confidentialitate) / [Privacy](https://reverb.ro/en/privacy)
+- [Informații legale](https://reverb.ro/legal) / [Legal](https://reverb.ro/en/legal)
+- Sitemap XML: https://reverb.ro/sitemap.xml

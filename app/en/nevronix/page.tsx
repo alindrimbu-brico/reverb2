@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/en/nevronix", languages: { ro: "/nevronix", en: "/en/nevronix", "x-default": "/nevronix" } },
   title: "Reverb x Nevronix — The Future of Private AI",
   description: "On-premise hybrid artificial intelligence architecture.",
+  robots: { index: false, follow: true },
 };
 
 export default function NevronixPartnershipEN() {

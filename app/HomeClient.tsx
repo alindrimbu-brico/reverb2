@@ -16,12 +16,9 @@ import { pkg, priceLei, VAT_LABEL, VAT_NOTE } from "@/lib/packages";
 // Cum lucrăm → Prețuri clare → Software propriu → căutarea cu AI → capătul. Aceeași pagină în engleză: app/en/HomeClientEn.tsx.
 // Prețurile și termenele vin doar din registru (lib/packages.ts); tabelul de prețuri e components/PriceTable.tsx.
 // Secțiunea „Portofoliu.” de jos (6 lucrări alese) a ieșit, ca în planșe: toate lucrările rămân pe /portofoliu.
-const social = pkg("social-growth");
-const siteStart = pkg("site-start");
 const siteVideo = pkg("start-digital");
-const magazinStart = pkg("magazin-start");
 const magazinVideo = pkg("magazin-digital-activ");
-const vizibilLocal = pkg("vizibil-local");
+const adminAi = pkg("administrare-site-ai");
 
 // „aproximativ 1.730 lei cu TVA” → „aproximativ 1.730 lei” (rândul de sub prețuri spune o singură dată că e cu TVA).
 const lei = (price: string) => priceLei(price).replace(" cu TVA", "");
@@ -73,8 +70,8 @@ export default function HomePage() {
             <div className="hero3-rest">
               {/* De la cât pornește fiecare (din registru). Un singur șir, ca traducerea să nu se facă pe bucăți. */}
               <p className="max-w-[40rem] text-balance text-[17px] leading-relaxed text-white [@media(min-aspect-ratio:1/1)_and_(min-width:1024px)]:mt-7">
-                {`Site de la ${siteStart.price} · magazin online de la ${magazinStart.price} · clipuri de la ${social.price}`}
-                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prețuri fără TVA. În lei, cu TVA inclus: site de la ${lei(siteStart.price)}, magazin de la ${lei(magazinStart.price)}.`}</span>
+                {`Site de la ${siteVideo.price} · magazin online de la ${magazinVideo.price} · administrare AI ${adminAi.price}`}
+                <span className="mt-2 block text-[15px] leading-relaxed text-neutral-400">{`Prețuri fără TVA. În lei, cu TVA inclus: site de la ${lei(siteVideo.price)}, magazin de la ${lei(magazinVideo.price)}.`}</span>
               </p>
 
               {/* Pe telefon cele trei pe toată lățimea; de la 640 px pe un rând (WhatsApp trece singur dedesubt când nu încape). */}
@@ -130,7 +127,7 @@ export default function HomePage() {
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">02</div>
               <div className="mb-2 text-[24px] font-medium leading-tight text-white">Lansare</div>
-              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Site în ${siteStart.delivery}, magazin online în ${magazinStart.delivery}.`}</p>
+              <p className="max-w-[64ch] text-balance text-[15px] leading-relaxed text-neutral-300">{`Site în ${siteVideo.delivery}, magazin online în ${magazinVideo.delivery}.`}</p>
             </div>
             <div className="min-w-0">
               <div data-no-translate className="mb-3 font-mono text-[13px] text-neutral-500">03</div>
@@ -171,7 +168,7 @@ export default function HomePage() {
               <div className="font-mono text-[13px] text-neutral-500 mb-6">/ 02 — CONSTRUIM</div>
               <h3 className="text-[24px] leading-tight font-medium text-white mb-3"><Linie>Site-ul sau magazinul</Linie></h3>
               <p className="text-[15px] text-neutral-300 leading-relaxed">
-                {`Site: ${siteStart.delivery}. Magazin: ${magazinStart.delivery}. Plată: jumătate la început, jumătate la predare.`}
+                {`Site: ${siteVideo.delivery}. Magazin: ${magazinVideo.delivery}. Plată: jumătate la început, jumătate la predare.`}
               </p>
             </div>
 
@@ -208,14 +205,13 @@ export default function HomePage() {
             </p>
           </div>
 
-          <PriceTable lang="ro" ids={["site-start", "magazin-start", "social-growth", "daily-impact"]} />
+          <PriceTable lang="ro" ids={["start-digital", "magazin-digital-activ", "administrare-site-ai", "infrastructura-enterprise"]} />
 
-          {/* Firma care are deja site (Alin, 15 nov 2026). Textul și prețul din registru, un singur șir. Spațiul nedespărțit dinaintea
-              lui „+ TVA” îl ține lângă preț; spațiile nedespărțite se strâng la traducere (`norm` din lib/i18n/store.ts). */}
+          {/* Firma care are deja site: administrare și automatizări AI (fără oferta low-ticket €103 pe prima pagină). */}
           <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-white/10 bg-white/[0.02] px-6 py-4 text-[15px] leading-relaxed text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
-            <div>{`Ai deja site? ${vizibilLocal.tagline} Pachetul ${vizibilLocal.name}, de la ${vizibilLocal.price} ${VAT_LABEL}.`}</div>
-            <Link href="/servicii" className="shrink-0 text-[15px] font-medium text-white hover:underline underline-offset-4">
-              Vezi serviciile&nbsp;→
+            <div>{`Ai deja site? ${adminAi.tagline} ${adminAi.name}, ${adminAi.price} ${VAT_LABEL}.`}</div>
+            <Link href="/administrare-ai" className="shrink-0 text-[15px] font-medium text-white hover:underline underline-offset-4">
+              Vezi detalii&nbsp;→
             </Link>
           </div>
 

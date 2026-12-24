@@ -26,8 +26,8 @@ export default function HeroWork({ lang = "ro" }: { lang?: "ro" | "en" }) {
         alt={en ? `Home page of ${p.name}` : `Prima pagină a site-ului ${p.name}`}
         width={800}
         height={500}
+        loading="lazy"
         decoding="async"
-        fetchPriority="high"
         className="block aspect-[16/10] w-full rounded-2xl border border-white/15 object-cover object-top transition group-hover:border-white/40"
       />
       {/* Numele la stânga, felul și „site live ↗” la dreapta; felul apare de la 1280 px (la 1024 rândul e îngust, ca în geist_ecran1024.png). */}
