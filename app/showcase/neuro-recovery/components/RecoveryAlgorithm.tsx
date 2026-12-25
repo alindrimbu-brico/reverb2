@@ -245,7 +245,7 @@ export default function RecoveryAlgorithm() {
              <Users size={200} />
           </div>
           <HeartHandshake className="w-12 h-12 text-rose-500 mx-auto mb-6" />
-          <h3 className="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
+          <h3 className="text-[length:clamp(1.5rem,7.5vw,1.875rem)] md:text-5xl font-bold text-white mb-6 leading-tight">
             {ui.conclusionTitle}
           </h3>
           <p className="text-lg md:text-xl text-neutral-400 max-w-3xl mx-auto leading-relaxed font-light mb-6">

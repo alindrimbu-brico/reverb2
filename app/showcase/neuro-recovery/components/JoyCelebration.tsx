@@ -136,12 +136,12 @@ function LevelCard({ level, isSelected, onSelect, enterPortalText }: LevelCardPr
         {styles.icon}
       </div>
 
-      <div className="z-10 flex-grow" style={{ transform: "translateZ(10px)" }}>
+      <div className="z-10 flex-grow min-w-0 break-words" style={{ transform: "translateZ(10px)" }}>
         <div className="flex items-center justify-between">
           <h4 className={`text-lg font-bold mb-1 transition-colors duration-500 ${isSelected ? styles.accent : 'text-neutral-300'}`}>
             {level.title}
           </h4>
-          <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 group-hover:text-white transition-colors flex items-center gap-1 opacity-0 group-hover:opacity-100 duration-300">
+          <span className="text-[10px] font-mono uppercase tracking-widest text-neutral-500 group-hover:text-white transition-colors hidden sm:flex items-center gap-1 opacity-0 group-hover:opacity-100 duration-300">
             {enterPortalText} <ArrowRight className="w-3 h-3" />
           </span>
         </div>

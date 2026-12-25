@@ -61,7 +61,7 @@ export default function SubstanceCards() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-4 text-neutral-800 dark:text-white transition-colors duration-1000">
+          <h2 className="text-[length:clamp(1.75rem,9vw,2.25rem)] leading-[1.11] md:text-5xl md:leading-none font-bold tracking-tight mb-4 text-neutral-800 dark:text-white transition-colors duration-1000">
             {ui.sectionTitle}
           </h2>
           <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto font-light transition-colors duration-1000 mb-8">
