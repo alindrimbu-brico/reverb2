@@ -509,10 +509,10 @@ export default function HomeostasisGraphEN() {
             <div className="grid grid-cols-12 gap-6 mb-6 items-stretch">
               
               {/* Process A & Process B Dynamic Progress Columns */}
-              <div className="col-span-3 flex justify-around items-end bg-neutral-950/60 rounded-2xl border border-neutral-850 p-4 relative min-h-[220px]">
+              <div className="col-span-12 md:col-span-3 flex justify-around items-end bg-neutral-950/60 rounded-2xl border border-neutral-850 p-4 relative min-h-[220px]">
                 
                 {/* Process A Column: Parasympathetic (Blue) */}
-                <div className="flex flex-col items-center h-full justify-end relative w-1/3">
+                <div className="flex flex-col items-center h-full justify-end relative w-1/3 pt-5">
                   <div className="absolute top-0 text-[7px] font-mono tracking-wider text-blue-400 uppercase text-center select-none leading-none">
                     A: Rest
                   </div>
@@ -528,7 +528,7 @@ export default function HomeostasisGraphEN() {
                 </div>
 
                 {/* Process B Column: Sympathetic (Red) */}
-                <div className="flex flex-col items-center h-full justify-end relative w-1/3">
+                <div className="flex flex-col items-center h-full justify-end relative w-1/3 pt-5">
                   <div className="absolute top-0 text-[7px] font-mono tracking-wider text-red-400 uppercase text-center select-none leading-none">
                     B: Stress
                   </div>
@@ -545,7 +545,7 @@ export default function HomeostasisGraphEN() {
               </div>
 
               {/* Firing Canvas Arena */}
-              <div className="col-span-9 relative rounded-2xl overflow-hidden bg-neutral-950/80 border border-neutral-800/60 shadow-inner group cursor-crosshair min-h-[220px]">
+              <div className="col-span-12 md:col-span-9 relative rounded-2xl overflow-hidden bg-neutral-950/80 border border-neutral-800/60 shadow-inner group cursor-crosshair min-h-[220px]">
                 <canvas 
                   ref={canvasRef} 
                   onMouseMove={handleMouseMove}

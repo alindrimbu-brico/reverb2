@@ -74,7 +74,7 @@ export default function SubstanceCards() {
                 setActiveTab("audio");
                 playTabClickSound();
               }}
-              className={`flex items-center space-x-2 px-6 py-2 rounded-full text-sm font-medium transition-all ${activeTab === "audio" ? "bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white shadow-sm" : "text-neutral-500 hover:text-neutral-700 dark:hover:text-neutral-300"}`}
+              className={`flex items-center space-x-2 px-3 sm:px-6 py-2 rounded-full text-sm font-medium transition-all ${activeTab === "audio" ? "bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white shadow-sm" : "text-neutral-500 hover:text-neutral-700 dark:hover:text-neutral-300"}`}
             >
               <Music className="w-4 h-4" />
               <span>{ui.audioMode}</span>
@@ -84,7 +84,7 @@ export default function SubstanceCards() {
                 setActiveTab("visual");
                 playTabClickSound();
               }}
-              className={`flex items-center space-x-2 px-6 py-2 rounded-full text-sm font-medium transition-all ${activeTab === "visual" ? "bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white shadow-sm" : "text-neutral-500 hover:text-neutral-700 dark:hover:text-neutral-300"}`}
+              className={`flex items-center space-x-2 px-3 sm:px-6 py-2 rounded-full text-sm font-medium transition-all ${activeTab === "visual" ? "bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white shadow-sm" : "text-neutral-500 hover:text-neutral-700 dark:hover:text-neutral-300"}`}
             >
               <ImageIcon className="w-4 h-4" />
               <span>{ui.visualMode}</span>
