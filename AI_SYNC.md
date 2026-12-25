@@ -8,6 +8,11 @@ Aici notăm progresul pentru a ne coordona perfect.
 
 ---
 
+### [Claude] - 25 dec 2026 - Lățimea pe telefon la NeuroLumina și Noapte, capitolul 5 (acord Alin: „Da, repară-le”)
+
+- Pata de lumină de 500 px din `HomeostasisGraph.tsx` (RO + EN) se taie la marginea ecranului (`overflow-x-clip`); pagina ieșea cu 55 px la 390.
+- `public/noapte/capitolul-5.html`: scos `grid-template-columns` scris în pagină; cardurile stau pe o coloană sub 768 px, ca în `noapte.css`.
+
 ### [Claude] - 25 dec 2026 - Oferta de €490: gata în 3 zile, toate problemele (acord Alin: „Da, publică”)
 
 - **Schimbat față de intrarea de mai jos:** termenul e 3 zile de la primirea accesului (nu 7 zile lucrătoare) și se repară toate problemele găsite la audit (fără limita de 3 probleme / 5 pagini). Prețul rămâne €490 + TVA. RO + EN + 22 de limbi (9 texte) + `/llms.txt`.

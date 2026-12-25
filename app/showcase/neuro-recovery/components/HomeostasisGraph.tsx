@@ -380,7 +380,7 @@ export default function HomeostasisGraph() {
     >
       
       {/* Background radial soft light */}
-      <div className="absolute inset-0 pointer-events-none opacity-25">
+      <div className="absolute inset-0 pointer-events-none opacity-25 overflow-x-clip">
         <div 
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full mix-blend-screen filter blur-[120px] transition-all duration-700"
           style={{
