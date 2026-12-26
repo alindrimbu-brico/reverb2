@@ -15,12 +15,14 @@
   - **Magazin Start** — €690 (+ TVA), livrare 14–21 zile: magazin WooCommerce gata de vânzare (până la 50 produse încărcate, plată cu cardul, facturare automată FGO/SmartBill, curier AWB).
   - **Magazin Digital Activ** — €2.499 (+ TVA), livrare 14–30 zile: magazin online complet cu automatizări de facturare/curieri, structură pentru Google și AI + 30 clipuri video.
   - **Administrare Site & Infrastructură AI** — de la €195 / lună (+ TVA): până la 8 ore modificări/lună, 4 articole SEO (min. 1.000 cuvinte), supraveghere tehnică, evidență reversibilă.
+  - **Asistent pentru magazin** — €51 / lună (+ TVA) + instalare €183 (+ TVA), o singură dată: asistent AI pe site-ul magazinelor WooCommerce, în română; răspunde din produsele magazinului, spune starea comenzii și cheamă un coleg; 200 de conversații pe lună, probă gratuită, instalare în 3 zile lucrătoare, fără perioadă minimă.
   - **Pregătire pentru asistenți AI & automatizări (Treapta 2)** — de la €588 / lună (+ TVA): structurare ofertă pentru ChatGPT/Gemini, răspunsuri la recenzii pregătite pentru aprobare, rapoarte și alerte automate.
   - **Documentele preluate automat în programele firmei** — €1.500–3.000 (+ TVA), proiect separat: oferte, facturi, cataloage și liste de produse; prețul exact se stabilește înainte de început.
   - **Proiecte Mari și B2B (Enterprise)** — de la €3.315 (+ TVA): infrastructură dedicată, portaluri B2B, integrări ERP și asistenți AI pentru companii.
   - **Promovare Video Social Media AI** — Social Growth €330 / lună (12 video), Daily Impact €588 / lună (30 video), Dominance 3X €1.275 / lună (90 video).
 - [Servicii (RO)](https://reverb.ro/servicii) / [Services (EN)](https://reverb.ro/en/services)
 - [Administrare site cu AI — 3 trepte (RO)](https://reverb.ro/administrare-ai) / [AI Website Management (EN)](https://reverb.ro/en/ai-management)
+- [Asistent AI pentru magazinul online (RO)](https://reverb.ro/asistent-magazin)
 - [Magazine online (RO)](https://reverb.ro/magazine-online) / [Online Stores (EN)](https://reverb.ro/en/online-store)
 - [Branding fizic & producție B2B (RO)](https://reverb.ro/productie) / [Physical Branding & Production (EN)](https://reverb.ro/en/production)
 - [Contact (RO)](https://reverb.ro/contact) / [Contact (EN)](https://reverb.ro/en/contact)

@@ -9,8 +9,7 @@ import { Linie } from "@/components/RunningLine";
 import { liveProjectsRo } from "@/lib/liveProjects";
 import { ASISTENT_INSTALARE, pkg, priceLei, VAT_LABEL } from "@/lib/packages";
 
-// PREVIZUALIZARE (26 dec 2026): pagina e în NOINDEX, fără legături din meniu, până aprobă Alin prețul și publicarea.
-// PROPUNERI de aprobat odată cu prețul (cerute de 3 din 3 cititori fără context): proba gratuită, 3 zile lucrătoare, fără perioadă minimă.
+// Publicată pe 26 dec 2026 (Alin: „Da, publică”): €51 / lună, instalare €183, probă gratuită, 3 zile lucrătoare, fără perioadă minimă.
 // Fiecare afirmație are dovada ei; ce nu a trecut proba nu se scrie aici (Messenger, Instagram, WhatsApp, voce):
 //   răspuns din produsele magazinului, preț, transport → întrebare reală pe un magazin de probă, 26 dec 2026 (captura de sus)
 //   starea comenzii după număr + e-mail / telefon, plafonul, formularul, notificarea → reverb/asistent-client/proba/probe/client.php
@@ -23,7 +22,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/asistent-magazin" },
   title: "Asistent AI pentru magazinul online",
   description: `Un asistent pe site răspunde din produsele tale, spune starea comenzii și cheamă un om când e nevoie. Pentru magazine WooCommerce, ${pachet.price} ${VAT_LABEL}.`,
-  robots: { index: false, follow: true },
 };
 
 const face = [

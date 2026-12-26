@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import { INTEGRARE, INTEGRARE_ID, pkg, VAT_NOTE } from "@/lib/packages";
+import { ASISTENT_INSTALARE, INTEGRARE, INTEGRARE_ID, pkg, VAT_NOTE } from "@/lib/packages";
 import { Linie } from "@/components/RunningLine";
 
 export const metadata: Metadata = {
@@ -72,8 +72,24 @@ const mainServices: Service[] = [
     detailsLabel: "Vezi detalii →",
   },
   {
-    // Card separat, cu un singur buton (regula „doar date” a cardurilor): verificarea nu e pachet în registru.
+    // Asistentul pentru magazine (Alin, 26 dec 2026). Doar pe pagina română: produsul răspunde în română.
     id: "04",
+    tag: "ASISTENT PE SITE",
+    price: pkg("asistent-magazin").price,
+    title: pkg("asistent-magazin").name,
+    deliverables: [
+      pkg("asistent-magazin").tagline,
+      "Pentru magazine făcute cu WooCommerce, în limba română",
+      ...pkg("asistent-magazin").includes,
+      `Instalarea se plătește o singură dată: ${ASISTENT_INSTALARE}`,
+    ],
+    href: pkg("asistent-magazin").href,
+    detailsHref: "/asistent-magazin",
+    detailsLabel: "Vezi detalii →",
+  },
+  {
+    // Card separat, cu un singur buton (regula „doar date” a cardurilor): verificarea nu e pachet în registru.
+    id: "05",
     tag: "VERIFICARE GRATUITĂ",
     price: "Gratuit",
     title: "Verificarea gratuită a site-ului",
@@ -88,7 +104,7 @@ const mainServices: Service[] = [
     cta: "Cere verificarea →",
   },
   {
-    id: "05",
+    id: "06",
     tag: "REȚELE SOCIALE",
     price: `de la ${pkg("social-growth").price}`,
     title: "Clipuri zilnice pentru rețelele sociale",
@@ -103,7 +119,7 @@ const mainServices: Service[] = [
     href: "/contact?pachet=social-growth",
   },
   {
-    id: "06",
+    id: "07",
     tag: "CĂUTAREA CU AI",
     // Serviciul GEO nu e pachet în registru: prețul lui se scrie aici.
     price: "de la €588 / lună",
@@ -118,7 +134,7 @@ const mainServices: Service[] = [
     href: "/contact?pachet=geo-search",
   },
   {
-    id: "07",
+    id: "08",
     tag: "FIRME MARI",
     price: pkg("infrastructura-enterprise").price,
     title: "Proiecte mari și sisteme pentru firme",
@@ -132,7 +148,7 @@ const mainServices: Service[] = [
   },
   {
     // Proiect separat, scos din abonamentul de administrare cu AI (Alin, 24 dec 2026).
-    id: "08",
+    id: "09",
     tag: "PROIECT SEPARAT",
     price: INTEGRARE.price,
     title: INTEGRARE.name,

@@ -85,7 +85,7 @@ export function dupaReparatie(): string {
   return `După reparație, dacă vrei să continuăm: întreținere lunară, ${DUPA_REPARATIE.intretinere}, sau un proiect separat, ${DUPA_REPARATIE.proiect}. ${VAT_NOTE}`;
 }
 
-/** Instalarea asistentului pentru magazin, o singură dată (propunere, 26 dec 2026; prețul îl aprobă Alin). */
+/** Instalarea asistentului pentru magazin, o singură dată (Alin, 26 dec 2026: „Da, publică”). */
 export const ASISTENT_INSTALARE = "€183";
 
 export const packages: Package[] = [
@@ -288,7 +288,7 @@ export const packages: Package[] = [
     href: "/contact?pachet=administrare-site-ai",
   },
   {
-    // PROPUNERE (26 dec 2026), neaprobată de Alin: ascuns din liste, se vede doar pe /asistent-magazin (previzualizare, noindex).
+    // Aprobat de Alin pe 26 dec 2026. Nu apare pe /pachete: se vede pe /asistent-magazin și în cardul din /servicii.
     // Cele 200 de conversații și e-mailurile de la 80 % și 100 % sunt în modul (reverb/asistent-client/genereaza_client.py).
     id: "asistent-magazin",
     hidden: true,
