@@ -152,21 +152,21 @@ export default function NeuroluminaFooter() {
       }`} />
 
       {/* Main Structural Layout */}
-      <div className="mx-auto max-w-[100rem] px-8 lg:px-16 relative z-10 space-y-12">
+      <div className="mx-auto max-w-[100rem] px-8 lg:px-16 relative z-10 space-y-12 text-center">
         
         {/* Upper Dashboard Block */}
-        <div className={`grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch pb-12 border-b ${
+        <div className={`grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch pb-12 border-b text-center ${
           isDark ? "border-neutral-800" : "border-amber-500/10"
         }`}>
           
           {/* Column 1: Neurolumina Interactive Core Brand */}
-          <div className={`lg:col-span-5 p-8 rounded-3xl border backdrop-blur-md shadow-[0_8px_30px_rgb(0,0,0,0.01)] flex flex-col justify-between space-y-6 transition-all duration-700 ${
+          <div className={`lg:col-span-5 p-8 rounded-3xl border backdrop-blur-md shadow-[0_8px_30px_rgb(0,0,0,0.01)] flex flex-col items-center justify-between text-center space-y-6 transition-all duration-700 ${
             isDark 
               ? "bg-neutral-900/60 border-neutral-800 text-neutral-350" 
               : "bg-white/60 border-amber-500/10 text-stone-600"
           }`}>
-            <div className="space-y-4">
-              <div className="flex items-center gap-3">
+            <div className="space-y-4 flex flex-col items-center text-center">
+              <div className="flex flex-col items-center justify-center gap-3 text-center">
                 <div className={`flex h-11 w-11 items-center justify-center rounded-full border shadow-sm transition-all duration-700 hover:rotate-45 ${
                   isDark 
                     ? "border-neutral-800 bg-neutral-950 text-white" 
@@ -174,49 +174,49 @@ export default function NeuroluminaFooter() {
                 }`}>
                   <Logo size={24} />
                 </div>
-                <div>
-                  <div className={`text-base font-bold tracking-[0.35em] uppercase leading-none transition-colors ${
+                <div className="text-center">
+                  <div className={`text-base font-bold tracking-[0.35em] uppercase leading-none transition-colors text-center ${
                     isDark ? "text-white" : "text-stone-900"
                   }`}>Neurolumina</div>
-                  <div className={`text-[9px] font-mono tracking-widest uppercase mt-1 font-semibold ${
+                  <div className={`text-[9px] font-mono tracking-widest uppercase mt-1 font-semibold text-center ${
                     isDark ? "text-blue-400" : "text-amber-600"
                   }`}>NEURO-PORTAL</div>
                 </div>
               </div>
               
-              <p className="text-xs font-light leading-relaxed">
+              <p className="text-xs font-light leading-relaxed text-center max-w-md mx-auto">
                 {translations.subtitle}
               </p>
             </div>
 
             {/* Neural state tags */}
-            <div className={`text-[9px] font-mono font-bold uppercase tracking-[0.25em] border-l-2 pl-4 py-1 flex flex-col gap-1.5 transition-colors ${
+            <div className={`text-[9px] font-mono font-bold uppercase tracking-[0.25em] border-t pt-3 py-1 flex flex-col items-center gap-1.5 w-full text-center transition-colors ${
               isDark ? "text-neutral-500 border-neutral-700" : "text-amber-700/60 border-amber-500/30"
             }`}>
-              <span className="flex items-center gap-2">{translations.tagline1} <span className="w-1.5 h-1.5 rounded-full bg-blue-500/40"></span></span>
-              <span className="flex items-center gap-2">{translations.tagline2} <span className="w-1.5 h-1.5 rounded-full bg-purple-500/40"></span></span>
-              <span className="flex items-center gap-2">{translations.tagline3} <span className="w-1.5 h-1.5 rounded-full bg-amber-500/40"></span></span>
+              <span className="flex items-center justify-center gap-2">{translations.tagline1} <span className="w-1.5 h-1.5 rounded-full bg-blue-500/40"></span></span>
+              <span className="flex items-center justify-center gap-2">{translations.tagline2} <span className="w-1.5 h-1.5 rounded-full bg-purple-500/40"></span></span>
+              <span className="flex items-center justify-center gap-2">{translations.tagline3} <span className="w-1.5 h-1.5 rounded-full bg-amber-500/40"></span></span>
             </div>
           </div>
 
           {/* Column 2: Dashboard Navigation Links */}
-          <div className={`lg:col-span-4 p-8 rounded-3xl border backdrop-blur-sm flex flex-col justify-between transition-all duration-700 ${
+          <div className={`lg:col-span-4 p-8 rounded-3xl border backdrop-blur-sm flex flex-col items-center justify-between text-center transition-all duration-700 ${
             isDark 
               ? "bg-neutral-950/40 border-neutral-900/50" 
               : "bg-white/40 border-amber-500/5"
           }`}>
-            <div>
-              <div className={`text-[9px] font-mono uppercase tracking-[0.3em] border-b pb-2 mb-6 ${
+            <div className="w-full text-center">
+              <div className={`text-[9px] font-mono uppercase tracking-[0.3em] border-b pb-2 mb-6 text-center ${
                 isDark ? "text-neutral-600 border-neutral-800" : "text-stone-400 border-amber-500/10"
               }`}>
                 {translations.mapIndex}
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 justify-items-center text-center">
                 {navLinks.map(({ href, label }) => (
                   <Link 
                     key={href} 
                     href={href} 
-                    className={`group flex items-center gap-2 text-xs transition-colors ${
+                    className={`group flex items-center justify-center gap-2 text-xs text-center transition-colors ${
                       isDark ? "text-neutral-400 hover:text-white" : "text-stone-600 hover:text-amber-700"
                     }`}
                   >
@@ -230,11 +230,11 @@ export default function NeuroluminaFooter() {
             </div>
             
             {/* Status indicator */}
-            <div className={`mt-8 pt-4 border-t flex items-center justify-between text-[10px] font-mono transition-colors ${
+            <div className={`mt-8 pt-4 border-t w-full flex flex-wrap items-center justify-center gap-2 text-[10px] font-mono text-center transition-colors ${
               isDark ? "border-neutral-850 text-neutral-500" : "border-amber-500/5 text-stone-500"
             }`}>
               <span>SYSTEM STATE:</span>
-              <span className="flex items-center gap-1.5 text-emerald-600 font-bold">
+              <span className="flex items-center justify-center gap-1.5 text-emerald-600 font-bold">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 ACTIVE COHERENCE
               </span>
@@ -242,24 +242,24 @@ export default function NeuroluminaFooter() {
           </div>
 
           {/* Column 3: Synaptic Social connections */}
-          <div className={`lg:col-span-3 p-8 rounded-3xl border backdrop-blur-md shadow-[0_8px_30px_rgb(0,0,0,0.01)] flex flex-col justify-between transition-all duration-700 ${
+          <div className={`lg:col-span-3 p-8 rounded-3xl border backdrop-blur-md shadow-[0_8px_30px_rgb(0,0,0,0.01)] flex flex-col items-center justify-between text-center transition-all duration-700 ${
             isDark 
               ? "bg-neutral-900/60 border-neutral-800 text-neutral-350" 
               : "bg-white/60 border-amber-500/10 text-stone-600"
           }`}>
-            <div className="space-y-4">
-              <div className={`text-[9px] font-mono uppercase tracking-[0.3em] border-b pb-2 ${
+            <div className="space-y-4 w-full text-center">
+              <div className={`text-[9px] font-mono uppercase tracking-[0.3em] border-b pb-2 text-center ${
                 isDark ? "text-neutral-600 border-neutral-800" : "text-stone-400 border-amber-500/10"
               }`}>
                 {translations.socialsTitle}
               </div>
-              <p className="text-xs font-light leading-relaxed">
+              <p className="text-xs font-light leading-relaxed text-center">
                 {translations.socialsDesc}
               </p>
             </div>
             
             {/* Social Media Glass Buttons */}
-            <div className="flex items-center gap-3 mt-6">
+            <div className="flex items-center justify-center gap-3 mt-6">
               {["linkedin", "facebook", "instagram", "youtube"].map((social) => {
                 const svgs: Record<string, React.ReactNode> = {
                   linkedin: (
@@ -309,19 +309,19 @@ export default function NeuroluminaFooter() {
         </div>
 
         {/* Lower Subfooter: Tech Badges & Legal Copyright */}
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between pt-4">
+        <div className="flex flex-col items-center justify-center text-center gap-6 pt-4">
           
           {/* Partner & Tech Stack Badges */}
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-8">
             
             {/* Nevronix Partnership */}
-            <div className="flex flex-col items-start gap-1">
+            <div className="flex flex-col items-center text-center gap-1">
               <span className="text-[8px] font-bold uppercase tracking-[0.35em] text-stone-400 font-mono">{translations.poweredBy}</span>
               <a 
                 href="https://nevronix.ai" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className={`group flex items-center mt-0.5 px-3 py-1.5 transition-all duration-500 rounded-xl border shadow-sm ${
+                className={`group flex items-center justify-center mt-0.5 px-3 py-1.5 transition-all duration-500 rounded-xl border shadow-sm ${
                   isDark 
                     ? "bg-neutral-900 border-neutral-800 hover:bg-neutral-850" 
                     : "bg-white border-stone-250/60 hover:bg-stone-50"
@@ -335,9 +335,9 @@ export default function NeuroluminaFooter() {
             </div>
 
             {/* AI Engineering Badge */}
-            <div className="flex flex-col items-start gap-1">
+            <div className="flex flex-col items-center text-center gap-1">
               <span className="text-[8px] font-bold uppercase tracking-[0.35em] text-stone-400 font-mono">{translations.engineeringBy}</span>
-              <div className={`group flex items-center gap-2 mt-0.5 px-3 py-1.5 transition-all duration-500 rounded-xl border shadow-sm cursor-default ${
+              <div className={`group flex items-center justify-center gap-2 mt-0.5 px-3 py-1.5 transition-all duration-500 rounded-xl border shadow-sm cursor-default ${
                 isDark 
                   ? "bg-neutral-900 border-neutral-800 text-white" 
                   : "bg-white border-stone-250/60 text-stone-750"
@@ -355,12 +355,12 @@ export default function NeuroluminaFooter() {
           </div>
 
           {/* Legal / Copyright Inline */}
-          <div className={`flex flex-col sm:flex-row sm:items-center gap-4 text-xs transition-colors ${
+          <div className={`flex flex-col sm:flex-row items-center justify-center text-center gap-4 text-xs transition-colors ${
             isDark ? "text-neutral-500" : "text-stone-450"
           }`}>
             <span className="font-mono text-[9px] uppercase tracking-widest font-semibold">{translations.copyright}</span>
             <span className="hidden sm:block w-1.5 h-1.5 rounded-full bg-stone-300" />
-            <span className={`text-[9px] font-bold uppercase tracking-[0.3em] flex items-center gap-1.5 font-mono ${
+            <span className={`text-[9px] font-bold uppercase tracking-[0.3em] flex items-center justify-center gap-1.5 font-mono ${
               isDark ? "text-blue-400" : "text-amber-600"
             }`}>
               HOMEOSTASIS <span className={`w-1.5 h-1.5 rotate-45 ${isDark ? "bg-blue-400/40" : "bg-amber-500/40"}`} /> AWARENESS
