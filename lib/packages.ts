@@ -14,6 +14,7 @@ export type PackageId =
   | "magazin-start"
   | "magazin-digital-activ"
   | "administrare-site-ai"
+  | "asistent-magazin"
   | "vizibil-local"
   | "infrastructura-enterprise"
   | "identitate-fizica-lansare"
@@ -83,6 +84,9 @@ export const DUPA_REPARATIE = { intretinere: "€690–990 / lună", proiect: "�
 export function dupaReparatie(): string {
   return `După reparație, dacă vrei să continuăm: întreținere lunară, ${DUPA_REPARATIE.intretinere}, sau un proiect separat, ${DUPA_REPARATIE.proiect}. ${VAT_NOTE}`;
 }
+
+/** Instalarea asistentului pentru magazin, o singură dată (propunere, 26 dec 2026; prețul îl aprobă Alin). */
+export const ASISTENT_INSTALARE = "€183";
 
 export const packages: Package[] = [
   {
@@ -282,6 +286,27 @@ export const packages: Package[] = [
     ],
     ideal: "Firme și magazine care au deja un site și vor să îl țină rapid, sigur, actualizat și viu lună de lună, fără să angajeze o echipă internă.",
     href: "/contact?pachet=administrare-site-ai",
+  },
+  {
+    // PROPUNERE (26 dec 2026), neaprobată de Alin: ascuns din liste, se vede doar pe /asistent-magazin (previzualizare, noindex).
+    // Cele 200 de conversații și e-mailurile de la 80 % și 100 % sunt în modul (reverb/asistent-client/genereaza_client.py).
+    id: "asistent-magazin",
+    hidden: true,
+    name: "Asistent pentru magazin",
+    shortName: "Asistent AI pentru magazin (lunar)",
+    tagline: "Răspunde clienților din produsele tale și cheamă un om când e nevoie.",
+    price: "€51 / lună",
+    delivery: "Lunar",
+    category: "web",
+    description: "Un asistent pe site-ul magazinului: produse, starea comenzii, livrare și retur, mesaje și discuție cu un coleg.",
+    includes: [
+      "200 de conversații pe lună cu asistentul",
+      "Discuțiile cu un coleg și mesajele nu se numără",
+      "Oricâți colegi pot răspunde",
+      "Actualizările și 30 de minute de modificări pe lună",
+    ],
+    ideal: "Magazine WooCommerce care primesc zilnic aceleași întrebări.",
+    href: "/contact?pachet=asistent-magazin",
   },
   {
     // Prețul: Alin, 14 nov 2026 („Da, 103”), după analiza de piață din reverb\motor-seo-local\docs\cercetare\preturi_piata_2026-11-14.md.

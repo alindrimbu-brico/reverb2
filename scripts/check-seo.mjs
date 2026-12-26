@@ -12,6 +12,7 @@ import path from "node:path";
 const base = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");
 const SITE_URL = "https://reverb.ro";
 const NOINDEX = [
+  "/asistent-magazin",
   "/portal",
   "/en/portal",
   "/guru",

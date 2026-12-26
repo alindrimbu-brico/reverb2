@@ -173,6 +173,20 @@ export const packagesEn: Record<PackageId, PackageEn> = {
     ideal: "Retailers, distributors, local producers and growing brands that want to sell a lot online.",
     badge: "Complete System",
   },
+  "asistent-magazin": {
+    name: "Store assistant",
+    shortName: "AI store assistant (monthly)",
+    tagline: "Answers customers from your own products and calls a person when needed.",
+    delivery: "Monthly",
+    description: "An assistant on your store: products, order status, shipping and returns, messages and chat with a colleague.",
+    includes: [
+      "200 assistant conversations a month",
+      "Chats with a colleague and messages are not counted",
+      "Any number of colleagues can reply",
+      "Updates and 30 minutes of changes a month",
+    ],
+    ideal: "WooCommerce stores that get the same questions every day.",
+  },
   "administrare-site-ai": {
     name: "AI-Powered Website Management & Digital Infrastructure",
     shortName: "AI Website Management & Infrastructure (monthly)",

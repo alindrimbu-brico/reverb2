@@ -8,6 +8,12 @@ Aici notăm progresul pentru a ne coordona perfect.
 
 ---
 
+### [Claude] - 26 dec 2026 - Asistent pentru magazin, pagină de previzualizare (NEpublicată; prețul și condițiile așteaptă „da” de la Alin)
+
+- Ramura `asistent-magazin`: `/asistent-magazin` (doar RO, în `NOINDEX`, fără legături din meniu), pachetul ascuns `asistent-magazin` în registru (€51 / lună, instalare `ASISTENT_INSTALARE` €183).
+- Propuneri de aprobat: prețul, proba gratuită, 3 zile lucrătoare, fără perioadă minimă. La publicare: ruta trece din `NOINDEX` (și din `scripts/check-seo.mjs`) în `RO_ONLY`, `robots` iese din pagină, apoi traducerile, `/llms.txt` și o legătură din Servicii.
+- Modulul vândut: `C:\Users\alind\reverb\asistent-client\` (generator + probe). Pe pagină intră doar ce a trecut probele: fără Messenger, Instagram, WhatsApp, voce.
+
 ### [Claude] - 25 dec 2026 - Lățimea pe telefon la NeuroLumina și Noapte, capitolul 5 (acord Alin: „Da, repară-le”)
 
 - Pata de lumină de 500 px din `HomeostasisGraph.tsx` (RO + EN) se taie la marginea ecranului (`overflow-x-clip`); pagina ieșea cu 55 px la 390.

@@ -145,6 +145,7 @@ export function isMockupPath(pathname: string): boolean {
 
 /** Pagini care rămân accesibile, dar nu se indexează (inclusiv paginile non-B2B scoase din sitemap pe 24 dec 2026). */
 export const NOINDEX: string[] = [
+  "/asistent-magazin", // previzualizare, 26 dec 2026: la publicare trece în RO_ONLY
   "/portal",
   "/en/portal",
   "/guru",
